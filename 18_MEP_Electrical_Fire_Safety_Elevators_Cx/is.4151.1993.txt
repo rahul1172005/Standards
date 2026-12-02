@@ -1,0 +1,1302 @@
+IS 4151:1993
+
+REAFFIRMED 2008
+
+~~cf>~fR~~
+( cf) tNI ~erur )
+
+Indian Standard
+PROTECTIVE HELMETS FOR MOTORCYCLE RIDERS -- SPECIFICATION
+
+( Third Revis ion)
+Second Reprint JANUARY 2006
+( Including Amendments No. 1 and 2 )
+
+UDC 614.891 : 629.118.6
+
+© BIS 1993
+
+BUREAU OF INDIAN STANDARDS
+MANAK BHAVAN, 9 BAHADUR SHAH ZAFAR MARG NEW DELHI 110002
+
+October 1993
+
+Price Group 8
+
+AMENDMENT NO. 1 SEPTEMBER 1998
+
+TO
+IS 4151: 1993 PROTECTIVE HELMETS FOR MOTOR· CYCLE RIDERS - SPECIFICATION
+( TIalnI RnUloII )
+( Pilge 2, clduse S.t ) - Substitute the followingfor the existing:
+
+5.1 'Helmets .ball be of the sizes matcbingto the sizes of beadronn of SOO, S20, 540, 560, 570, 580,600 and 620 mm in accordance with IS 7692 : 1993!
+
+( Page 3, clause 6.3 ) - Substitute the following for tbe existing:
+'The protective padding shall cover all the areas above plane AA (Fig. 2A)!
+
+( Page S, clause 6-' ) ~ Insert at tbe end of clause:
+'except clauses 5A.3, 5.4.4 · nd 5.4.5
+NOTE - It sh.n be reviewed Iller on wbe. . .tine facilities would be developed aDd made available in h.elil.·
+
+(CED 22.)
+
+Printed at New India Printing Press. Khurja. India
+
+AMENDMENT NO. 2 JANUARY 1m IS 4151: 1m PROTECTIVE HELMETS FOR MOTORCYCLE RIDERS - SPECIFICATION
+( Tltlnl Revision ) (Page 14, Fig. 7 ) - Substitute the following figure for existing figure:
+CAllE "Ell
+
+TO
+
+_tOO"""
+
+\ TWISlID
+
+IJ-· .
+
+· STill WIRE
+
+I;
+. - . _n
+
+~
+
+1
+._
+
+(RAMI
+FALLING
+MASS.10
+
+k.
+
+100"""
+
+r
+A
+SECTION A-A
+
+GUIDING SYSTIM, MASS-] kl
+
+J
+
+I ··
+
+AFTER THE TEST
+
+NOn: - Tbialipre iDCOrpOratel rectiration ror typoppbical error ia di mensioa.
+
+Flo. 7
+
+RETENnON TEsT APPARAlUS
+Printed at New India Printina Prea. Khwja. India
+
+(CED22)
+
+Fire filbting Sectional Committee, CED 22
+
+fOREWORD·
+
+This Indian Standard ( Third Revision) was adopted by the Bureau of Indian Standards, after the draft finalized by the Fire Fighting Sectional Committee had been approved by the Civil Enaineelinl Division
+Council. Helmet is one of the most important items of personal protective equipment used by motorcycle riders for protection against the hazards connected with driving on roads. This standard has been framed to cover provisions of protective helmets for everyday .usc by the motorcycle riders. The protection given by wearing of the helmets for which requirements have been laid in this standard is Dot complete and wearing of the helmet may not prevent injury and/or death in severe accidents. This standard was first issued as an emergency indian Standard in 1967 (made as firm in 1968) and subsequently revised in 1976 and 1982. This revision has been taken up on the basis of experience gained during these years and to bring in line with latest thinking at international level, such as European regulations ( EEC regulation No. 22.03 ) and proposed draft revision of ISO/DIS IS11. The principal modifications included from point of view of added safety are: a) b) c) d) Shock absorption test based on deceleration criteria. New tests for chin guard and for effectiveness of the retention system. Inclusion of side impact test under various conditions of temperature and humidity. Allowance for ventilation of the head, while wearing the helmet.
+
+However, the requirements for headform are given in IS 7692 : 1993 'Specification for wooden headform for testing of helmets' matching with the requirements given in EEC regulation No. 22.03 and ISO/DIS 6220 -Headfcrms for use in the testing of protective helmets'.
+
+The committee responsible for preparation of this standard is given at Annex J.
+For the purpose value, observed dance with IS 2 places retained standard. of deciding wnether a particular requirement of this standard is complied with, the final or calculated, expressing the result of a test or analysis, shall be rounded off in aecor.. : 1960 ' Rules for rounding off numerical values ( rnbed ) '. The number of significant in the rounded off value should be the same as that of the specified value in this
+
+IS 41St : 1993
+
+Indian Standard PROTECTIVE HELMETS FOR MOTORCYCLE RIDERS -SPECIFICATION ( Third Revision )
+1 SCOPE
+1.1 Tbis standard lays down the requirements reprdinl material, construction, workmanship,
+finish, mass and performance for protective helmets ( with or without lower face cover) for everyday use by motorcycle riders. detachable side car having an extra wheel, attached to the motor vehicle.
+
+3.2 Protectl,e Helmet
+A helmet primarily intended to protect wearer's head againet impact. the
+
+'1.2 The helmets covered by this standard are not intended for high speed competitive events.
+Z REFERENCES The Indian Standards listed in Annex A arc necessary adjuncts to this standard. 3 TERMINOLOGY 3.0 For the purpose of this standard, the following definitions shall apply ( se« Fig. 1 ).
+
+3.3 Shell
+The hard part of the protective helmet which gives it its general shape.
+
+3... Proteetl,e P.dtll..
+A material used to absorb impact energy. 3.S Comfort Pad"_. A material provided for the wearer's comfort.
+3.6 ReteDtioD System
+
+3.1 Motor Cycle
+A two wheeled motor vehicle, inclusive of any
+COMFORT
+
+The complete assembly by means of which the helmet is maintained in position on the head,
+·SHELL
+PROTECTIVE PADDING
+
+NECK CURTAIN RETENTION SYSTEM (CHIN STRAP)
+
+FIG.
+
+1 A TYPICAL SKETCH SHOWING INTBRNAL
+
+COMPONENTS OF HELMET
+
+1
+
+IS 4151 : 1993 including any devices for adjustment of the system or to enhance the wearer's comfort.
+
+3.15 Neck Cuta. A part of the helmet attached to the lower edae of the helmet desiped to protect apinst adYerie weather conditions, dirt and lIDall stones.
+
+3.6.1 Headband
+Part of retention system in contact with and surrounding the head.
+
+4 MATERIAL
+4.1 SIIIII The shell of the helmet shall be of non-metallic materials conforming to the test requirements given in 4.5 and 9.1.
+
+3.6.1 Chin Strap
+A part of the retention system consisting of a strap that passes under the wearer's jaws to keep the helmet in position.
+
+4.2 Protectl,e P.dd.... It shall be of expanded polystyrene or any other material havin. similar properties. '
+4.3 Co.lon P... lDl
+
+3.6.3 Chill Cup
+It is an accessory of the chin-strap that fits round the point of the wearer's chin. /
+
+3.7 Peak
+
+It is an extension of the shell above the eyes.
+3.8 Lower Face Coyer
+
+It shall be of expanded polyurethenc foam, polyethylene or any other suitable material having similar properties.
+4.4 ReteDlioD System
+
+A detachable or integral part of the helmet covering the lower part of the face. 3.9 Visor
+A transparent protective screen extending over the eyes and covering part of the face.
+
+The criteria for selection 0'£ material for chin strap and headband shall be: sweat-resistant, nonirritant and shall not be known to cause skin disease.
+
+4.5 Metal Parts
+
+3.10 Goggles
+
+The metal parts in helmet shall be either inherently corrosion resistaDt or shall have been Transparent protectors that enclose and cover . treated for corrosion resistance. Such parts shall the eyes. show no sign of corrosion when subjected to test as specified in IS 9844 : 1981. 3.11 Basic Plane of the Human Head 4.6 Visor A plane at the level of the opening of the external auditory meatus ( external ear opening) and The criteria for selection of material for visor, the lower edge of the orbits (Io\\'er edge of the if provided, shall be in accordance with eye sockets ). IS 9973 : 1981.
+3.11 Basic Plane of the Headform
+
+5 SIZES
+~.1 Helmets shall be of the sizes matching to the sizes of headform of 500, S10, 520, 530, 540, 550,
+
+A plane which corresponds to the basic plane of the human head.
+3.13 Central Vertical Axis
+
+560, 570, 580, 590, 600, 610, 620, 630 and
+
+640 mm in accordance with IS 7692 : 1993. (; CONSfRUCTlONAL REQUIRIMJt.TS
+
+The line relative to human head or headform or helmet that lies in the plane of symmetry, and that is normal to the basic plane at a point equidistant from the front and back of tbe head or the headform or (for helmet) of the headform that simulates the head that the helmet is intended to fit ( Fig. 3D ).
+3.14 Refereace PI.ae
+
+6.t Geller.'
+'.1.1 The basic construction of the helmet shall be in tbe form a hard outer shell containio.
+additional means of absorbing impact enerlY and a retention system.
+
+or
+
+A construction plane parallel to the basic plane of the headform at a distance ,rrom it which is a function of the size of the headform.
+
+6.1.2 The protective helmet may be fitted with ear flaps and a neck curtain. It may also have a
+detachable peak, a visor and may also have lower face cover.
+
+a
+
+2
+
+IS
+
+~ISI
+
+: 1993
+
+6.1.3 No component or device shall be fitted to or incorporated in the protective helmet unless it i. desiped in such a wa'l that it shall not
+cauae injury and tbat, when It is fitted to or iacorporated in the protective helmet, the helmet still complies with the requirements of this standard. 6.1.4 The characteristics of the materials used in the manufacture of helmets shall be known not to undergo appreciable alteration under the inftuence of ageing, or of the circumstances of use to which the helmet is normally subjected, such as exposure to sun, extremes of temperature and rain. For those parts of the helmet coming into contact with the skin, the materials used should be known not to undergo appreciable alteration through the effect of perspiration or of toilet preparations. The materials known to cause skin troubles should not be used.
+1
+
+6.2.' There shall be no inward-facing sharp edges on the inside the helmet. RiJid projectiDS internal parts shall be covered With padding so that any stresses transmitted to the head are not hiahly concentrated. Rivet heads shall be radiused and shall not project more than 2 mm above the internal surface of the shell.
+
+or
+
+6.1.7 The components of the helmet which are intended to protect the head of the user shall be assembled such that they may not become easily detached or move under the conditions of the test as specified in 9.1. 6.3 Protective PaddlDg
+The protective padding shall cover aU the areas defined in 6.2.1 taking into account the require-
+
+ments given in 6.2.3.
+
+6.4 ReteDtioD System
+The helmet shallbe held in place on the wearer's head by means of a retention system which is
+
+6.% Shell The extent of the protection provided shall be as given in 6.2.1 to 6.1.7. 6.2.1 The shell shall cover all areas above plane AA and shall extend 'downwards at least as far as the lines CDEF on both sides on the headform ( see Fig. 2A ).
+
+secured under the lower jaw and is firmly attached to the sh ell,
+
+6.4.1 Chin Strap
+The strap shall not be less than 20 rom wide under a load of ( 150 N ± 5 ) N applied under the conditions given in F- 1.2.
+
+6.1.1 At the rear, the rigid parts and, in particular. the shell shall not be within a cylinder of diameter 100 mm, with axis situated at the intersection of the medium plane of symmetry of the headform and of a plane parallel to and 110 mm below the reference plane ( see Fig. 2B ).
+6.2.3 The helmet shall not dangerously affect the
+
+6.4.2 The chin strap shall not include a chin cup. 6.4.3 The device to open the retention system shall not be capable of opening other than as a result of a deliberate act. In the case of a pressfastener opening device, the press-fastener shall be recessed. that is, the surface to which the pressure is applied shall be fitted with a fairing about its whole periphery so that opening does not occur when the surface is pressed with a sphere of 100 mm diameter.
+
+wearer's ability to hear and shall conform to the requirements laid down In 9.5. Ventilanon may be provided for increasmg the comfort of the rider. The outer surface shall be perfectly smooth. Above the reference plane, the shape shall be in the form of a continuous, convex curve. except where shaping is provided for 6.4.4 The retention of the helmet on the head functional purposes. Below the reference plane, by the retention system shall be verified when irregularities in the cur~e shall be smoothly the test described in 9.6 is carried out. When a faired. The shell shall not Incorporate an Integral helmet subject to the test shall 'be that presentpeak, but may incorporate in integral lower face ing the least favourable conditions ( such as the cover. Where means for attaching a visor are not thickest padding, etc. ). provided, the profile at the front edge shall not prevent the wearing of goggles. 6.5 Perlphera' Vision 6.2.4 There shall be no external projections 6.S.1 The helmet shall be placed on the headgreater than 5 mm above the outer surface of the form ( He IS 7692 : 1993 ) corresponding to its shell. Where a goggle fitting is provided at the size by the procedure as specified in Annex B. rear of the helmet and is designed to be detachable. this requirement shall not apply to such a 6.5.2 In the conditions mentioned in 6.5.t, there shall be no occultation in the field of vision and fitting. shall satisfy the following requirements: 6.2.5 Any external projections other than pressa) Horizontally - Two segments of dihedral fasteners shall be smooth and adequately faired. angles symmetrical in relation to the Rivet heads shall be radiused and shall not promedian longitudinal vertical plane of the ject more than 2 mm above the outer surface of headform and situated between the the shell, 3
+
+18 4151 : 1993
+
+y
+
+A
+
+EkSIC
+
+PLA~E./
+
+I
+
+--H+ - -
+
+~--t---+-- C EN TRAl
+
+VERTICAL AXIS
+
+] 8 RE AR
+
+I
+
+A
+
+-_.-J
+2A FRONT
+
+SECTION HH
+SECTION AA-·
+
+/
+r
+N9'~
+
+All dimensions in millimetres. Hudf. . . A
+
+Size
+~OO
+
+X
+
+AC
+~O
+
+HD
+NN
+90
+92
+
+:!4
+:!S
+:!6 '17
+
+C
+E
+
+520 S40
+
+9]
+
+K2
+N~
+
+. ,(,
+99
+
+G
+J
+
+S60
+~70
+
+N6
+
+94
+
+:!7'S
+
+102'5 104
+107
+
+N7
+NS 90
+
+9.5
+9(,
+
+K
+M
+()
+
+SSO
+
+1M
+19
+30
+
+eoo
+620
+
+98 100
+
+J 10
+
+92
+
+Flo. 2 HBAD FORM reference and the basic planes. Each of b) Upwards -- A.dihedral angle defined by the
+these dihedral angles is defined by longitudinal vertical median plane of the head. form and the vertical plane forming an angle of not leis than 1050 with the median longitudinal vertical plane and whose edge is the straipt line L K ( see Fig. 2A, 2B, 3A and 3C). 4 reference plane of the headform nnd a plane forming an angle of not less than 70 with the reference plane and whose edse is the straight line Lit 4; the points L 1 and L. representing the eyes ( see Fi1!. ~A and 38 ).
+
+IS 41S1 : 1993 c) Downwards - A dihedral angle defined by the basic 'plane of the headform and a plane fomuoa an anale of not less than 450 with the basic plane and whose edge is the straight line Xl' K. (see Fig. 3A and 38 ). 6.6 Visor 7 WORKMANSHIP AND FINISH
+
+7.1 All edges shall be smooth and rounded. Any external or internal projection permitted under 6.2.4, 6.2.5 and '.1.6 shall be soft, smooth and adequately faired to other surfaces. 8 MASS
+8.1 The helmets with lesser mass are preferred and may be available with the increasing
+
+The requirements in regard to visor, if provided shall be as specified in IS 9973 : 1981.
+VERTICAL FIELD c;(.>7·
+
+,~'S·
+
+y
+
+I
+
+K
+
+~_t...... K2 _ _·
+
+-1
+
+REFERENC..E PLANE
+
+rx
+
+1
+
+BASIC PLAN_E_--#._-L.
+
+FRONT-.
+
+-: -CENTRAL VERTICAL
+
+HORIZONTAL
+FIELD
+
+AXIS
+
+10S· min.
+I
+
+' II 31 mm
+f ,.,. l _
+
+-r--
+
+l2
+
+REFERENCE
+. _ .._ . .. . _
+--PROJECTION OF EDGES OF DIHEDRAL ANGl oc.
+
+PLANE CROSS"SECTION
+
+.0.-
+
+FRONT HORIZONTAL FIELD
+
+I
+,
+
+l1
+
+'05.:~~1(1____ __ .. ~ -~J
+FRONT
+I(~
+
+!
+
+~PROJECTION
+FIG.
+
+.__.-. .__~_:_~~~.~~~~~N
+(I'
+
+OF EDGES DIHEORAl ANGLE f3
+
+3A PBItIPHDAL
+
+VISION
+
+5
+
+i
+
+-
+
+... ... .ca
+fIJ
+
+·
+
+BASIC
+
+PLANE
+
+,
+I
+LCENTRAL VERTICAL AXIS
+
+AXiS
+
+LVERTICAL
+
+MEDIAN PL ANE
+
+'--VERTICAL MEDIAN PLANE
+
+Flo. 3B PDIPHEJlAL VlSJOM-VanCAL FJELD
+
+FlO. 3C PnlPHEaAL VWON-HoRIZONTAL
+
+FJnD
+
+IS .jISt ~ 19fJ
+
+availability of more advanced composites and materials. However. lDaII or the complete helmet
+( without peak, visor aftd detachable lower face cover, if provided) shall not exceed 1 SOO 8.
+
+, PDFOaMANCE REQUIREMENTS
+9.1~TIIt
+
+The conditioned helmet tested shall meet the requirements, when tbe resultant acceleration ( RMS value of acceleration measured aloD, the three directions) measured at the centre of gravity of the headform shall be ISO s« (where'a .. -'·81 m/secl ) for any S milli seconds continuously and at no time exceeds 300 gn.
+
+<
+
+'.1.1 Typu 01 CoNlltlonlng Prior to auy type or further conditioniDg for mechanical tests, each helmet shall be subjected
+to solvent condltloning: a) So/"nt condltlollbtg - Take a cotton cloth approximately ISO mm square and a quantity approximatel)' 25 ml of a solvent conslsting of test llquid with ( 70 percent octane and 30 percent toluene). Uaina the cloth soaked in the solvent, apply the solvent to all those reaiODS of the outside surface of the helmet shell witbin 50 mm of the chin strap hinl' and keep these reglons wet within the solvent for 7·5 ± 2·5 seconds. Repeat the procedure on the remainder of the external surface includiDI any . chin guard, keeping these regions wet for 12-5 ± 2·5 seconds. No furtber conditioning or tatios be done durinB the followiDI 30 minutes.
+b) Ambitnt
+r-
+
+T_1e 1 C...ItI.... ~f S. .,les ( Clmue 9.1 )
+_____A.-
+
+NUIIt· ·, ReI.etl to ·· Teal C...lt..... _ ~
+
+Test
+
+Ambient Heat Low Tempera- Condi· Temture and tionilll perature Condi. HYlroDlelry tionin. Conditioning
+
+Ultra Violet Radiation CODditioniD, and Moisture CoDdI. tionjoa
+1
+
+Impul absorption Resistance to penetration
+Ri.idity R.eteatioD system 2 1
+
+4
+
+2
+
+1
+
+( temperature ad humidity) condltlollheg - The belmet shan be exposed to a tem~ature of 2S ± SoC and a relative hUIIUdity of 65 :I: S percent for at least 4 hours ill an oven.
+
+-To be tested under the coaditlcn which has liven the wont result. in impact absorption test.
+
+9.2 ....tuce-to-pe..tratioll Tea Helmet shall be subjected to test in accordance as two points within the area of protection at least 'IS mm distant from each other and from any earlier point of impact, after lubjeetiDI to process of conditionma which has liven the least, satiafactory results in impaet-absorption test. Durin,the test, the bead of the punch shall Dot come closer than S mm measured vertically to the headform.
+
+with the method specified in Annex D
+
+.c) H,a, condlt""''''g - The helmet shall be exposed to a temperature of SO ± rc for not less tbaa 4 hours and not more tban 6 hours in dry beat.
+d) Low·temperalll,e conditlonlng - The helmet shall be exposed to a temperature of-20 ± 2°C for not less than 4 hours and not more than 6 hOUR in a cold chamber.
+
+9.3 IlIPUtJ Tilt e) UltrtlVlolet-rtUllation condltloltbrg and The helmet shall be tested by 'the method presmoUtur. cOlKltlonlng - The outer surface cribed in ADUX Band ahall meet the following of the protective helmet shall be exposed requireaent8: to ultraviolet radiation by a 125 watt a) Alanl each axis. the deformation measurzenonfilJed quartz lamp for 48 houn at a ed under 630 N load shall Dot exceed by range of 25 em subsequently sprayin8 for 40 mm than that measured under the 4 to 6 hours with water at ambient tempeiDitial 30 N load. rature at the rate of 1 litre per minute, b) After restoration of 30 N load, the deforThe conditioned helmet shall be tested for mation measured shall Dot exceed by impact absorption test by the method described IS mm than that measured under the in Annex C. The first impact shall be carried out initial 30 N load. within 45 seconds. All the subsequent impacts shall be completed within Dot more than DJ-Ic Tnt 01 Retotloa System 5 minutes after lubjeetina to the conditions specified in '.1.1(a) to (e) above, and samples to Helmet shall be tested for their retention system by the method given in Annex F and it shall. be conditioned shan be as per Table 1.
+
+,.4
+
+7
+
+IS 4151.: 1993
+meet the following requirements: and the horizontal shall be at least So, with the point M situated below the horizontal plane passing through point N.
+
+a) The dynamic displacement of the point of application of the force shall not exceed 9.8 Flexibility of Peak 35mm. h) After two minutes, the residual displace- Where provided it shall be tested by the method ment of the point of application of the described in Annex H. The peak sball neither force, as measured under a mass of break nor become detached from the helmet. Its 15 ± 0-5 kg shall not exceed 25 mm, deflection shall be between 6 mm and 32 mm, c) Damage to the retention system shall be 10 SAMPLING AND CRITERIA FOR accepted provided that it is still possible CONFORMITY to take the belmet easily off the headform and that the requirements given in (a) and The method of sampling and criteria for (b) above are met. conformity shall be as per IS 9695 : 1980.
+
+9.5 Audibility Test
+The helmet shall be tested for their sound attenuation properties by the method given in Annex G. The sound transmission loss shall be not more than 10 dB oven the frequency range 250 to 2000Hz.
+9.6 Retention Test of Helmet The helmet previously conditioned at ambient temperature and humidity, shall be placed on and secured to the appropriate headform, selected from those listed in Fig. 2A and 28, in accordance with the requirements given in
+
+11 INSTRUCTIONS Each helmet shall be supplied with a printed card fixed with a tag having the following information: a) For adequate protection, the helmet shall fit closely and the chin strap shall be under tension at all times of vehicular
+
+use;
+
+Annex e-I.3.
+A device to guide and release a falling mass (the total mass being 3 ± 0-1 kg ) is hooked on to t he rear part of the shell in the median vertical plane of the helmet, as shown in Fig. 7. The falling mass of ( 10 kg ± 0'01 kg) is then released and drops in a guided free fall from a height of 0'50 m ± 0·01 m. After the test, the angle between the reference line situated on the crown of the helmet and the reference plane of the headform shall not exceed
+
+b) The helmet is made to absorb some of the energy of a blow by partial destruction of its component parts and even though damage may not be readily apparent, any helmet subjected to severe impact should be discarded; and c) To maintain the full efficiency of this helmet, there shall be no alteration to the structure of the helmet or its component parts. 11 MARKING 11.1 Each helmet shall be clearly and indelibly marked with the following information on the inside of the helmet: a) Manufacturer's name or trade-mark, b) Size, c) Year of manufacture, and d) Mass of helmet to the nearest 20 g.
+
+300.
+9.7 OpeniDg Angle ( Visor) Test
+The helmet, fitted with the visor being tested, shall be placed on a test headform of appropriate size, selected from those listed 10 Fig. 2A, in accordance with the provisions given in Annex C.l.3.
+
+11.1.1 BIS Certificate Marking
+The helmet may also be marked with the Standard Mark. Details are available with the
+
+When the visor is in the raised position, the ungle between the secant MN defined in Fig. 8
+
+Bureau of Indian Standards.
+
+8
+
+IS 4151: 1993
+
+ANNEX A
+( Clouse 2 )
+LIST OF REFERRED INDIAN STANDARDS
+IS
+1\"0.
+
+Title for
+Specification for electric horns automobiles ( second
+
+IS No.
+9779: 1981 9844 : 1987 meters
+
+Tille
+Specification for sound level
+
+1884 : 1981
+
+revision)
+
+7692 : 1993
+
+Specification for wooden headforms for testing of helmets
+
+(first revision)
+9695 : 1980
+
+Method of testing corrosion resistance of electroplated and anodized aluminium coatings by neutral sal t spray test
+
+Methods helmets
+
+for
+
+sampling
+
+of
+
+9973: 1981
+
+Speciflcation
+scooter helmets
+
+for
+
+visor
+
+for
+
+ANNEX 8 ( Clause 6.5.1 )
+POSITiONING OF THE HELMET OF THE HEADFORM
+B-1 The helmet is placed on a headform of appropriate size. A load of 50 N is applied on the crown of the helmet in order to adjust the helmet on the beadform. It sball be ascertained that the vertical median plane of the helmet coincides with the median vertical plane of the -headfonn.
+requirements for the minimum downward angle and the horizontal field of vision are satisfied.
+
+8-2.2 Requirements mentioned in 6.2.2 rclaung to the rear projection shall he met with.
+B-3 ]f the conditions mentioned in B-2 arc J10t met, the helmet is moved slightly from front to rear to seek a position where all the requirements are met. Once such a position is determined, 3 horizontal line is drawn on the shell at the level of the AA plane. This horizontal line shall determine the reference plane for the positioning of the helmet during the tests.
+
+)1..2 The front edge of the helmet is placed against a guage to check the minimum angle for the upward field of vision. The following points .are then checked. 8-2.1 The line AC and the ACDEF zone are ·covered by the shell (see Fig. 2) and the
+
+ANNEX C
+( Clause 9.1 )
+IMPACT ABSORPTION TEST
+
+-<:-1 DESCRIPTION OF TEST c-i.r Prladple Impact absorption. capacity is de!ern:tined by recording 8pmst tIme the acceleration Imparted to a headform fitted with the helmet, when ·dropped in guided Cree faU at ~ specified impact velocity upon a fixed steel anVil. ·C-l.1 Marti.. of Polatl of l.,.et Before conditioniDI, the points of impact shall be marked as indicated. in Fil. 4. ·C-l.3 POIItiOIdDI of the B....t alter ·-CODdltl_1JII "The helmet shall be positioned in accordance
+9
+
+with the requirements of Annex B on a hcadform of appropriate size selected from among those listed in C.2.1.5. The helmet shall then be tipped towards the rear so that the front edge of the helmet in the median plane is displaced by 25 mm; the retention system shall then be adjusted under the chin of the headform; if the system includes an adjustable chin-strap, the strap is tightened as much as possible.
+
+C·l.4 The test headform shall be so positioned that the designated point on the helmet is vertiCally above the centre of the anvil. The plane tangential to the point of impact shall be horizontal.
+
+IS
+
+~151
+
+: 1993
+CENTRAL VERTICAL AXIS REFERENCE PLANE
+----~ "-,
+
+",
+\
+\
+
+""
+\
+
+,,
+\
+
+\
+\
+
+fRONT
+
+\ \ \
+
+,
+,)
+f
+
+I
+
+/
+
+"
+
+»> -
+
+t ---.. .
+I
+I
+
+I
+
+I
+
+"
+
+·
+
+,
+I
+
+J
+
+I
+
+I
+
+... --, ,
+~
+
+, I
+I
+
+,
+
+\. .......
+
+_-- Flo. 41DBNTIftCAnON 0' POINT 0' IMPACT
+" ' - - _ - - - ' - - - - - WINCH MECHANISM
+
+I
+
+I_--.J
+
+REAR
+
+1-1-60...---- ElECTROMAGNETfC DROPPER
+
+ADJUSTABLE
+
+SUPPORTS
+
+'",.~----
+
+HEADFOAM SUPPORT
+
+DOllY
+
+GUIDE CABLESI GUIDE RODS
+!-!..!o.....----WIRE F'OR RECORDER
+DOLLY DAMPERS
+
+........~w.I---Jlt-- ANV-Il
+
+STEEL BASE
+(min. SOO kg)
+
+RUBBER SLAB
+
+FIG.
+
+5 TEST
+
+MACHI"! HIAD'OIlM
+
+Daop AISIMILY
+
+JO
+
+IS 4lSI : 1"3
+
+c.J APPAIlAI.US ( ·· J1I. 5 ) C.2.1 The test apparatus shall comprise of the,
+foJlowin,: a) A'base, b) An anvil rilidiJy fixed to a base, c) A free fall guidance system, d) A mobile system supportiol the helmeted
+
+C-2.1.5 HtadftH'IM
+The shape of the test headform to be used for the impact-ablOrpt,ion shall comply with the requirements of IS 7692 : 1993 Cor dimensions below and above the reference plane. The lene. ral characteristic. of the test headforms to be used shall be u given in the Table 2. Table 2 Ge8enl, Clluacterlltles or Test
+
+headtorm,
+
+e) A metal headform fitted with a trldirectional accelerometer and a measuring assembly, and f) A system by which the point of impact may be brought into correspondance with the centre of the anvil. e-2.1.1 Bau .The base shall be made of steel or concrete or a combination of these materials and have mass of at least 500 k,. It shall be so constructed that there is no signiflcant deformation of surface under the test load. No part of the base or anvil shall have a resonance frequency liable to affect the measure-
+
+H....... ( Claw. C-2.1.S )
+Sis.
+
+s,.w.
+A B J M 0
+~hall
+
+mm
+
+Ma.
+
+kl
+3"1 ± 0"10 4") ± 0·12 4"7 ± 0·14 S"6 ± 0"16 6·J ± 0"18
+
+500 .540
+S70
+
+600
+620
+
+NOTE - Headform of sizes not Jisted in Table 2 be tested with the next smallest headform size liven in Fia. 2.
+
+ments.
+'C-2.1.2 Amils e-2.1.2.1 The flat steel anvil sball have a circular impact face of 130 ± 3 mm in diameter. .C-2.1.2.2 The hemispherical steel anvil shall have an impact face of SO ± 2 mm in radius.
+C-1.1.3 Mobile Syste", and Gil/des
+
+C-2.1.6 The centre of gravity of the headform shall be near the point G on the central vertical axis at "I I t mm below the reference plane, as, defined in IS 7692 : 1993. RMS values of acceleration shall be measured along the three directions. The headform shall contain, near its centre of gravity, a housiDI for a tridirectional accelerometer, such that the inertial centre of tbe accelerometer shall be at the centre of gravity of the headlorm. C-3 IMPAcr VELOCITY The drop height shall be such that the uait the constituted by the beadform and helmet falls on test anvil at a velocity which immediately before impact shall be equal to 7;-0.0 m/s for anvils as given in C-2.I.Z.1 and 6~:'1~ anvils specified in C-2.1.2.2.
+-U.15
+
+The mobile system supporting the headform shall be such that its characteristics do not affect the measurement of acceleration at the centre of gravity of the headform, It shall also be such that any point in the area ACDEF can be positioned vertically above the centre of the anvil. C-2.J.4 Accelero'"tter and Measuring AlUlllbly The accelerometer shall be capable oCwitbstandIDg a maximum acceleration of 2 000 a. without damage. Its mass shall be SO 8. The measuring system including the drop assembly shall have a frequency response in accordance with the following requirements: a) Frequency response shall be flat between 0·1 Hz to 1000Hz within ± S dB (that is for a constant input acceleration with the frequency band. tbe output shall be constant within ± S dB ); b) Sampling frequency shan be minimum
+
+m/s for
+
+C-3.1 The velocity of the moving mass shall be measured between I em and 6 em before impact. to an accuracy of 1 percent. The acceleration apinat time, at the centre .of gravity oftbe beadrorm shall be measured as specifiN in C-J.l.4.
+C-4 METHOD C-4.1 SeIectIoII of Pomts of l..,.ct
+Each test shaU be carried out first with the flat anvil aad daen with the hemispherical anvil on the same helmet at two neiahbouriDI but . rate points. The distance between the two points shall be IS S mm except for the two points X and Kit for which tbe distance sballl~
+
+10 kHz;
+c) Minimum resolution of the equipment shall be I part in 2S6 putl or sreater; and -d) Overall error within frequency raDIO IhaII not exceed 2 percenL
+
+*
+
+6O±S mm,
+
+11
+
+IS ..151 : 1"3
+C-4.Z Six points of impact shall be defined for each type of helmet:
+a) In the frontal area, B and B. situated in the vertical plane of symmetry of the helmet and above point B; b) In the lateral area, X and X h at an angle of 450 rearwards and upwards: and
+c) P and PI' above the plane parallel to the base plane passing through point A.
+
+Table 3 SequeDee of TII&lq 1.,.et-AlJIorptlon.
+
+T.t
+
+( CIQllle C-4.3 ) AnU.
+Ambient Under Fla t then hernisphfrica I ......f
+
+any Flat then hemlshperical condition as
+
+Band SI X and Xl P and r,
+Band s, X and Xl
+
+IIIttact
+
+mentioned in '.1.1 (3) to (e) Heat Flat then hemispherica I
+
+Low tempera-
+
+ture
+
+Fla t t ben bem ispherlcal
+
+C-4.3 The test sequence 'shall conform to the Table 3.
+
+Ultra-violet Flat then hemispherical radiation and moisture
+
+Band Ba X and A',
+Band Bl
+
+X and Xl
+
+ANNEX D ( Clause 9.2 )
+U8ISTANCE TO PENETRATION TEST
+
+1>-1 PROCEDURE
+0-1.1 The protective helmet shall be placed, with an initial load of 10 N, on a headform oriented in such a way that the plane trangontial to the shell at the point selected for the test is substantially horizontal. A meta) punch with a conical head rounded at the top shall be placed vertically to touch the shell at the point selected and held in position by a ring. A metal drop hammer shaD rail on the top of the punch, and the depth to which the point penetrates into the shell shall be measured by means of an inertiafree device, such as a photoelectric device, indicating the minimum vertical distance reached, in this test between the head of the punch and the head form.
+
+0-1.2 The testing device mentioned in D-l.1" shalt have the following characteristics: Mass of punch 0·3 ± 0·01 kg 60 ± 10 AnIle of cone forming punch head Radius of rounded top O·Smm of punch head Mass of drop hammer 3 ± 0·025 kg Height of fall measured I ± 0·005 m between top face of punch and lower face of drop hammer Between 45 and SO, Hardness of tip Rockwell. Scale C 40mm Minimum cone height
+
+ANNEXE
+( Clmu, 9.3 )
+RIGWITY TEST
+
+&-1 PROCEDURE
+&-1.1 The helmet, after undergoing ambienttemperature and humidity conditioning, shall be placed between two parallel plates by means of which a known load can be applied aloD8 the longitudinal axis (Ii.ne LL in tile fiJUre below ) or the transverse axis (line Tl' in the 19ure below). An initial load ot 30 N sball be applied, and after two minutes the distance between the plates shall be measured. The load shall then be increased by 100 N every two minutes to a maximum 630 N. After t\'(O minutes of application of the 630 N load, the distance between the plates shall be measured. . E-1.2 The load applied to the plates shall then be reduced to 30 N again and kept at that value
+
+L
+
+f
+
+l
+
+or
+
+for five minutes; the distance between the plates. shall then be measured.
+
+E-l.3 The helmet used for the test along the' longitudinal axis shall be a new helmet and another Dew helmet shall be used for the test alon. the transverse axis.
+
+12
+
+154151 : I""
+
+ANNEX F
+( Clause 9.4 )
+DYNAMIC TEST OF THE RETENTION SYSTEM F.l PROCEDURE prescribed in C.l.3.
+F-l.l The
+helmet
+
+of application of the Coree.
+shall
+
+be
+
+positioned
+
+as
+
+P-l.2 In this position the helmet shall be held by the shell (,,, Pis. 6) at penetration point of the vertical axis paIIin. throUJh the centre of gravity of the headform. The headrorm is equipped with a load-beariDI device aligned with the vertical axis passinl through the centre of aravity of the headform and with a device to measure the vertical displacement of the point
+
+F-l.3 A uide and arrest device for a fallin. mass ahal then be attached below the headform, The mass of the headCorm so equipped in this ,yay shall be IS ± 0·5 kg; this produces the preloading oa the retention systemfor determinmg the position from which the vertical displacement of the point of application of the force shall be measured.
+'-tA The Calling mass- of 10 ± O· 1 kg shall then be released and shall drop in a guided free fall from a height of 750 ± 5 mm,
+
+f
+
+- ---
+
+·--L
+
+FIXED HELME'
+
+SUPPORT
+
+"""---++~~I+--
+
+HEAOFORM
+
+DISPLACE MENT
+
+RECORDER
+
+Iv-------~W---DRO~
+
+RELEASE
+
+FhL LING MASS (10 kg)
+
+I M1r---tt--t-+t-------+.-U-_ GU I DE S
+
+FlO. 6 DYNAMIC TEST 0' RIIT£NTIO~ Sysrl..
+
+IS
+
+18 .cl51 : '''3
+,.
+
+,
+
+600mm---...
+
+I
+PEF'. LINE 51TUATEO ON THE HELMET-
+
+I TWISTED , STEEL \-/IRE\ J mm </; ....
+
+l,
+
+600mm
+
+...............a--_
+
+1
+
+FRAME
+FALLING
+
+MASS,10k;
+
+300mm
+
+r
+BASE
+A
+
+J
+~
+
+-rr-r:
+/)
+
+-yE
+
+51TUATEO ON
+HELMET
+
+REF LINE
+
+REF.
+PLANE
+
+AFTER THE TEST
+SECTION A-A
+
+FIG.
+
+7 RETENnoN TIlT APPARATUS
+CENTRAL YERTICAL AXIS
+
+/---
+
+--!i.Q!i!.ZONTAL
+
+I
+
+I
+I
+
+The secant Iine MN is the ItWaht Hoe joinina the points or the upper and lower edges of the visor containea in the median vertical plane of the helmet.
+Flo.
+
+I I
+
+8 TIiSDNG
+
+0' TRB ANOL. 0' OPINING or THE VISOR
+
+14
+
+IS ~151 : 1993
+
+ANNEXG
+( Claus, 9-5 )
+AUDIBILITY TEST
+-«;.1 APPAUTUS
+0.2 PROCEDURE
+
+-(;.1.1 Meuuilag Apparat..
+Measuring apparatus shall consist of a headform conformiJ;lg to IS 7692 : 1993 and sound level meter in accordance with IS 9779 : 1981. The microphone of sound level meter shall .be fitted at a place corresponding to the right or left human ear's location.
+NOTE - For this test weiahtina network Curve A shall be used.
+
+·G.l.2
+
+So_ Source
+
+The sound surface silall be a' horn conforming to Type 2A of IS 1884 : 1981 (which has sound pressure level range of 90 to 115 dB(A). The sound source shall be located so that sound is incident from back of the headform.
+
+G-2.1 This test shall be carried out under the prevailing atmospheric conditions and the back_ro~nd noise level shall be such that the reading !ndlcated on the sound level meter by the noise IS at least 10 dB of below that of the horn sound level. This test shall be carried out in an open space in which there is no obstacle within a radius of 12 m and no acoustical focussing affects or nearby parallel walls, The horn shall be mounted 1·2 m above the ground and shall be fixed in n rigid manner on a base whose mass shall be at least 10 times that of the 'lorn and not less than J5 kg and shan be adjustable side ways and up and down. The sound waves are emitted from the horn by using suitable 12 V de power supply and are directed towards the rear of the headform at the distance of 2 nt. The t\VO readings are taken with and without helmet. The difference shall be recorded to the nearest dD.
+
+ANNEX H
+( Claus, 9.8 )
+TEST FOR FLEXIBILITY OF PEAK
+
+H.l PROCEDURE H.l.1 The helmet shall be left on the headform used for the test described in Annex D and · loaded with a load of 120 N to hold it firmly in
+place. A mass carrier having a mass of 114 g shall be suspended from the front edge of the peak ants centre by means of small hook and a .light strong thread passing over a pulley. The
+
+position of the pulley shall be adjusted so that the thread is perpendicular to the peak at its point of attachment. A mass of I kg shall be placed gently on the carrier and left for 2 minuttes, after which time the resulting movement shall be measured by means of an index attached to the thread below the pulley and moving over a fixed vertical scale .
+
+IS
+
+IS 4151 I lt93
+
+ANNEX
+
+J
+
+(Forewtwd)
+COMMInKE COMPOSITION
+
+Fire Plptia, Sectional Committee, CaD 22
+CMitIIa
+
+RI/Jt".,iII,
+MiDlstry of Home AfFain
+G.... AI. ( aPSF )
+~IIDi.try
+
+Pm. AD.,.....
+MMHt,
+AIU'~.1fT hranoTO.
+AuldAft
+
+of aailway.
+DUD
+
+S88. D. P. DBATRAJt
+SUI
+
+S"IS.N. c.AK8A.oa2Y SIlU B. L. C.OVOBaV' S"I B. K. SIN'Y ( SUI S. M. D.AI
+
+SIIOVUft OntOD (AI"""',)
+
+AI,,,,..,, )
+
+Tariff Advilory Commi'l.e, Madr_ Oil ucI Natunl 0 .. Co_millIOn, Dehra
+
+Eurek. Fir.tecb Pvt L&d 80mbay Urban Developmeot D;partm,ot, Govenm~Dt of Mabaraahtr.,.
+MUDiclpal Corpontloo or Delhi, Delhi Bbabha Atomic a . .arch OeDtre ( Fire Senice ), Bombay Home DepartmeDt ( Fir. Service ), GovemmfDt or Tamlludu
+Natioaal Airport Authority. New Delhi Home (Police Departm.Dt), Govenment Hyderabad
+10m bay
+
+8_u R...... R. Dm8O'1'OB
+DJa)IC'I'Oa 01'
+
+8. K. D···I SHU I.. C. SRABK. ( AIUruI, )
+naoBLAo'!'
+
+DuO't'y D...cToa ( MllrHt, )
+EQolPllD'r .
+
+Sl:lfIoa FlU OI7lOD ( . . " . . , , )
+D,altC'rO. G. . . . .L 01' FlU' S··VJca
+
+or
+
+Andhra Pradesh,
+
+DJIPUTY DIUOI'OR (
+SUI
+
+8·· 1 P. N. Gao··
+
+c. P. GosAIlf
+
+Alt".." )
+~l',,"")
+
+Sa.IJ. S.JAIISJmD.J1
+8.al C. GlfAlfRAJ ( SOl P. KHAnA S8.1 D.}. KUI.KAR.l
+
+CPWD ( Electrical ), New Delhi la penoDal capacity. (J-1916 CItil,tI!!J.,. P.,k, ~iw Ddlti ) Steela.e IDChal1riel Ltd. l Minima. DivlJioD ), Bombay
+
+Ssal S. N. KtnfJ)u
+MASAO.1CO DJR.CTOB TBOlIlflCAL EXIIOOTIVII: ( SURI G. B. MpoI'
+
+Jaya Sbr" T.xtil(. & IDdulcriel, Ri,bra Muaicipal CorponaioD ofG,.ater Bombay ( Bombay Fire Srilade ),. Bombay Fir. & Saftty .'\pplicuace Co, Calcutta Avon Servicn ( ProctuetiOD aDd AleDCies ) Pvt Ltd, Bombay
+) 8t... Authority
+
+AUnuU )
+
+In ..nonal capacity. ( C-231 S.".,,,., A/Mrlm,,,ls,
+
+}I,", D.llti
+
+M..1rtr ViM,
+
+I,
+
+SURI
+
+R. K.
+
+MIS.A
+BADV
+
+S881
+
+Svn ..s
+
+SURI
+
+Au.ITA.T
+
+( AI"",." )
+
+P. N. P·· OIIAL Il(s.acroa a....L (Fla.)
+PAT.AX
+
+V. ( ~lInal, )
+
+or ladia ( Bokaro Steel Plant), New Delhi
+
+Central IDdustrial Security Force, MiDistry of Hom. AfFain
+Weat Bfopl Fir. SerYict', Calcutta The laedtutioD or Fir. Eailneen ( India), New Delbi
+
+S··I B.
+
+PaUlD.NT
+GanRAL S.O··1'.BY ( ,41",,..,, S81\' R.. R. RAO CoL V. R. BAlfABATTI (
+
+)
+
+S... H .. ariB S.LOT SBJU U. SaN Bnnr P. H. SSTJII'A Sanl N. T. PANJ\VAN( ( SaRI B. J. SRAB SaBI A. M. SUAB ( All""'" ) 5·· 1 AaBO': SB£BM. SSBI A. K. N ·· DI ( AII"tNI, ) Sual R. C. SaARMA Dn T. P. SUA· · A On A. K. GOPT A ( Allt,n4l, ) Sua) SUlflL DA. SRRI M. C. P. SJNHA ( Alt"n.', )
+SaBl
+
+Alt,,"", )
+
+MiDiatry or Defeoce ( DOl)
+Vija, Fire Protection Sy.tem. Pvc Ltd, Bomba)' Directarate GeoeraJ or TecbDleal De.elopmeat, N.w Delhi Koov'!rji De,·.hi It Co Pvt Ltd, Bombay
+Ncwage I ndUit. ie., Gujarat Mathar &. Platt ( India ) Ltd, Bombay Directorate QeDeral of Suppliel aad Dis~II, New Delhi Central 8uildiDi Retearcb Institute (CSla ), Roorkee
+
+All",.." )
+
+MecaUul'lical' ED,ineedDI CODI\lltutl ( India) Ltd, RaDChi
+
+J. N. VAKIL S8a. K. RAVI ( A11"ntd, ) SURI T. YOO"W~RA SDRTJOBN TAEn (AlI"nal' ) S·· I Y. R. T~A, Director ( Civ Rna. )
+
+SaBI TRAIT SOB 8BRt D. N.ool
+
+( ~IU''''t )
+
+Surex ProduetJoD ~ Sal ..
+
+'vt Ltd,' Calcutta
+
+Tariff AdvilOry Committee, Bombay
+Steel Authority oIlDdia Ltd ( Rourkela Steel Plant ), Rourkela Director General, BIS ( E1t-qIiI;o M,mb" )
+
+Sur,t.ry H···· T KUJlAR Joint Director ( Civil Eall )t DIS
+SSAI
+
+( CrfJI;n,,,d
+
+Oil
+
+1'.,' 17 )
+
+16
+
+IS ..J51 : 1993
+( Coal;""'~ f,om
+
+P.,' 16 )
+Helmet Subcommittee, CED 22 : S
+RI/WISlntin,
+CODcaad Arai Privdte Ltd,
+~I.dral
+
+c."",r
+SRal R.
+RAMAKRISHNAN
+
+Flu AMla.
+SURI
+
+K. S. 8. a.oa," AJ' ( Altem«" I. Sbri a. aalDakrl.hnan ) S8DI KO~I" 8. AaoB. 8··1 S. K. DA.OAll P.o.. DJJf· · MOB".
+SU1I.I Sual A. P. AOAnWAL ( 58al R. B. K80. . .A 8BBI M. K.t7aA~.
+
+M""Ht,
+
+P.
+
+P.JAIM
+
+:\eroplast Co, New Delhi MiDiltrI of Surface Transport, New Delhi l&dian D.dtutc or TechDOl~t New Delhi Minim)' or Home Aa.in, New Delhi Mine. Service Corporatioo. Calcutta Gadpt. Jodia, Faridabad
+
+.-tlt,r,..', )
+( Alternd/, )
+Bombay Fire Brigade, Bombay
+
+SBaJ
+
+88.1 M. MI··· A
+
+D,J. ItULKA·· t
+
+a,
+
+SBRI U. S. NIGAM SIIBI I. N. DAI ( SaRI 8. PA~BAK SUBI BaIJIlID·· RAt SUI P. N. RAllO. .
+
+AlUrn.', )
+
+Min .. Salety Appliances Ltd. Calcutta CeDtral Mining Rf.~arch Station ( CSIR ), Dhanbad
+BeDlal Fire Service., Calcutta Uureau of Police Research at DevelopmeofL.Ne\v Delhi Automoti\·. Research Allociation of India, 1'00na
+
+SHal G. C. S.AlaIlA
+SHU
+
+Coal I nd ia Ltd, Calcutta
+
+A. R. W.
+
+HOSSAJlf (
+
+All,rn.t, )
+Steel Authority of India Ltd, New Delhi
+
+Saul SHIV KUKIJI SSIlI J. R. 81.BA ( 5.81 \·00. . . KVXAR SnAll.A
+. 8SBI
+
+.41,,,..,, )
+(
+
+D.C.A.Vno. . . 8Hftt K. RAKCBANDJt.\N
+
+J. N. JouB'Alt I
+
+Directorate General of Mines Safety. Dhanbad
+~Iinistry of
+
+All",.." )
+( AII,rlltJl, )
+
+Defence ( R&D ), New Delhi
+
+17
+
+Bureau
+
+or Indian Standards
+
+DIS is a statutory institution established under the Bureau of Indian Standards Act, 1986 to promote harmonious development of the activities ofstandardization, marking and quality certification ofgoods and attending to connected matters in the country.
+
+COPYrilbt
+BIS has the copyright of all its publications. No part of these publications may be reproduced in any form withoutthe prior permission in writing ofBIS. This does not preclude the free use, inthe course of implementing the standard, of necessary details, such as symbols and sizes, type or grade designations. Enquiries relating to copyright be addressed to the Director (Publications), BIS. Review of IDdl.n Standards
+
+Amendments are issued to standards as the need arises on the basis ofcomments. Standards are also reviewed periodically; a standard along with amendments is reaffirmed when such review indicates that no changes are needed; if the r.eview indicates that changes are needed. it is taken up for revision. Users of Indian Standards should ascertain that they are in possession ofthe latest amendments or edition by referring to the latest issue of 'BIS Catalogue' and 'Standards: Monthly Additions'.
+. I
+
+This Indian Standard has been developed from Doc: No.' CED 22(5275 ).
+Amendments Issued Since Publication
+Amend No.
+
+Date of Issue
+
+Text Affected
+
+BUREAU OF INDIAN STANDARDS
+Headquarters:
+
+Manak Bhavan, 9 Bahadur Shah Zafar Marg, New Delhi ) 10002 Telephones: 2323 0131,2323 337S, 23239402 Website: www.bis.org.in
+Regional Offices : Telephones
+
+Central : Manak Bhavan, 9 Bahadur Shah Zafar Marg NEWDELHI I 10002 Eastern : 1/14 C. I. T.. Scheme VII M, V. I. P. Road, Kankurgachi
+KOLKATA 100054
+
+23237617 { 23233841
+23378499,23378561 { 23378626,23379120 260 3843 { 2609285
+
+Northern: SC033S-336,Sector34-A,CHANDIGARH 160022
+
+Southern: C. I. T. Campus, IV Cross Road, CHENNAl600 113
+Western : Manakalaya, E9 MIDC, Marolt Andheri (East) MUMBAI400 093
+
+22S4 1216,2254 1442 { 22542519.2254 2315 28329295.28327858 { 28'327891,28327892
+
+Branches: AHMEDABAD. BANGALORE. BHOPAL. BHUBANESHWAR. COIMBATORE. FARIDABAD. GHAZIABAD. GUWAHATI. HYDERABAD. JAIPU~ KANPUR. LUCKNOW. NAGPUR. NALAGARH. PATNA. PUNE. RAJKOT. THIRUVANANTHAPURAM. VISAKHAPATNAM. .,
+Prinled at New India Printina
+
+-----------Pres'.
+
+Kburja, India
+
+
