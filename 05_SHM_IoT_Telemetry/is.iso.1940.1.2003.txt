@@ -1,0 +1,1589 @@
+isnso 1940-1
+
+: 2003
+
+[Superseding IS 11723 (Part 1) : 1992]
+
+'jf/'<rf) 2/
+
+JOfF1 Cjj
+
+~ q;q~
+
+- ~ (~) ~ 1f ~ Cb'T ~Oldl 3l1lalT3lT .
+cpr ftd 611 ..:J
+;wI
+
+1
+
+'fi~t'1"'t
+
+qc qft fill1lRlIi atR ~~Iq"'t
+
+Indian Standard MECHANICAL VIBRATION - BALANCE QUALITY REQUIREMENTS FOR ROTORS IN A CONSTANT (RIGID) STATE
+PART 1 SPECIFICATIONS AND VERIFICATION OF BALANCE TOLERANCES
+
+ics
+
+21.120.40
+
+©SIS2oo8
+
+BUREAU OF INDIAN STANDARDS
+MANAK SHAVAN, 9 SAHADUR SHAH ZAFAR MARG NEW DELHI 110002
+April 2008
+. ". ~ ..
+"
+
+Price Group 11
+
+·
+
+·
+
+·
+
+e.
+
+·
+
+·
+
+·
+
+Mechanical Vibration and Shock Sectional Committee, MED 28
+
+NATIONAL FOREWORD This Indian Standard (Part 1) which is identical with ISO 1940-1 : 2003 'Mechanical vibration Balance quality requirements for rotors in a constant (rigid) state - Part 1: Specification and verification of balance tolerances' issued by the International Organization for Standardization (ISO) was adopted by the Bureau of Indian Standards on the recommendation of the Mechanical Vibration and Shock Sectional Committee and approval of the Mechanical Engineering Division Council. This standard supersedes IS 11723 (Part 1) : 1992 'Mechanical vibration - Balance quality requirements of rigid rotors: Part 1 Determination of permissible residual unbalance (first revision)'.
+
+The text of ISO Standard has been approved as suitable for publication as an Indian Standard without
+deviations. Certain conventions are, however, not identical to those used in Indian Standards. Attention is particularly drawn to the following: a) Wherever the words 'International Standard' appear referring to this standard, they should be read as 'Indian Standard'. b) Comma (,) has been used as a decimal marker in the International Standards, while in Indian Standards, the current practice is to use a point (.) as the decimal marker. In this adopted standard, reference appears to the following International Standard for which Indian Standard also exists. The corresponding Indian Standard, which is to be substituted in its respective place, is listed below along with its degree of equivalence for the edition indicated:
+
+International Standard
+ISO 1925 : 2001 Mechanical vibration Balancing - Vocabulary
+
+Corresponding Indian Standard
+ISIISO 1925 : 2001 Mechanical vibration - Balancing - Vocabulary
+
+Degree of Equivalence
+Identical
+
+The technical committee responsible for the preparation of this standard has reviewed the provisions of following International Standard referred ln this adopted standard and has decided that it is acceptable for use in conjunction with this standard:
+International Standard
+ISO 1940-2 : 1997
+
+Title
+
+Mechanical vibration - BaJance quality requirements of rigid rotors - Part 2: Balance errors
+
+Technical Corrigendum 1 to the above International Standard has been given at the end of this publication. For the purpose of deciding whether a particular requirement of this standard is complied with, the finaJ value, ~ed or calculated, expressing the result of a test or analysis, shall be rounded off in ~ with IS 2 : 1960 'Rules for rounding off numerical valueS (revised)'. The number of significant p\aces retained in the rounded off Value should be the same as that of the specified value in this standard.
+
+ISIISO 1940-1 : 2003
+
+Indian Standard
+MECHANICAL VIBRATION - BALANCE QUALITY REQUIREMENTS FOR ROTORS IN A CONSTANT (RIGID) STATE
+PART 1 SPECIFICATIONS AND VERIFICATION OF BALANCE TOLERANCES
+
+1
+
+Scope
+
+This part of ISO 1940 gives specifications for rotors in a constant (rigid) state. It specifies a) b) c) balance tolerances, the necessary number of correction planes , and methods for verifying the residual unbalance.
+
+Recommendations are also given conceming the balance quality requirements for rotors in a constant (rigid) state, according to their machinery type and maximum service speed. These recommendations are based on worldwide experience. This part of ISO 1940 is also intended to facilitate the relationship between the manufacturer and user of rotating machines , by stating acceptance criteria for the verification of residual unbalances. Detailed consideration of errors associated with balancing and verification of residual unbalance are given in ISO 1940-2. This part of ISO 1940 does not cover rotors in a flexible state. The balance quality requirements for rotors in a flexible state are covered by ISO 11342.
+
+2
+
+Normative references
+
+The following referenced documents are indispensable for the application of this document. For dated references, only the edition cited applies . For undated references , the latest edition of the referenced document (including any amendments) applies. ISO 1925:2001, Mechanical vibration ISO 1940-2, Mechanical vibration Balancing Vocabulary Part 2: Balance errors
+
+Balance quality requirements of rigid rotors -
+
+1
+
+ISIISO 1940-1 : 2003
+
+3
+
+Terms and definitions
+
+For the purposes of this document, the terms and definitions given in ISO 1925 apply. For the convenience of users, some of these definitionsare cited below.
+NOTE Some of these definitions are at present under review.
+
+3.1
+balancing procedure by which the mass distribution of a rotor is checked and, if necessary, adjusted to ensure that the residual unbalance or the vibration of the joumals and/or forces on the bearings at a frequency corresponding to service speed are within specified limits [ISO 1925:2001, definition4.1] 3.2 unbalance condition which exists in a rotor when vibration force or motion is imparted to its bearings as a result of centrifugal forces [ISO 1925:2001, definition3.1]
+
+3.3
+Initial unbalance unbalance of any kind that exists in the rotor beforebalancing [ISO 1925:2001, definition 3.11]
+
+3.4
+residual unbalance final unbalance unbalance of any kind that remainsafter balancing [ISO 1925:2001, definition 3.10]
+
+3.5
+resultant unbalance vector sum of all unbalance vectors distributedalong the rotor
+NOTE 1
+
+seenotes to definition 3.6.
+
+[ISO 1925:2001, definition3.12]
+NOTE 2 This can be expressed as
+
+where
+
+fj r is the resultant unbalance veelDr (g·mm); fj k are the individual unbalance vectors. numbered 1 to K.
+
+3.6
+resultant moment unbalance vector sum of the moments of all the unbalance vectors distributed along the rotor about the plane of the resultantunbaJanee
+
+2
+
+1811501940-1 : 2003
+
+NOTE 1 The resultant unbalance together with the resultant moment unbalance describe completely the unbalance of a rotor in a constant (rigid) state. NOTE 2 The resultant unbalance vector is not related to a particular radial plane, but the amount and angular direction of the resultant moment unbalance depend on the axial location chosen for the resultant unbalance. NOTE 3 The resultant unbalance vector is the vector sum of the complementary unbalance vectors of the dynamic unbalance. NOTE 4 The resultant moment unbalance is often expressed as a pair of unbalance vectors of equal magnitude, but opposite directions, in any two different radial planes. NOTE 5 This can be expressed as
+
+where Pr is the resultant moment unbalance (g·mm2 ); are the individual unbalance vectors, numbered 1 to K;
+
+ii 1
+
+; Uris the axial position vector from a datum mark to the plane of the resultant unbalance fj r ;
+Z
+
+k
+
+is the axial position vector from the same datum mark to the plane of fj k · Adapted from ISO 1925:2001, definition 3.13.
+
+NOTE 6
+
+3.7
+couple unbalance pair of unbalance vectors of equal amount but opposite angles, in two radial planes, forming a moment unbalance with the plane distance
+
+3.8
+dynamic unbalance condition in which the central principal axis has any position relative to the shaft axis
+NOTE 1 In special cases it may be parallel to or may intersect the shaft axis.
+
+NOTE 2 The quantitative measure of dynamic unbalance can be given by two complementary unbalance vectors in two specified planes (perpendicular to the shaft axis) which completely represent the total unbalance of the rotor in a constant (rigid) state. NOTE 3 Adapted from ISO 1925:2001, definition 3.9.
+
+3.9
+amount of unbalance product of the unbalance mass and the distance (radius) of its centre of mass from the shaft axis
+NOTE Units of amount of unbalance are gram miUirnetres (g·mm).
+
+[ISO 1925:2001, definition 3.3)
+
+3.10 angle of unbalance polar angle at which the unbalance mass is located with reference to the given rotating coordinate system, fIXed in a plane perpendicular to the shaft axis and rotating with the rotor
+[ISO 1925:2001, definition 3.4)
+
+3
+
+ISIISO 1940-1 : 2003
+
+3.11
+unbalance vector vector whose magnitude is the amount of unbalance and whose direction is the angle of unbalance
+
+[ISO 1925:2001, definition 3.5]
+
+3.12
+state of a rotor state determined by the unbalance behaviour with speed, the types of unbalance to be corrected, and the ability of the rotor to maintain or to change the position of its mass elements and their centres of mass relative to each other within the speed range
+NOTE 1 Unbalances in most cases to not change considerably with speed . Contrary to the definitions used up to now (ISO 1925) even modal unbalances are not speed dependent. Only a special cases do unbalances change considerably with speed. NOTE 2 Mass elements are useful means to describe the mass distribution of a rotor and possible changes with speed. Mass elements can be finite elements. or parts or components. NOTE 3
+
+The rotor state is also influenced by its design . construction and assembly.
+
+NOTE 4 The response of the rotor to unbalance can change with the speed range and its bearing support conditions. The acceptability of the response is determined by the relevant balance tolerances. NOTE 5 The speed range covers all speeds from standstill to the maximum service speed . but can also include an overspeed as a margin for service loads (e .g. temperature, pressure. flow). NOTE 6 With regard to balancing. only changes in the position of rotor mass elements not symmetric to the shaft axis need to be considered.
+
+3.13
+constant (rigid) rotor state state of a rotor where the unbalances are not changing considerably with speed, only the resultant unbalance and/or the resultant moment unbalance are out of specified limits, and the position of all mass elements of the rotor relative to each other remains sufficiently constant within the speed range
+NOTE The unbalance of a rotor in its constant state can be corrected in any two (arbitrarily selected) planes.
+
+4
+
+Pertinent aspects of balancing
+
+4.1 General
+Balancing is a procedure by which the mass distribution of a rotor is checked and, if necessary. adjusted to ensure that the residual unbalance or the vibration of the journals and/or forces at the bearings at a frequency corresponding to service speed are within specified limits. Rotor unbalance can be caused by design, material. manufacturing and assembly. Every rotor has an individual unbalance distribution along its length. even in a series production.
+
+4.2
+
+Representation of the unbalance
+
+One and the same unbalance of a rotor in a constant (rigid) state can be represented by vectorial quantities in various ways. as shown in Figures 1a) to 1f). Figures 1a) to tc) show different representations in terms of resultant unbalance and resultant couple unbalance. whereas Figures 1d) to 1f) are in terms of a dynamic unbalance in two planes .
+NOTE 1 The resultant unbalance vector may be located in any radial plane (without changing amount and angle); but the associated resultant couple unbalance is dependent on the location of the resultant unbalance vector.
+
+ISIISO 1940-1 : 2003
+
+NOTE 2 The centre of unbalance is that location on the shaft axis for the resultant unbalance, where the resultant moment unbalance is a minimum.
+
+If single-plane balancing is sufficient (see 4.5.2), or when considerations are made in terms of resultant/couple unbalance (see 4.5.4), the representation in Figures 1a) to 1c) is preferable. In the case of typical two-pIane considerations, the representation in Figures 1d) to 1f) will be advantageous.
+
+Dimensions in millimetres
+
+·
+In
+
+o
+
+a)
+
+A resultant unbalance vector together with an associated couple unbalance in the end planes
+
+b)
+
+Special case of a), namely unbalance vector located at mass centre eM (static unbalance), together with an associated couple unbalance in the end planes
+
+I
+
+c)
+
+Special case of a), namely resultant unbalance vector located at the centre of unbalance CU. The associated couple unbalance is a minimum and lays in a plane orthogonal to the resultant unbalance vector
+
+d)
+
+An unbalance vector in each of the end planes
+
+5
+
+ISIISO 1940-1 : 2003
+
+9
+
+e)
+
+Two 90· unbalance components in each of the end
+planes
+
+f)
+
+An unbalance vector in each of two other planes
+
+·
+b
+
+Unbalance is 5 g·mm . Unbalance is 1,41 g·mm. Unbalance is 3,16 g·mm. Unbalance is 2,24 g·mm . Unbalance is 1,12 g·mm .
+g h
+
+Unbalance is 3 g·mm. Unbalance is 1 g·mm. Unbalance is 2 g·mm. Unbalance is 2,69 g·mm.
+
+e
+d
+
+·
+
+CM is the centre of mass. CU is the centre of unbalance.
+
+Figure 1 - Different representations of the same unbalance of a rotor in a constant (rigid) state
+
+4.3 Unbalance effects
+Resultant unbalance and resultant moment unbalance (resultant couple unbalance) have different effects on forces on the bearings and on the vibration of the machine. In practice. therefore. both unbalances are often considered separately. Even if the unbalance is stated as a dynamic unbalance in two planes, it should be noted that in most cases there will be a difference in effects if the unbalances dominantly form either a resultant unbalance or a resultant couple unbalance.
+
+4.4 Reference planes for balance tolerances
+It is desirable to use special reference planes to state balance tolerances. For these planes, only the magnitude of each residual unbalance must stay below the respective tolerance value. whatever the angular position may be. There are always two ideal planes for balance tolerances for a rotor in a constant (rigid) state. In most cases these planes are near to the bearing planes. Moreover, the aim of balancing is usually to reduce vibrations and forces transmitted through the bearings to the environment. In order to facilitate this approach. this part of ISO 1940 takes the bearing planes A and B as reference planes for balance tolerances (tolerance planes).
+
+4.5 Correction planes
+4.5.1 General
+
+Rotors out of balance tolerance need correction. These unbalance corrections often cannot be performed in the planes where the balance tolerances were set, but need to be performed where material can be added. removed or relocated.
+
+6
+
+ISIISO 1940-1 : 2003
+
+The number of necessary correction planes depends on the magnitude and distribution of the initial unbalance as well as on the design of the rotor, for instance the shape of the correction planes and their location relative to the tolerance planes.
+
+4.5.2
+
+Rotors which need one correction plane only
+
+For some rotors, only the resultant unbalance is out of tolerance, the resultant moment unbalance is in tolerance . This typically happens with disc-shaped rotors, provided that the bearing distance is sufficiently large, the disc rotates with sufficiently small axial runout, and the correction plane for the resultant unbalance is properly chosen. Whether these conditions are fulfilled may be investigated in each individual case. After single-plane balancing has been carried out on a sufficient number of rotors, the largest residual moment unbalance is determined and divided by the bearing distance, yielding a couple unbalance (pair of unbalances). If, even in the worst case, the unbalances found this way are acceptable, it can be expected that a single-plane balancing is sufficient. For single-plane balancing, the rotor needs not rotate but, for sensitivity and accuracy reasons, in most cases rotational balancing machines are used. The resultant unbalance can be determined and corrected to limits.
+
+4.5.3
+
+Rotors which need two correction planes
+
+If a rotor in a constant (rigid) state does not comply with the conditions as stated in 4.5.2, the moment unbalance needs to be reduced as well. In most cases, resultant unbalance and resultant moment unbalance are assembled into a dynamic unbalance: two unbalance vectors in two planes [see Figure 1d)], ceDed complementary unbalance vectors. For two-plane balancing , it is necessary for the rotor to rotate, since otherwise the moment unbalance would remain undetected.
+
+4.5.4
+
+Rotors with more than two correction planes
+
+Although all rotors in their constant (rigid) state theoretically can be balanced in two planes, sometimes more than two correction planes are used, for instance in the case of separate corrections of resultant unbalance and couple unbalance, if the correctiorl of the resultant unbalance is not performed in one (or both) of the couple planes, and
+
+if the correction is spread along the rotor.
+NOTE In special cases, spreading the correction along the rotor may be necessary due to restrictions in the correction planes (e.g. correction of crankshafts by drilling into the counterWeights), or advisable in order to keep function and component strength.
+
+4.6
+
+Permissible residual unbalance
+
+In the simple case of an inboard rotor with small axial length, for which the couple unbal_ance may be ignored, its unbalance state can then be described as a single vectorial quantity, the unbalance U. To obtain a satisfactory running of the rotor, the magnitude of this unbalance (the residual unbalance Ures ) should not be higher than a pennissible value Upep Le.
+
+(1)
+More generally, the same applies to any type of rotor.
+
+ISIISO 1940-1 : 2003
+
+NOTE The 51 unit for Upel is kilogram metres (kg·m), but for balancing purposes a more practical unit is gram millimetres (g·mm).
+
+a~ted to the toleran~ planes (see Clause
+5 Similarity considerations
+
+U.
+
+is defined as the total tolerance in the mass centre plane. For all two-plane tasks, this tolerance shall be 7).
+
+5.1 General
+Some considerations on similarity may help in the understanding and calculation of the influences of rotor mass and service speed on the permissible residual unbalance.
+
+5.2 Permissible residual unbalance and rotor mass
+In general, for rotors of the same type, the permissible residual unbalance Uper is proportional to the rotor
+msssm:
+Uper -m
+
+(2)
+
+If the value of the permissible residual unbalance is related to the rotor mass, the result is the permissible . residual specific unbalance epero as given by the following equation:
+
+(3)
+NOTE 1 The 51 unit for U~m is kilogram metres per kilogram (kg·mlkg), but a more practical unit is gram millimetres per kilogram (g·mmlkg), whicn-eorresponds to micrometres in Note 2. NOTE 2 The 51 unit for eper is kilogram metres per kilogram (kg·mlkg) or metres (m). A more practical unit is mlcrometres (~m) because many permissible residual specific unbalances are between 0,1 pm and 10 pm. The term eper i. useful especially if one has to relate geometric tolerances (runout, play) to balance tolerances. NOTE 3 In the case of a rotor with only a resultant unbalance (e.g. a disc, perpendicular to the shaft axis), eper is the distance of the mass centre from the shaft axis . In the case of a general rotor with both types of unbalance, ~ is an artificial quantity containing the effects of the resulting unbalance as well as of the resultant moment unbalance. Tneretore epercannot be seen on a general rotor. NOTE4 There are limits for achievable residual specific unbalance eper depending on the set-up conditions in the balancing machine, for instance: centring, bearings and drive.
+NO~ 5 Small values of toper can only be achieved in practice if the accuracy of shaft journals (roundness, straightness, etc.) IS adequate. In some cases it may be necessary to balance the rotor in its own service bearings, using beIt-. air- or self..drive. In other cases balancing needs to be carried out with the rotor completely assembled in its own housing with bearings and setf-drive, under service condition and temperature.
+
+5.3 Permissible residual specific unbalance and service speed
+For rotors of the same type, experience shows that, in general, the permissible residual specific unbalance value eper varies inverseJy with the service speed n of the rotor.
+eper -1/n
+
+(4)
+
+Differently expressed, this relationship is given by the following equation, where
+
+the rotor at maximum service speed:
+
+n is the angular velocity of
+(5)
+
+8
+
+ISIISO 1940-1 : 2003
+
+This relationship follows also from the fact that for geometrically similar rotors running at equal peripheral velocities, the stresses in the rotors and the bearing specific loads (due to centrifugal forces) are the same. The balance quality grades (see 6.2, Table 1 and Figure 2) are based on this relat ionship. NOTE For rotors with a service speed significantly lower than the maximum speed for which the rotor was designed (e.g. some types of a.c. motors designed for 3 000 rlmin, used in a 1 000 rlmin stator), this similarity rule can be too restrictive. In such cases a higher value of eper may be admitted (proportional to 3 000/1 000) .
+
+6
+6.1
+
+Specification of balance tolerances
+General
+
+The balance tolerances may be determined by five different methods as described in 6.2 to 6.5 . The methods are based on balance quality grades, derived from long-term practical experience with a large number of different rotors (see 6.2) , experimental evaluation of permissible unbalance limits (see 6.3), limited bearing forces due to unbalance (see 6.4.1), limited vibrations due to unbalance (see 6.4 .2), and established expe rience with balance tolerances (see 6.5). The cho ice of method should be agreed between the manufacturer and user of the rotor.
+
+6.2
+6.2.1
+
+Balance quality grades G
+Classification
+
+On the basis of worldwide experience and similarity considerations (see Clause 5), balance quality grades G have been established which permit a classification of the balance quality requirements for typical machinery types (see Table 1). expressed In' Balance quality grades G are designated according to the magnitude of the product ermillimetres per second (mm/s). If the magnitude is equal to 6,3 mm/s, the balance quality grade is designated
+
+n
+
+G6,3.
+Balance quality grades are separated from each other by a factor of 2,5. A finer grading may be necessary in some cases, especially when high-precision balancing is required, but it should not be less than a factor of 1,6. The values of eper (identical to Upe!m) are plotted against the maximum service speed in Figure 2. NOTE Figure 2 contains some additional information on generally used areas (speed and Quality grade G), based on common experience.
+
+6.2.2
+
+Special designs
+
+The balance quality grades are based on typical machine design, where the rotor mass is a certain fraction of the complete machine. In special cases modifications are needed. EXAMPLE Electric motors of shaft heights smaller than 80 mm are grouped to G 6.3 and the permissible unbalance will be derived from this dass (see 6.2.3). This permissible unbalance value is applicable, as long as the rotor mass is a typical percentage of the machine mass. for instance 30 %. In the case of light-weight rotors (such as an iron-less armatures), the rotor mass may be only 10 % of the total mass. As a result, three times the permissible unbalance may be allowed. On the contrary, if the rotor mass is extremely high (in the case of an extemaJ-rotor motor), it may be up to 90 %. The permissible unbalancemay need to be reduced by a factor of 3.
+
+9
+
+ISIISO 1940-1 : 2003
+
+8.2.3
+
+Permlulble residual unbalance
+
+The permissible residual unbalance Uper can be derived on the basis of a selected balance quality grade G by the following equation:
+
+Uper=1000
+where
+
+(e per .n).m
+.0
+
+(6)
+
+Uper
+
+is the numerical value of the permissible residual unbalance. expressed in gram millimetres (g·mm);
+
+(eper.n) is the numerical value of the selected balance quality grade. expressed in millimetres per second
+(mmls);
+
+m
+.0
+
+is the numerical value of the rotor mass, expressed in kilograms (kg); is the numerical value of the angular velocity of the service speed, expressed in radians per second (radls). with .0." nl10 and the service speed n in revolutions per minute (r/min).
+
+As an altemative. Figure 2 may be used to derive eper. then:
+Uper = eper -m
+(7)
+
+NOTE For the permissible residual unbalance Uw' the balance quality grade (eper:'~' and permissible residual specific unbalance eper' the 51 units are used here with prefixes, so special care is needed to apply this equation. An exampla is given in Annex A.
+
+Uper is defined as the total tolerance in the mass centre plane. For all two-plane tasks, this tolerance shall be
+allocated to the tolerance planes (see Clause 7).
+
+6.3 Experimental evaluation
+Experimental evaluation of the balance quality requirements is often carried out for mass production
+
+applications. Tests are commonly performed in situ. The permissible residual unbalance is determined by
+Introducing various test unbalances successively in each correction plane, based on the most representative
+
+aiterion (e.g. vibration, force, noise caused by unbalance).
+In two-pIane balancing, if no tolerance planes (as specified in 4.4) are used, the different effects of unbalances with the same phase angle and of those 180° apart shall be taken into account.
+
+10
+
+ISIISO 1940-1 : 2003
+
+Tabl. 1 - Guidance for balance quality grad·· for rotors In a conmnt (rigid) .tate
+Machinery typH: General examples BIIlenee quality grade G Magnitude
+eper . f}
+
+mrnls
+
+Crankshaft drives for large slow marine diesel engines (piston speed below 9 rnIs), inherently unbalanced Crankshaft drives for large slow marine diesel engines (piston speed below 9 rnIs), inherently balanced Crankshaftdrives, inherently unbalanced,elasticaUy mounted Crankshaft drives, inherently unbalanced, rigidly mounted Complete reciprocatingengines for cars, trucks and locomotives cars: wheels, wheel rims, wheel sets, drive shafts Crankshaft drives, inherently balanced, elastically mounted Agricultural machinery Crankshaft drives, inherently balanced, rigidly mounted Crushing machines Drive shafts (cardan shafts, propeller shafts) Aircraft gas turbines Centrifuges (separators, decanters) Electric motors and generators (of at least 80 mm shaft height), of maximum rated speeds up to 950 r/min Electric motors of shaft heights smaller than 80 mm Fans Gears Machinery,general Machine-tools Paper machines Process plant machines Pumps TUrbo-dlargers Water turbines Compressors Computer drives Electric motors and generators (of at least 80 mm shaft height), of maximum rated speeds above 950 r/min Gas turbines and steam turbines Machine-tooldrives Textile machines Audio and video drives Grinding machine drives Gyroscopes Spindles and drives of high-precision systems
+
+G4000 G 1600 G630 G250 G 100 G40 G 16
+
+4000
+1600 630 250 100 40 16
+
+G6,3
+
+6,3
+
+G2,5
+
+2,5
+
+G1 GO,4
+
+1 0,4
+
+Typically completely assembled roIors are classified here. Depending on the particular application, the next higher at lower NOTE 1 grade may be used instead. Fat components. seeClause 9.
+NOTE 2 NOTE3 NOTE 4
+
+AD Itemsare rotating If nototherwise mentiorled (reciprocating) at self-evident (e.g. crankshaftdrives).
+
+Fatlimitations due to set-up cOlldiliolls (balancing machine. tooling), see Notes 4 and 5 in 5.2.
+
+Fat some additional infonnation on the chosen balance quality grade. see FtgUnl 2. It contains generally used areas (service speed and balance quality grade G), based oncommon experience.
+
+Crankshaft drives may include crankshaft. lIywheeI. clutch. vibration damper. rotating portion of connedIng rod. Inherently NOTE 5 unbalanced crankshaft drives theoretically cannot be balanced; inhefentIy balanced aankshaft drives theoretically can be baIanc:ed.
+NOTE6
+
+For some machines, specific(n'''iIlational Standards stating balance tDIeI.1C8S may exist (see Bibliography).
+
+11
+
+ISIISO 1940-1 : 2003
+
+ia
+ClI
+
+c
+
+100 000
+:
+
+. ..
+
+: ": ':
+
+S
+
+i. B c: 20 000
+CIl
+
+50 000
+
+.Q
+
+! :2
+
+t
+~
+
+::J
+
+c:
+
+10 000 5 000 2 000 1 000 500 200 100 50
+....·. .... .. .· flS.:.:::. :.:.:.:, .
+.:.:.~
+,",
+
+.
+
+,: ." : ., ~ I"
+
+··..· l'
+
+.Q
+
+; a.
+
+..m 'ji
+
+.......... ..
+
+~ \ " 1'-
+
+"'
+
+..
+
+" ',
+.:.:.:.:.:.,:~
+
+. .
+
+', : "
+
+.. .
+
+:.:t~ .... 0/1:~
+":::: ::: ::.
+
+........ ~
+
+..
+
+"
+
+!I
+. .
+
+"}~"
+
+............... . .... ........... '.: " : " '.:;.:.:.:.:.: .:.......
+.
+.... .. :::::::::::.:.:Si
+:~:.:
+
+r....
+.
+~
+
+~:" II!"'.:.:.:.
+
+:.:.:.", .... .. .. .. .:,.,:.:.:.:.:s.;
+
+'. : .... ...
+
+20 10 5
+
+...·..
+
+,. .
+
+...... ......
+..
+......
+'
+
+......
+
+......:.:.::,s ... t·:·::x:·:·:·:·:· ~: .. . .. .
+~::::::'
+~
+
+............ ~:::.
+
+""" 1\::::: .::) ..
+
+r-..,Y :::::: ~::x::::::: I ~N: " :': :': .::::::::::)i! ", .. .. -, ... ':::::::::::
+
+..
+
+. .. ... :.. : ,r.-;.; ..
+
+""
+
+2
+
+...... .... .. ..
+.....
+
+..
+
+. :"'r!jf!~
+. .. .
+
+: . ~:.:.:.:.:.:.:.:. :r:::.:G0 ~""' ~t++-t'IId+-~-+T\odi:H+.~~
+
+...
+
+: : ::) X:
+..: :
+
+..::: ..::::: :
+
+::::::::::: :::::: .::: ::: :
+'.
+:..
+
+:~~}~.~.
+"
+
+0,5 0,2
+
+-. ...... .... :.:.:....
+:: :::: -:::. ::. ::
+
+.. ..
+,-
+
+.....
+
+..
+
+.
+
+:.:.:.:.:.:.:.:.:.:.:. ':':':':':':'I:S' ..
+::::: :
+'.
+
+..
+.~
+
+~:
+
+''E':'
+~
+
+..........
+
+.. ..
+
+.
+
+::::: :::::::
+
+.
+
+0.1
+
+. .. . ki~i~~::~:::~:::~ . . . . ......::::::::~~
+::: ": :: .. ~""::::::.:'. :::::: . ::: :.: ':. ..
+,
+'.
+
+.:: :: : : :::::::;::::::::::::::
+
+. . .... ,.. . . .
+..
+:
+
+. .. '. : 0,05 ...... ..... ... ... .. '.
+...... ... ... ..
+
+.
+
+'::":"::::. ::::::.
+..
+
+.
+
+:: "::. :..: .
+
+.
+
+~
+
+..
+
+'.
+
+.
+:~::,:::::::~::,:,:;
+
+:.:.;: .I'S;'
+
+..
+~
+
+.
+
+0,02 0,01
+
+.....
+
+..
+50
+
+_..........
+
+..
+
+'.
+t. :
+
+::~~:~~
+
+.....
+20 100 200
+
+..
+
+:~ :~~~~~~~~:~ ~:~ ~: ~
+5000
+
+.
+
+~:m::~~:m~:..... .
+
+~l ~~t:t
+
+500 1000 2000
+
+20 000 100 000 10 000 50 000 200 000 Service speed n , r/min
+
+NOTE
+
+The white area is the generally used area, based on common experience .
+
+Figure 2 -
+
+Permissible residual specific unbalance based on balance quality grade G and service speed n (see 6.2)
+
+12
+
+ISIISO 1940-1 : 2003
+
+6.4 Methods based on special alms
+6.4.1 Limited bearing forces
+
+The main objective may be to limit the bearing forces caused by unbalances. The limits are stated first in terms of bearing forces, but then need transformation into unbalances. In the case of a sufficiently steady (not moving) bearing housing, this transformation simply uses the equation for the centrifugal force (see Annex B). In all other cases, the dynamic behaviour of the structure under service condition shall be considered. There are no simple rules available for these cases.
+
+6.4.2
+
+Limited vibrations
+
+The main objective in this case is to limit vibrations in certain planes. This may be of interest for instance for hand-held machines. Balance quality requirements can be derived from these limits (see Annex C).
+
+6.5
+
+Methods based on established experience
+
+If a company has gained sufficient established experience to assess the balance quality of its products, it may make full use of this. Annex 0 gives some guidance.
+
+7
+
+Allocation of permissible residual unbalance to tolerance planes
+
+7.1 Single plane
+In the case of single-plane correction, Uper is used entirely for this plane (see 4.5.2). In all other cases, Uper shall be allocated to the two tolerance planes.
+
+7.2 Two planes
+7.2.1 General
+The permissible residual unbala~ce Uperis allocated in proportion to the distances f!'Of!' the mass centre to the opposite tolerance plane (see FIgures 3 and 4). If the tolerance planes are the beanng planes A and B, the · following equations apply:
+
+UperA -
+
+_ Uper' La L
+
+(8)
+
+(9)
+
+where UperA is the permissible residual unbalance in bearing plane A; Upera is the permissible residual unbalance in bearing plane B; Uper is the (total) permissible residual unbalance (in the mass centre plane); is the distance from mass centre plane to bearing plane A; is the distance from mass centre plane to bearing plane B;
+
+LA
+L L
+
+e
+
+is the bearing span.
+
+13
+
+ISIISO 1~1 : 2003
+
+7.2.2
+
+Umltatlons for Inboard rotors
+
+For general outlines, see Figure 3. If the mass centre is near to one bearing, the calculated tolerance for this bearing becomes very large, near to the value of U~, and the value for the remote bearing will become very small, near to zero. To avoid extreme tolerance conditions, it is stipulated that the larger value should not be larger than 0,7 Uper and the smaller value should not be smaller than 0,3 Uper ·
+
+1
+
+La
+L
+Key
+
+1
+
+tolerance planes (= bearing planes)
+
+,
+
+eM is the centre of mass.
+Figure 3 -Inboard rotor with mass centre in an asymmetric position
+
+7.2.3
+
+Umltations for outboard rotors
+
+For general outlines, see Figure 4. The values are calculated according to Equations (8) and (9). However, to avoid extreme tolerance conditions, it is stipulated that the larger value should not be larger than 1,3 Uper' and
+
+the smaller value should not be smaller than 0,3 Uper
+The upper unbalance limit is different from that of the inboard rotor. This assumes that bearing B and the supporting structure are designed to take the static load exerted by the overhung mass. Thus it will also support a proportionately higher load caused by unbalances. If this is not the case, the limitations for inboard rotors should be applied.
+
+14
+
+ISIISO 1940-1 : 2003
+
+1
+
+A
+
+B
+
+L
+
+La
+
+Key
+1 tolerance planes (= bearing planes)
+
+CM is the centre of mass.
+
+Figure 4 - Outboard rotor with mass centre In an overhung position
+
+8
+
+Allocation of balance tolerances to correction planes
+
+8.1 General
+It is strongly recommended to use special reference planes to state balance tolerances, but many of today's balancing processes still apply balance tolerances at the correction planes. Since correction planes are selected in accordance with the correction process, they usually are not ideal for balance tolerances (see 4.4). If tolerances have to be allocated to the correction planes, the following two topics are important. a) Both the magnitude of the residual unbalances and their relative angular position have an influence on the state of unbalance. Nevertheless, even in these cases tolerances are usually defined only in terms d amount, not of angular relationship. Any allocation rule is therefore a compromise. It has to consider the worst case of angular relationship between the residual unbalances in both correction planes . For all other conditions, the same residuals will create lower effects on the rotor.
+
+b)
+
+Thus, using balance tolerances in correction planes, many rotors are balanced to smaller unbalance values than necessary. The balance tolerances may be determined by the methods described in Clause 6. In the case of experimental determination (see 6.3), the permissible residual unbalance is generally gained for each correction plane : no further allocation is required . Whenever tolerance planes are used, for instance basing on balance quality grades (see 6.2), on special aims (see 6.4), or on established 9)(peOenee tsee 6.5), a subsequent allocation to the correction planes may be needed .
+
+8.2 Single plane
+For rotors which need one correction plane only, the permissible residual unbalance Uperin this plane is equal to the sum of the tolerance amounts in the tolerance planes.
+NOTE When applying balance quality grades (see 6.2) to determine Up«' allocating to two tolerance planes (see Clause7) is omitted.
+
+15
+
+ISIISO 1940-1 : 2003
+
+8.3 Two planes
+If the correction planes I and " are near to the tolerance planes A and B, the tolerances may be transferred with a factor of 1; l.e. use the tolerance value of the adjacent tolerance plane. For more details and other conditions, see Annex E.
+
+9
+9.1
+
+Assembled rotors
+General
+
+Assembled rotors may be balanced as integral rotors or on the component level. For each assembly, the unbalances of the components superimpose and assembly errors create additional unbalances, for instance, because of runout and play (see ISO 1940-2 for details).
+NOTE If assembly errors are not decisive, the choice of balancing process may be governed by the avaH8bIIity of balancing machines.
+
+9.2
+
+Balanced as a unit
+
+The best way to take care of all unbalances in the rotor and all related assembly errors in one step is to balance the rotor as a fully assembled unit. If a rotor is balanced as an assembly but needs to be disassembled afterwards (e.g. for mounting into the housing), it is recommended to mark each component angularly to ensure identical angular positions dUring reassembly .
+NOTE The above-mentioned problems with runout and play can still exist.
+
+9.3 Balanced on component level
+If individual components are balanced separately, the following comments are important. a} Usually all components are balanced to the same specific residual unbalance (see Clause 5). However, allowing for additional assembly errors (see ISO 194Q-2) means that the specific residual unbalance of each component shall be smaller than the specific residual unbalance for the assembly.
+
+b} If this causes problems (e.g. with a light fan or pulley on a heavy annature) any distribution rule is allowed,
+provided that the total unbalance of the assembly is kept within tolerance . c) Prior agreement between the manufacturer and user should be reached as to the attachment of connecting elements such as keys (see ISO 8821).
+
+If the balance tolerance for an assembly cannot be achieved by balancing each component separately, the assembly shall be balanced finally as a unit. In such cases, it is recommended to reconsider whether balancing on the component level is really necessary or if it may be omitted.
+
+10 Verification of residual unbalance
+10.1 General
+It is advisable to verify the residual unbalance in the tolerance planes (see 4.4) and not in the correction planes. Any measurement contains errors. In order to verify the residual unbalance of a rotor, the balancing errors cannot be neglected (see ISO 1940-2 for assessment and consideration).
+
+16
+
+ISIISO 1940-1 : 2003
+
+10.2 Acceptance criteria
+10.2.1 Starting point Systematic errors in the readings have been corrected, and tJ.U is the remaining combined error (see ISO 1940-2). For bearing planes A and B, let
+
+Uper A be the magnitude of the permissible residual unbalance in plane A; Uper s be the magnitude of the permissible residual unbalance in plane B; U, m A be the magnitude of the measured residual unbalance in plane A of a single reading ; U, m a be the magnitude of the measured residual unbalance in plane B of a single reading ; tJ.UA tJ.Us
+be the magnitude of the combined error in plane A; be the magnitude of the combined error in plane B.
+
+10.2.2 Manufacturer During the balancing process, the rotor balance should be considered acceptable if the following conditions are both satisfied:
+
+10.2.3 User If a separate balance check is performed , the rotor balance should be considered acceptable if the following conditions are both satisfied:
+
+If tJ.UA or tJ.Us is found to be less than 5 % of UperA or Uper e- respectively, it may be disregarded. The magnitude of the combined error tJ.UA or tJ.Us will usually be different on different balancing machines . Therefore different values for the manufacturer and the user may apply. Repeating measurements more often, using more than one piece of equipment , and having more than one person performing the measurements may statistically reduce the errors .
+
+10.3 Verification on a balancing machine
+Systematic errors shall be checkedltreated first in accordance with ISO 1940-2. When the verification is carried out on a balancing machine, the residual unbalance may be measured directly. The machine characteristics, the unbalance reduction ratio (URR) and the minimum achievable residual unbalance (Umar) shall meet the task (see ISO 2953). The procedure outlined in 10.4 may also be used on a balancing machine, but this may be restricted to the service speeds of the rotor, since at low speeds the vibration signal may be too small.
+
+10.4 Verification outside a balancing machine
+The residual unbalance may be determined outside a balancing machine, for example in situ by means of a device capable of measuring amplitude and phase of the once-per-revolution vibration.
+
+17
+
+ISIISO 1940-1 : 2003
+
+Check the vibrational behaviour and scale it by the following measuring sequence without and with test unbalances: measure the rotor "as it is"; apply a test unbalance in one plane, then measure again; remove the test unbalance in the previous plane, apply a test unbalance in the other plane. then measure again; evaluate the readings using the influence coefficient method or equivalent The process is similar to an in-situ balancing process . but without doing the final unbalance corrections. It is essential that all changes in readings are only caused by the test unbalances. Therefore measurements shall be taken under identical conditions, for example at the same speed and with stationary vibrations. If the measuring accuracy . especially the linearity. is in doubt. it is recommended to repeat the procedure with different test unbalances. in angle and/or amount
+
+18
+
+ISIISO 1940-1 : 2003
+
+AnnexA (informative) Example of the specification of permissible residual unbalance based on balance quality grade G and allocation to the tolerance planes
+
+A.1 Rotor data
+Consider a turbine rotor with the following data (see Figure A.1): rotor mass: service speed: distances:
+
+m = 3 600 kg
+
+n = 3 000 r/min
+LA = 1 500 mm
+
+La = 900mm
+L =2400mm
+
+selected: Balance quality grade was selected according to Table 1, for machinery type "gas turbines and steam turbines": G 2,5 Calculated: Angular velocity of service speed, from
+
+n= x·n
+30
+
+x.3000: n=314 2rad/s 30 '
+
+La
+L
+Key
+
+1
+
+tolerance planes (= bearing planes)
+
+eM is the eentr8 of mass.
+Figure A.1 - Rotor dimensions
+
+11
+
+ISIISO 1940-1 : 2003
+
+A.2 Specification of Uper based on Equation (6)
+From Equation (6)
+(e per
+
+Uper=1000
+where
+Uper
+
+.n).m n
+
+1000 2,5 x 3600 = 28 6 x10 3 g .mm 314 ,2 '
+
+is the numerical value of the permissible residual unbalance, expressed in gram millimetres (g·mm);
+
+(eper"n) is the numerical value of the selected balance quality grade, expressed in millimetres per second
+(mmls);
+
+m
+{}
+
+is the numerical value of the rotor mass, expressed in kilograms (kg); is the numerical value of the angular velocity . of the maximum service speed, expressed in radians per second (radls).
+
+NOTE For the permissible unbalance Uper' and the balance quality grade (eperfl), the 51 units are used here with prefixes, so special care is needed to apply this equation.
+
+A.3 Specification of Uper based on Figure 2
+For the given service speed and balance quality grade (see Figure A.2); e per :::: 8 g mm/kg. Multiplied by the rotor mass, the permissible residual unba lance is
+
+Uper:::: 8 x 3 600 = 28,8 x 103 g·mm.
+
+A.4 Allocation to tolerance planes (bearing planes)
+According to 7.2, the permissible residual unbalance (as calculated in A.2) can be allocated to the bearing planes as follows ;
+
+UperA
+
+Uper · LB L Uper·LA L
+
+- - - - - - = 10,7 x10 3 g ·mm
+2400 28,6 x10 2 400
+3x1500
+
+28,6 x10 3 x 900
+
+UperB
+
+-17 9 10 3 -, x g . mm
+
+A.5 Check on limitations (see 7.2.2 for inboard rotor)
+The larger value should not be larger than 0,7 Uper' i.e. Uper max ~ 20,0 x 103 g·mm.
+
+The smaller value should not be smaller than 0,3 Uper' i.e. Uper min ~ 8,6
+
+x 103 g·mm.
+
+A.6 Result
+Uper A is larger than Uper min.
+
+Uper B is smaller than Uper max.
+Both limits are kept, Uper A and Uper B as calculated apply.
+
+20
+
+151180 1940-1 : 2003
+
+~
+
+~
+
+100 000 50000
+......
+
+a
+
+i B c:
+CD
+
+... .. ....
+
+. .
+
+. .
+
+.
+
+"
+
+20 000 10 000 5 000 2 000 1 000
+
+~ e
+~
+
+ca
+
+i'-, "
+.......
+
+!\
+
+"' "- I'\: r-, <, I'.~
+........
+
+:;,
+
+!
+(I)
+
+·····l"' .....:t\ r'\
+
+iii :;, :2
+.Q
+
+j!
+o~
+
+e
+CD
+
+........
+
+.
+
+.....
+
+500 200 100 50
+··.... ··.· ..·.
+
+°ii
+Q.
+
+"'......
+......':): .. ~
+...... .....
+"
+"
+
+..
+
+.
+:.:.:.:.:.:.:~
+
+t"'·
+~
+
+..
+
+.
+
+.
+
+.
+
+:-, :)ih
+.. .
+"
+
+:A I"
+.
+
+~,
+
+;t>< **: ......· :. :.:Nj. :. : :
+....
+
+.
+
+. I.:.:.:.:.:.:.:.:.:.:.:.
+"
+
+.
+
+.
+
+::
+
+.
+
+··.· ::: .:::::..: ·.:::
+
+..........
+
+,.
+
+.
+
+'!' -.:,.:.:.:.:i.:·.:.:.:')Sf\
+
+............................:.:.:.:.:.:.:.~
+
+20 10
+
+.................. :::::::::::N: ::~ .. . ..~::::::::::::::::::: sti.... ;::;
+~
+.8 g'mmlkg
+: :
+
+"- V::: ,?~...
+~:
+
+~ .. :
+............ ,
+
+~
+.
+",
+
+<,
+
+~·::::·::ii
+
+&.
+'>;,;.:.:.:.:.:.:,.:.
+
+:iN§
+
+. .
+
+5
+2
+
+..
+
+..........
+
+:::::..
+
+..
+
+,
+
+.
+
+:::::.:::~::
+
+:::::: :::: :::::.. ......
+..........
+
+.. :::::::::::
+:
+',',
+
+:::::: :::: :::::
+-.-..
+"
+
+.. ..
+..
+
+:~~:;~: ~
+. .
+.
+
+,-
+
+.
+
+0,5 0,2 0,1 0,05 0,02 0,01
+
+......
+
+"
+
+.
+
+·...····.....·.·:.:.:.:.:.:.:.:.:,.:· .·.·..........·..
+
+:.:.:.:.:.:.:.:.:.:.:.: ..·... '>;,;. ..
+
+...
+
+.. ..
+
+::::;::;:;:.
+
+.
+
+..
+
+..
+
+.. .
+
+...
+20 50
+
+.
+100 200 500 1000 2000
+
+.
+
+&.Zt.t~~
+
+::::::::~
+
+100 000 20000 5000 50 000 200 000 10 000 Service speed n, r/min
+
+NOTE
+
+White area is the generally used area. based on common experience.
+
+Agure A.2 -
+
+Example of specification of eper using Figure 2
+
+21
+
+ISIISO 1~1 : 2003
+
+Annex B (informative) Specification of balance tolerances based on bearing force limits
+
+8.1 General
+Another main objective of balancing can be to limit the bearing forces (see 6.4.1). If these bearing forces are stated , they need transformation into unbalances. Only in the case of a suffJcienUy steady (not moving) bearing housing, can this transformation simply use the equation for the centrifugal force:
+
+UperA = F A/n 2 Upera
+where
+
+=FoW2
+
+UperA is the permissible residual unbalance in bearing A; Upera is the permissible residual unbalance in bearing B;
+
+FA
+Fa
+
+is the permissible bearing force caused by unbalances in bearing A; is the permissible bearing force caused by unbalances in bearing B; is the angular velocity of the maximum service speed .
+
+n
+
+NOTE This equation is based on 51 units. as stated in 150 1000. Usually the pennissible residual unbalances are used with dimensionS with prefixes (see 4.6), so special care is needed to apply this equation .
+
+8.2 Example
+8.2.1 Assumption
+For the rotor described in Annex A, the maximum permissible bearing forces caused by unbalances are stated with permissible force at bearing A: perm issible force at bearing B:
+
+FA = 1 200 N;
+Fa = 2 000 N.
+
+8.2.2 Calculation
+The permissible residual unbalances in bearing planes are
+
+FA 1200 -3 3 UperA== - - = 12,2 x10 kg ·m= 12,2x10 g·mm 2
+
+314 ,22 Fa 2000 -3 3 UperB=-= - - = 20 ,3 x10 kg ·m = 20,3 x10 g ·mm n 2 314 ,22
+
+n
+
+22
+
+ISIISO 1940-1 : 2003
+
+Annex C (informative) Specification of balance tolerances based on vibration limits
+
+Elaborated models and calculations are often used to investigate the dynamic behaviour of rotors or complete machines and to check their vibrational response to unbalances . Such an approach is much too extensive and cannot be handled in this part of ISO 1940. A simplified method seems to be applicable in easy cases, but a proven basis is not yet available .
+
+23
+
+ISIISO 1940-1 : 2003
+
+Annex D
+(informative)
+
+Specification of balance tolerances based on established experience
+
+0.1 General
+If a company has gained sufficient documented experience to assess the balance quality of its products, it may make full use of this. Assuming the general aim is still the same, then the new balance tolerance can be based on experience with the other rotors.
+
+0.2 Almost identical rotor size
+For a new rotor size, almost identical to others that have been successfully balanced, identical balance tolerances apply. Use the same limits in similarly located tolerance planes.
+
+0.3 Similar rotor size
+0.3.1 General
+For a new rotor size, similar to others that have been successfully balanced, balance tolerances may be derived in different ways , as given in 0.3.2 and 0 .3.3.
+
+0.3.2 Interpolation
+A graph shows the dependence of the balance tolerance on the rotor size (diameter, mass, power) for known rotors. The necessary balance tolerance for a new rotor size can be derived from such a graph (see FlQUre 0.1).
+NOTE For different types of rotors. different graphs may be needed.
+
+Use adjusted limits in similarly located tolerance planes.
+
+0.3.3 Calculation
+For a range of rotors of the same type. rules of similarity apply for the rotor mass and rotor speed, as described in Clause 5. The permissible residual unbalance Uper is proportional to the rotor mass m and inversely proportional to the service speed n. To calculate the permissible residual unbalance for a new rotor size on the basis of a known one, the following equation may be used: U per new
+-
+
+_
+
+U per known
+
+- - -. _ -
+
+mnew
+
+nknown
+
+mknown
+
+nnew
+
+If permissible residual unbalances for the tolerance planes are known, similar equations may be used to calculate the values for a new rotor size. Use recalculated limits in similarly located tolerance planes.
+
+24
+
+181150 1940-1 : 2003
+
+1ij a:l
+
+Cll
+
+~t-------------:::'IfIIf"
+
+Key · data from known rotors [] new rotor size
+
+Rotor size
+
+Figure 0.1 - Interpolation of balance tolerance for a new rotor size
+
+0.4 Different rotor types
+By evaluating the differences (in function, design, arrangement), it may be possible to derive balance tolerance requirements, but this is much more difficult and needs much more background knowledge than the examples above. No general rule can be stated.
+
+25
+
+ISIISO 1940-1 : 2003
+
+Annex E
+(informative)
+
+Rules for allocating balance tolerances from tolerance planes to correction planes
+
+E.1 General
+As explained in 4.4 and 8.1, it is recommended to use the tolerance planes (often identical to the bearing planes) and not the correction planes to state balance tolerances. But for the case where the balancing process still needs balance tolerances in the correction planes, Clauses E.2 to E.4 give some basic rules.
+
+E.2 Correction planes in-between tolerance planes
+For a situation as given in Figure E.1, the solution according to 8.3 is as follows. Use the balance tolerance value of the adjacent tolerance plane:
+
+where
+
+Uper I Uper II Uper A Uper B
+
+is the permissible residual unbalance in correction plane I; is the permissible residual unbalance in correction plane II; is the permissible residual unbalance in tolerance (bearing) plane A; is the permissible residual unbalance in tolerance (bearing) plane B. 1/1 II
+
+1/1
+
+-t-
+
+t~
+NOTE
+
+_ .- 1- .- - ' -' -' -' -' -" - -
+
+_._._. ,-._.
+~
+
+~
+
+Tolerance (bearing) planes are A and B; correction planes are I and II.
+
+figure E.1 - Allocation to Inboard correction planes
+
+26
+
+ISIISO 1940-1 : 2003
+
+E.3 Correction planes outside tolerance planes
+For a situation as given in Figure E.2, the following suggestion is given. Reduce the balance tolerance value proportional to the ratio of bearing span to correction plane distance:
+
+Uperl=UperA Uperll=UperB
+
+b b
+L
+
+L
+
+where
+
+Uper I
+
+is the permissible residual unbalance in correction plane I;
+
+Uper II is the permissible residual unbalance in correction plane II;
+
+Uper A is the permissible residual unbalance in tolerance (bearing) plane A;
+Uper B is the permissible residual unbalance in tolerance (bearing) plane B;
+
+L
+
+is the bearing span; is the distance between correction planes I and II.
+
+b
+
+E.4 More complex geometry
+For rotors of more complex geometry, no simple allocation rules can be given. It is recommended that for such rotors, permissible residual unbalances are stated for the bearing planes (see 4.4).
+
+I
+LIb
+~
+
+II
+LIb
+
+-
+
+._.
+
+_.- _.
+~
+
+__
+
+._._._._. ,-.- _._--
+
+_.
+
+I--
+
+~
+L
+b
+
+B
+
+~~
+
+----NOTE
+
+Tolerance (bearing) planes are A and B; correction planes are I and II.
+
+Figure E.2 - Allocation to outside correction planes
+
+27
+
+.SIISO 1940-1 : 2003
+
+Bibliography
+
+[1] [2] [3] [4]
+
+ISO 1000. SI units and recommendations for the use of their multiples and of certain other units ISO 2041, Vibration and shock Vocabulary
+
+ISO 2953 . Mechanical vibration - Balancing machines - Description and evaluation ISO 8821 , Mechanical vibration Balancing Shaft and titment key convention
+
+[5]
+[6]
+
+ISO 11342. Mechanical vibration - Methods and criteria for the mechanical balancing of flexible rotors ISO 14694, Industrial fans - Specifications for balance quality and vibration levels
+
+ISIISO 1944).1 : 2003
+
+TECHNICAL CORRIGENDUM 1
+
+Technical Corrigendum 1 to ISO 1940-1:2003 was prepared by Technical Committee
+
+Isorrc
+
+108. Mechanical
+
+vibrationand shock.
+
+Page 3, Note 5 in 3.6 Replace the equation with the following:
+K
+
+Pr=L (i,t-iUr)xU k
+k=1
+
+Page 4, Note 1 to 3.12 Replacethe last sentence of this Note with the following:
+Only in special cases do unbalances change considerably with speed.
+
+29
+
+ISIISO 1940-1 : 2003
+
+Page 4, Note 3 to 3.12 ReplBce this Note with the following:
+NOTE 3 The rotor state is also influenced by the design, construction and assembly of the rotor.
+
+Page 6, Figure 1 Replace Figure 1 f) by the following: Delete footnote i.
+
+Page 17, 10.2.3 Insert the following heading in front of the last three paragraphs:
+10.2.4 R......rks
+[This is to indicate that these paragraphs apply to both 10.2.2 and 10.2.3.)
+
+Page 20, Note in Clause A.2 Replace the Note with the following:
+NOTE For the permissible residual unbalance Up«, and the balance quality grade (eper ' D), the 81 units are used here with prefixes, so special care is needed to apply this equation .
+
+30
+
+Bureau of Indian Standards
+BIS is a statutory institution established under the Bureau of Indian Standards Act, 1986 to promote harmonious development of the activities of standardization, marking and quality certification of goods and attending to connected matters in the country.
+
+Copyright
+BIS has the copyright of all its publications. No part of these publications may be reproduced in any form without the prior permission in writing of BIS. This does not preclude the free use, in the course of implementing the standard, of necessary details, such as symbols and sizes, type or grade designations. Enquiries relating to copyright be addressed to the Director (Publications), BIS.
+
+Review of Indian Standards
+Amendments are issued to standards as the need arises on the basis of comments . Standards are also reviewed periodically; a standard along with amendments is reaffirmed when such review indicates that no changes are needed; if the review indicates that changes are needed, it is taken up for revision. Users of Indian Standards should ascertain that they are in possession of the latest amendments or edition by referring to the latest issue of 'BIS Catalogue' and 'Standards: Monthly Additions'. This Indian Standard has been developed from Doc: No. MED 28 (0891).
+
+Amendments Issued Since PUblication
+Amend No. Date of Issue Text Affected
+
+BUREAU OF INDIAN STANDARDS
+
+Headquarters:
+Manak Bhavan, 9 Bahadur Shah Zafar Marg, New Delhi 110002 Telephones: 2323 0131, 2323 3375, 2323 9402 website: www.bis.org.in
+
+Regional Offices:
+Central Eastern : Manak Bhavan, 9 Bahadur Shah Zafar Marg NEW DEUrfI 110002 : 1/14 C.LT. Scheme VII M, V.I.P . Road, Kankurgachi KOLKATA 700054
+
+Telephones 2323 7617 { 23233841 2337 8499, 2337 8561 { 2337 8626, 2337 9120 260 3843 { 2609285 2254 1216, 2254 1442 { 22542519,22542315 {2832 9295, 2832 7858 2832 7891, 2832 7892
+
+Northern : SCO 335-336, Sector 34-A, CHANDIGARH 160022 Southern : C.LT. Campus, IV Cross Road, CHENNAI 600113 Western : Manakalaya, E9 MIDC, Marol, Andheri (East) MUMBAI 400093
+
+Branches : AHMEDABAD. BANGAlORE. BHOPAL BHUBANESHWAR. COIMBATORE. FARIDABAD.
+GHAZIABAD. GUWAHATI. HYDERABAD. JAIPUR. KANPUR. LUCKNOW. NAGPUR. PARWANOO. PATNA. PUNE. RAJKOT. THIRUVANANTHAPURAM. VISAKHAPATNAM·
+
+·
+
+Prinllld at Simco Printing Press. DelhI
+
+
