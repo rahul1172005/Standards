@@ -1,0 +1,566 @@
+Indian Standard
+
+IS : 9175 (Part I) - 1979 (Reaffirmed 2004)
+
+RATIONALIZED STEELS FOR THE -.. AUTOMOBILE AND ANCILLARY INDUSTRY
+PART I CHEMICAL COMPOSITION
+1996 )
+
+( Second Reprint OCTOBER
+
+UDC 669.14 (083.8)
+
+: 543 : 629.113
+
+Q Copyright 1979
+
+BUREAU
+MANAK
+
+OF
+
+INDIAN
+
+STANDARDS
+ZAFAR MARG
+
+BHAVAN,
+
+9 BAHADUR SHAH NEW DELHI 110002
+
+Gr2
+
+September 1979
+
+LS I 9175 ( Part I ) - 1979
+
+Indian Standard
+RATIONALIZED STEELS FOR THE AUTOMOBILE AND ANCILLARY INDUSTRY
+PART I CHEMICAL COMPOSITION Co-ordinating Committee on Materials for Automobiles, SMDC 31
+Chainrurn SERI C. V. TIXEKAB The
+
+Representing
+Tata Engineering Jamshedpur & Locomotive Co Ltd,
+
+SHEI A. K. ROY ( A&mate to Shri C. V. Tikekar ) Sgar V. P. A~~Aw& SEW J. B. MITTAL (Al&m& SHBI R. BHANDAEI
+
+Steel
+
+Authority of India Plant ), Rourkela
+
+Ltd
+
+(Rourkela
+
+Steel
+
+)
+
+All India Automobile and Association. Bombav
+
+Ancillary
+
+Industries
+
+SERI S. PANIKAS ( Alternate) Automobile Products of India Ltd, Bombay SEEI R. R. C~NTBACTOB SEW KAIL~~~~PE~~FIAD ( Alternate ) Premier Automobiles Ltd, Bombay Sasx D. M. DAVAB SEBI A. T. BORATE ( Altemate) Hindustan Motors Ltd, Uttarpara Snnr S. P. DEY Central Institute of Road Transport, Pune Bsm LOKESE DEAR SERI S. D. CEURPUTXAB ( Altermta ) Ministry of Defence ( DGOF ) SEBI B. R. GBOVEB SFW R. K. JAIN ( Altermate) Mahindra & Mahindra Ltd, Bombay San1 H. A. JAIBINQEANI SHIZI S. PAMACHANDRAN (Alternate ) Ministry of Defence ( R&D ) SHBI A. S. JAYABALPAN LT-COL S. K. GAUL ( Altemute ) Steel Authority of India Ltd (Alloy Steel Plant), SEBI R. C. JHA Durgapur SHBI R. C. MODI ( Altemute ) Bajaj Auto Ltd, Pune SHBI M. L. KATYAL Lucas TVS Ltd, Madras SHRI V. S. Mawr SHRI V. GOPAL ( Alternate )
+
+( Continueff en @age 2)
+
+@ Cofyright 1979
+BUREAU OF IHDIAN STANDARDS Thir publication is protected under the Indinn Copright Act ( XIV of 1957) and reproduction in whole or in part by any meana except with written permissionbf the publisher till be deemed to be an infringement of copyright under the said Act.
+
+IS : 9175 ( Part I ) - 1979
+( Cdnuedfrom
+
+page1)
+Rc&wnling
+Ministry of Defence
+
+Members SFI~I S. R. MURTHY
+
+( DGI ) SHRI R. N. Bnsu ( Alternate) Mopeds ( India) Ltd, Coimbatore Srrar A. G. NJWXALVAR SHBI B. P. MOO~THY ( Alternate ) Ashok Leyland Ltd, Madras SHRI K. PARTHASARATHY Visvesvaraya Iron & Steel Ltd, Bhadravati SERI G. R. PRAKASH SHBI B. HAXZIDASAOIXA~ ( Alternate ) SHRI AJAY KTJMAR RAXAN Escorts Limited, Faridabad SHBI S. D. KHANNA ( Ahnote ) Tractors and Farm Equipment Ltd, Madras Srrar M. RAXASWAMY SHRI N. NATESAN ( Alternate ) Steel Authority of India Ltd (Research & DB V. RAMASWAMY paTl;frnent Centre for Iron and Steel), DR K. V. SIJBBA RAO ( Alternate ) SHRI C. V. K. MURTHY RAO The Association of Indian Automobile facturers, Bombay W. G. Forge and Allied Industries, Thane Manu-
+
+SFI~I S. P. R,AO SHRI B. K. ANANTHARAMUIH ( Alternate ) Automatic Research Aasociaticm of India, Pune REPBESENTATIVE Sam A. S. SAUND Saund Zweirad Union ( I ) Pvt Ltd, Gwalior SHRI B. S. SAUND ( Alternate ) SERI K. SHA~~KARANARAYANAN Directorate General of Technical Development, New Delhi S~sr S. K. SIXARXA Development Commissioner ( Small Scale Industries ), New Delhi Sasr T. R. SEHC+AL( Alternate ) Sam A. R. SONALEAR International Tractor Co of India Ltd, Bombay SKRI A. R. JA~IB ( Abuate ) SHRI L. SRWIVASAMADWAN The Standard Motor Products of India Ltd, Madras Sang K. RANQANATHAN ( Alternate ) LT-COL S. VASUDEVAN The Enfield India Ltd, Madras SH~I N. SANICARASUBRAMANIAY( Alternate ) SARI C. R. RAMA RAO, Director General, ISI ( Ex-o@cio Member ) Director (Strut & Met ) Secretory SHRI VIJAY KXJMA~ Assistant Director ( Metals ), IS1 Subcommittee Convener SERI D. M. DAVAR Premier Automobiles Limited, Bombay
+
+for Ferrous Material
+
+for Automobiles,
+
+SMDC
+
+31 : 1
+
+Members
+.%a~ A. T. BOUATE ( Alternate to Shri D. M. Davar ) National Dn S. S. BHATNA~AR
+
+Metallurgical
+
+Laboratory,
+
+Jamshedpur
+
+( Continued on page 7 )
+
+2
+
+IS : 9175( Part I ) - 1979
+
+Indian Standard
+RATIONALIZED STEELS FOR THE AUTOMOBILE AND ANCILLARY INDUSTRY
+PART I CHEMICAL COMPOSITION
+
+0.
+9.1 This Indian Standard
+
+FOREWORD
+
+( Part I ) was adopted by the Indian Standards Institution on 22 June 1979, after the draft finalized by the Co-ordinating Committee on Materials for Automobiles Sectional Committee had been approved by the Structural and Metals Division Council. 0.2 In order to effect variety reduction and to promote economic production of alloy and special steels in the country, IS : 1570-1961* was published as a part of the Steel Economy Programme of Indian Standards It has served as the basic standard for specifying steel Institution. composition in all the Indian Standards relating to material specification. As a further aid to industry, IS1 also attempted industry-wise rationalization. The list of rationalized steels for the automobile and ancillary industry was prepared as a part of this programme. The list has been in existence for quite some time. Th,e automobile industry consumes substantial tonnage of steel and it was, therefore, felt that in order to make the list more popular and thereby help the automobile industry to rationalize its requirements within these grades, it should be printed as an Indian Standard. Further, the Government of India through a Gazette Notification issued in 1972 made it compulsory for consumers to place order in terms of 30 categories of Indian Standard steels and also directing the producers to confine the booking of order in terms of these steels. The list of steels has been reviewed by the concerned Sectional Committee and the foIlowing five additional steels have been included in view of their production, use and application in the automobile industry: a) 35C16Mo3S15, b) 46C8Sl0, c) 42Cr6V 10,
+*Schedules for wrought steels for general engineering purposes.
+
+3
+
+16 : 9175 ( Part I ) - 1979
+d) 14CrNi6, and e) 20Ni7CrMo2. Further the following steels have been deleted: a) C50 because it was felt that the purpose could be served by using either C45 or C55Mn75, and b) 16NiCrlMo20 as it coG easily be replaced by 14CrNi6 and also result in saving of molybdenum. 0.3 Accordingly Part I of this standard covering chemical composition of 33 rationalized steels is being brought out. Separate parts covering hardenability and isothermal transformation mechanical properties, characteristics of each of the steels will be published in due course. 0.4 The steels have been included in this list on the basis of their application/tonnage consumed by the automobile and ancillary industry. 1. SCOPE 1.1 This standard (Part automobile and ancillary a) Spring steels, b) Stainless and heat-resisting c) Ball-bearing d) Tool steels, 2. CHEMICAL COMPOSITION steels, and steels, I ) covers rationalized industry. list of steels for use by of steels:
+
+1.1.1 This list does not include the following categories
+
+2.1 The chemical composition of the rationalized steels is given in Table 1. The Indian Standards which cover the detailed requirements for these steels are also indicated in the Table.
+
+SL NO.
+
+DtWCN*TI"N
+
+[&r IS:l7G2 (Part I )-1974'1
+
+PFRI'BNT (3) 0 IO-020 0-20-0'30
+
+c
+
+Sr PsncExT (4) -
+
+MN PEnratiT (5) 06.0-0'90 0-60-0'90
+
+NI Iknctm, (6) -
+
+CR PenceNT (7)
+
+rencerfr (8) -
+
+MO
+
+S
+PEncENT
+
+P PencPNT
+
+PI _-
+
+(IO) _ IS :,875-,978 IS : 3930.,978 IS: 5517.1978
+IS : 1875.1978
+
+(12) FN 2. EN 328; S.\E
+,016. ]"lR: A]SI C ,016 C ,018 En 4, SAT: 102F. AISI (:,"2G.G"Sr ,0X Crndr 25 En 5: s,\c ,mo; AISI C ,030
+
+2.
+
+25CR
+
+_
+
+(C25hI"75) _ 0'25.0 35 0 30040 0 10-o 40 O-10-0 40 0 60.0'90 O-GO-O 90 -
+
+3. 3OC8 (Cm, 4. 35CR (C35hh'j)
+
+SAT. 1033.
+SAC. 1034,
+
+A]SI C ,033
+
+COST lk7G;
+
+,050 Grade 30 SAE ,035,
+
+IS: 3930.1978
+1s :55,7.,978
+
+5. WC8 (C40)
+
+0'35.045
+
+0 10-035
+
+O-GO-O 90
+
+-
+
+-
+
+-
+
+-
+
+-
+
+IS :55,7-,978
+
+6.
+
+4X8 ( C45 )
+
+0 40-0~50
+
+0.10-O 40
+
+VGO-0.90
+
+-
+
+_
+
+-
+
+-
+
+IS :,875-,978
+IS :31`10-,978 IS 35517.,978
+
+7. 5x8 (C55hlo75) 8. 13CIOS25 (13S2jJ
+
+0'50 0 GO
+
+0 IO-O'S',
+
+0 tin-o 90
+
+_
+
+_
+
+_
+
+_
+
+IS : 1875.1978
+IS :55]7-,978
+
+0 08-O 18
+
+0~l0nrox
+
+0'80.1'20 ,
+
+-
+
+_
+
+_
+
+0 OGO Ma.,
+
+IS:443,-,978
+
+hlS1 c ,034 ,654, I-1172 cq35; "IN l72O0, 1~0651. C35; DIN 17200, 1-1181, CK 35; Crrmnn ,1,n3 C`; COSIlOiOCmdr 35 h8,RK: SAE ,"3", ,039, ,010, AISI C ]"38, C1039, C ]0113:6031`,050, Grodr 10 En4.SD: SAE 1013, lU]j. IO,16 hlSlCln43,c 1015, C ,O<G; DIN 1Gi4 1~1192. Cq 45; DIN 172011.I 072,. 05; DlN 17200. 1.1191, <:!d $5: German 1 ]]93,Cr45,COSr IO.50Grade 45 Ell9,W; SAE 1053; Al.31 C ,055 COST ,050 Grnde 55 DIN lG51, 10721, SAE ,I 12,
+
+n,si C 1035, <! ,097: DIN
+
+9.
+
+,Ic,tsl~ (l4hlrrlSI4)
+
+0 10-0.18
+
+0 05-O 30
+
+, 20-1.50 I 00-l
+50
+
+_
+
+_ ~20-0 35
+
+0 060 Afox
+0 060 Max
+
+IS :413,-,x7 1s
+
+I3
+
+202,
+
+lb
+
+`A;
+
+10. 25`,2511 (25hlnl\,+) I,. 35C,Ghi13515 12. 4OC,~S,2 40hI"ZS~)
+
+020-O-30 0'25 Moax
+0 30 0 40 0 35-o-45 0 25 Moox 0 25 Mu
+
+_ -
+
+:4431.1978 : 1131.1978
+
+(
+
+1-30-1 80 l30-1-70
+
+_ _
+
+0 060 *fox O'OGO Max
+
+COS l- ,414 Cradr *,2 En7: SAE 1120, 1136: AlSl C ,120, c
+
+,113; >,lSI B 1112, B 1113; DIN ,651; 10713, 9Smn 23; l)lN ,651 SAl? ,117 MS, Cl117
+
+IS
+
+,126 1,116 hl I, II; c,,4,
+
+SAK ,139, AISI c ,139,
+EN15.2.
+
+13. 4Km20 l+. 37Cl5 (37hfn2 15.
+
+)
+
+0 12-o 49 0 32-0'42
+
+0~10-0-35
+
+0.70 l 00 I-30-1 70
+
+_ _ _ _
+
+_ -
+
+0'20-0'35 -
+
+0'010 MO*
+
+AISI c lk37, SAE
+
+,137
+
+-
+
+SAE
+
+,116
+
+IS : 5517.1978
+
+35hlnGMo3 (35hlnZhIo~) 15. 35M16hIoi (35hlnZhlo45) 17. ,503 (1X$5)
+
+0~30.0-40 0.30-o 10 0~12-o'lLl
+
+0-10-0~35 0'10-0 35 0 IO-O 35
+
+1.30-1 80 I 30-l 80 0 4%O,GO
+
+0'50-0 80
+
+0.20-0.35 0.35-0.55 -
+
+-
+
+I:: : 5517.1978 IS : 5517.1978 IS :4432-,967
+
+En 15, 15 A 15 B, German MOG'. 3GhlnS: SI\E 1041, MS, C ,111, GOi-%," RS , Fm,G \ ns : 97;, GOUh138 (En],) *s 52%\11 ( 1:112m1 ) SAE 5115: AISI 5115: DIN 17210,,~70,5, ,503
+
+c 1335 SAl? 1335. AISlC ,335
+
+:970,
+
+:970,
+
+SAE 5015, AISI 5015, AISI 5117, SAE 5120 AISI 5120 SAT. 5120, AISI 5120, l)lN l7LW, I io33, 3104, SAI: 5140. AISl 5140
+
+18.
+
+16hIn5Cd ( 17hfnlCr9~_)
+
+0'14-0~19
+
+0 IO-O-35
+
+1 00-1.30 1~0%1'40 0 GO-O90
+
+19. 20MnCr5 (*oh*nCrl) 20. 40Cr4 (4OCII )
+
+0 17-O 22 0 35-o 45
+
+O-IO-O 35 0 10-o-35
+
+_ -
+
+o-80.1'10 100-1~30 0-90-I 20
+
+-
+
+IS : 4,32-1967 _ IS : 4132.l9G7 IS : 391".,978 IS : 5517-1978
+
+DIN 17210, 1'713, DIN 17210, 1.7117, !,,PIn~:r5 HS 53Ohl40, 5 W.\3b, 530.\40 ( E*1,8. I" <:a,, ); l,,N ,72,x,, P'rl? I. 3x,4; l>lN 1651, 17200, 1'7035, 41cr4; _l*s G 4104, Cl%% 45cr4 11s `oqh, 10, i":~hl,I, (En,9 & I".\ ,. 11,N 37200;
+
+: `lw.
+
+0 33-045
+
+0~10-0~35
+
+0.5,) 0.80
+
+0-90-1~20
+
+0.20-0~35
+
+IS :3930-,978
+
+: 970,
+
+SAT. 4,m.
+
+A,SI
+
+411"
+
+0 20-0.30 0 30-o 40
+
+0'10.0 35 "-10-O 35
+
+0' ,0-n 70 0 GO-O.`)0
+
+0.30 Max 100.I'50
+
+2'90.3 40 O 45-0.75
+
+O-45.0-m
+
+-
+
+IS: 5517-1978 IS :3930-,978 IS :5517-1978
+
+I 7%, I'Crhlo~ n'l:"i,l `?Lhl 4 (En .4ui, 1
+
+0 12.O~lH 0 12~0 20
+
+0 10-O-35 0 10-o 35
+
+0 bO- I'00 0 GO-, 00
+
+1-00-1 50 0 GO-l.00
+
+0 75-1-25 0.40-O 80
+
+0 08-O-15
+
+_ -
+
+IS : 1132.1967 IS : 4132.1967
+
+I),N li210, ,5(:rNi,,
+
+26. 27. 28. 29.
+
+,iNiiC`rl\,,,Z ( 15,Si2CrlXlr~l5) 4"N,GC:r4\,~1 ( 4oSilZCrl kl02R) _ 40Uil"Crl?,nG ( JIlN,3(:rG~h1~~55 ) -*oUi7~:rhlo*
+
+0 ,2-o- I8
+
+0 1" w15
+
+0 GO-I.00
+
+,-5o-?~"o 1-25-1'75 2 25-2 75 I 65-Z 00 I 65-2 00 0 10-O 70 140-1 70
+
+0'75-1.25 0'90.1~30 0~50-0-80 040-0-60 -
+
+_ _ _
+
+IS
+
+: 4132.1967
+
+0 31.0'44 03GI) II
+
+O-10 0 35 o-10-0.35 OLOO35 Ol5035 0'20-0.35
+
+0 IO-" 70 O',"-0~70 0 45-O G5 0 ,1,-o 65 0 io 0 `X1
+
+IS : 3930.1918 IS 5517.15% IS : 3950-1978 IS :5517-l%,!
+
+1:s : `1X1, 82Oh117 ( En 351) ItS : 970, 8,7h,40 (K" 21)
+
+0 17-O 22 0 17-0.22
+
+IS: ,132-l%, 1s : 1132.1067
+
+S.\E ,613 S`w 8622 AlSl nwi
+
+31.
+
+211N,Cr~ln2 , 2rrLi;c:r.x
+
+~~
+
+0 18-O23
+
+0 40.O-G0
+
+b,,m
+
+,
+
+32 33
+
+4"(`,1,\10 I ICrSlG
+
+0 38-0 16 0 12-0.17
+
+0.15-o 35 0 15-O-40
+
+0 50.0 GO I, 40-n lx
+
+1`40.1'70 1~40-1'70
+
+Vainndium 0~07-0'12 -
+
+As in the Original Standard, this Page is Intentionally Left Blank
+
+IS t 9175 ( Part I ) - 1979
+( Continuedfromfiga 2 ) Members Da S. K. CHATTEBJI SHRI S. K. Bnsn ( Alttrnafc ) Da N. S. DATAB Repwsenting Guest, Keen, Williams Ltd, Howrah Steel Authority of India Ltd Plant ), Rourkela (Rourkela Steel
+
+SHRI V. Y. PHATAK( Alternate) Hindustan Motors Ltd, Uttarpara SHRI S. P. DEY Vievesvaraya Iron and Steel Ltd. Howrah SRRXK. BREEME GOWDA Mahindra and Mahindra Ltd, Bombay SHRI H. A. JAISI~YQELUU SHRI A. R. RANADIVE ( Alternate ) Steel Authority of India Ltd ( Alloy Steels Plant ), SHRI R. C. JHA Dureanur Y SHRI R. C. MODI ( Alleraatc) Bajaj Auto Ltd., Pune San1 M. L, KATYAL International Tractor Co of India Ltd, Bombay SHRI K. V. KRISHNAN SRRI A. R. J~UYIB (Al&mats ) Association of Indian Automobile Manufacturers SHRI V. N. MERTA Motor Industries Co Ltd, Bangalore SHIUP. K. S. MEN~N Bihar Alloys & Steels Ltd, Ranchi SAEI K. B. MOULIK Hindustan Machine Tools Ltd, Pinjore SHRIJ. S. MUDXAR The Enfield India Ltd, Madras SHRI M. N. MURALIPRISENA Tractor and Farm Equipment Ltd, Madras SHRI R. NAXAYANASWAMY SHRI N. S. SWAUI~ATEAN ( Altsrnata ) Ashok Leyland Ltd, Madras Sunr A. PADMANABEAN Mahindra Ugine Steel Co Ltd, Bombay Da R. V. PATHY SHRI R. NARAYAN( Alternate) Standard Motor Products of India Ltd, Madras LT-COL C. G. P. RAMAN SH~I L. S~INIVASAMADHVAN ( Aknatc ) Ministry of Defence ( DGI ) DR T. H. RAO Simpson & Co Ltd, Madras SHRI D. G. K. REDDY Tata Iron & Steel Co Ltd, Jamshedpur REPRESENTATIVES Automotive Research Association of India, Pune REPRESENTATIVE Tata Engineering & Locomotive Co Ltd, SHRI C. V. TIKIUUR Jamshedpur SHRIJ. Cl. KAP~ ( Alterautc )
+l
+
+7
+
+BUREAU OF INDIAN STANDARDS Manak Bhavan, 9 Bahadur Shah Zafar Marg, NEW DELHI 110002 Telephones: 323 0131,323 8375,323 9402 Fax : 91 11 3234062, Ql 113239399 Telegrams : Manaksanstha (Common to all Offices) Telephone 8-77 00 32
+
+CentralLoboratoty: Plot No. 20/Q, Sii IV, Sahibabad Industrial Area, Sahibabad 201010 Roglonal otfices:
+
+Central : Manak Bhavan, Q Bahadur Shah Zafar Marg, NEW DELHI 110002 *Eastern : 1114 ClTScheme VII M, V.I.P. Road, Maniktola, CALCUTTA 700054 Northern : SC0 335338, sector 34-A CHANDIG4RHl80022
+
+323 78 17 337 88 82 803843 23523 15 832 92 95
+
+Southern : Cl .T. Campus, IV Cross Road, MADRAS 600113 tWestem : Manakalaya. EQ, Behind Marol Telephone Exchange, Andheri (East), MUMBAI 400093 Branoh Otkos:: `Pushpak', Nurmohamed Shafkh Marg, Khanpur, AHMEDABAD 380001 SPeenya Industrial Area, 1st Stage, Bangabre-Tumkur Road, BANGALORE 560058 Gangotri Complex, 5th Floor, Bhadbhada Road, T.T. Nagar, BHOPAL 462003 Plot No. 6263, Unit Vi, Ganga Nagar, BHUBANESHWAR 751001 Kalaikathk Buildings, 670 Avinashi Road, COIMBATCRE 641037 Plot No. 43, Sector 16 A, Mathura Road, FARIDABAD 121001 SavCi Complex, 116 G.T. Road, GHAZiABAD 201001 53j5 Ward No.29, R.G. Barua Road, 5th By-lane, GUWAHATI 781003 5-8-56C, L.N. Gupta Marg, Nampally Station Road, HYDERABAD 500001 E-52, Chiianjan Marg, C-Scheme, JAIPUR 302001
+
+550 13 48 839 49 55 554021 403627 210141 8-28 88 01 8-71 lQQ6 ) 541137 20 10 83 37 28 25 21 8878
+
+117f418 B. Sarvodaya Nagar, KANPUR 208005 Seth Bhawan. 2nd Floor. LUCKNOW 226001 Behind Leela Cinema, Naval Kishore Road,
+
+238823 28 23 05
+
+Patliputra Industrial Estate, PATNA 800013 T.C. No. 14/1421, University P. 0. Palayam, THIRUVANANTHAPURAM Inspection Of&es (With Sale Pointj 695034
+
+621 17 52 51 71 32 36 35
+
+:
+
+Pushpanjali, 1st Floor, 205-A, West High Court Road, Shankar Nagar Square, NAGPUR 440010 Institutionof Engineers (India) Building 1332 Shivaji Nagar, PUNE 411005
+
+*Sales Office is at 5 Chowringhee Approach, P.O. Princep Street, CALCUTTA 700072 fSales Office is at Novelty Chambers, Grant Road, MUMBAJ 400007 *Sales Office is at `F' Block, Unity Building, Narashimaraja Square, BANGALORE 560002
+
+27 10 85 309 85 28 222 39 71
+
+Printed at Simco Printing Press, Delhi, India
+
+
