@@ -1,0 +1,212 @@
+vkbZ,l@IS 3466 : 1988
+¼f}Hkk"kh@Bilingual½
+
+Hkkjrh; ekud
+
+fpukbZ lhesaV dh fof'kf"V
+¼ nwljk iqujh{k.k ½
+la'kks/ku la[;k
+1, 2, 3
+
+vkSj 4 lekfo"V
+
+Indian Standard SPECIFICATION FOR MASONRY CEMENT ( Second Revision )
+Incorporating Amendments No. 1, 2, 3 and 4
+
+;wMhlh@UDC 666.946.5
+
+©
+
+Hkk ek C;w j ks 2011
+
+Hkkjrh; ekud C;w j ks
+ekud Hkou] 9 cgknq j 'kkg t+ Q j ekxZ ubZ fnYyh 110002
+© BIS 2011
+
+BUREAU OF INDIAN STANDARDS
+MANAK BHAVAN, 9 BAHADUR SHAH ZAFAR MARG NEW DELHI 110002
+
+tuojh@January 2011
+
+ewY; oxZ@Price Group 2
+
+lhesaV ,oa daØhV fo"k; lfefr] lhbZMh 2
+
+izkDdFku
+0-1 bl Hkkjrh; ekud (nwljk iqujh{k.k) osQ elkSns dks lhesaV ,oa daØhV fo"k; lfefr }kjk vafre :i nsus vkSj flfoy bathfu;jh foHkkx ifj"kn~ }kjk vuqeksnu osQ ckn 3 vDrwcj 1988 dks Hkkjrh; ekud C;wjks }kjk xzg.k fd;k x;kA 0-2 fpukbZ lhesaV dk fofuekZ.k iksVZySaM lhesaV fDyadj vkSj ftIle ikstyuh; lkexzh ;k vfØ; lkexzh ok;qxzkgh lq?kn;dkjd inkFkZ (IykfLVlkbtj) osQ lkFk mfpr vuqikr esa feykdj cus feJ.k dks varjax :i ls ihldj fd;k tkrk gSA lkekU;r% blesa lkèkkj.k iksVZySaM lhesaV dh lw{erk ls vfèkd lw{erk rd dh filkbZ dh tkrh gSA fpukbZ lhesaV osQ iz;ksx dk è;s; izèkku :i ls b±V] iRFkj o daØhV Cykd dh fpukbZ vkSj IykLVj osQ dk;Z esa iz;ksx fd, tkus okys elkys osQ fy, gSA bl lhesaV dks eghu feykos esa feykdj cuk;k x;k elkyk fpduk] lq?kn; vkSj fpidus okyk gksrk gS] ;g elkyk ;|fi etcwr gksrk gS fiQj Hkh mlls vklkuh ls dk;Z fd;k tk ldrk gSA blhfy, fpukbZ lhesaV pwuk&elkys] pwuk&lhesaV&elkys ;k lhesaV&elkys ls mÙke ekuk tkrk gSA pwuk&elkys vis{kkÑr de lkeF;Z okys rFkk èkhjs teus okys gksrs gSaA ;s nkc Mkyus ij dHkh&dHkh ikuh Hkh NksM+rs gSaA lkèkkj.k lhesaV ls cus elkys ;|fi 'kh?kz teus okys vkSj mPp lkeF;Z okys gksrs gSa] ijUrq ;s dBksj (gk'kZ)] vlq?kn; vkSj u fpidus okys gksrs gSa ftlosQ ifj.kkeLo:i fpukbZ osQ nkSjku ladqpu ;k rkitfur xfr osQ izHkko dks ugha lgu dj ikrs gSa] ftlls b±Vksa ;k Hkou Cykdksa esa ls gksdj vfèkd cM+h njkjsa vkus dh laHkkouk jgrh gSA tcfd pwuk feyk detksj elkyk iz;ksx djus ij tksM+ksa esa ,d leku forfjr ckjhd pVdu vk tkrh gSA mfpr vuqikr rFkk eki dj cuk, x, pwuk&lhesaV elkys ls okafNr xq.kksa okyk vPNk fpukbZ elkyk cuk;k tk ldrk gS] ijUrq pwuk elkyk cukus esa le; vfèkd yxrk gS vkSj elkys esa fcuk cq>k pwuk vkSj eSXuhf'k;k mifLFkr gksus ij foyfEcr izlkj mRiUu dj ldrs gSa ftlls fpukbZ vkSj iyLrj dk;Z esa nks"k (rhljs doj ij tkjh)
+Cement and Concrete Sectional Committee, CED 2
+
+FOREWORD 0.1 This Indian Standard (Second Revision) was adopted by the Bureau of India Standards on 3 October 1988, after the draft finalized by the Cement and Concrete Sectional Committee had been approved by the Civil Engineering Division Council. 0.2 Masonry cement is obtained by intimately grinding a mixture of Portland cement clinker and gypsum with pozzolanic or inert materials, and air entraining plasticizer in suitable proportions, generally to a fineness greater than that of ordinary Portland cement. Masonry cement is chiefly intended for use in masonry mortars for brick, stone and concrete block masonry, and for rendering and plastering work. Because of its property of producing a smooth, plastic, cohesive and strong, yet workable, mortar when mixed with fine aggregates, masonry cement is considered superior to lime mortar, lime-cement mortar or cement mortar. Lime mortars are relatively weaker in strength and slower setting and they sometimes bleed under pressure. Ordinary cement mortars, although fast setting and capable of high strength development, are harsh, non-plastic and non-cohesive with the result that they cannot take up the shrinkage and temperature movements in the masonry and are liable to result in comparatively wide cracks passing right through the bricks of building blocks as compared to a number of evenly distributed hair cracks in the joints which occur when weaker mortars containing lime are used. Properly proportioned and gauged (Continued on third cover)
+
+vkbZ,l@IS 3466 : 1988
+
+Hkkjrh; ekud
+
+fpukbZ lhesaV dh fof'kf"V
+¼ nwljk iqujh{k.k ½
+Indian Standard SPECIFICATION FOR MASONRY CEMENT ( Second Revision )
+1 SCOPE 1.1 This standard lays down the requirements for masonry cement to be used for all general purposes where mortars for masonry are required. 2 TERMINOLOGY 2.0 For the purpose of this standard, the following definitions shall apply. 2.1 Masonry Cement -- Product obtained by intergrinding a mixture of Portland cement clinker with pozzolanic materials, such as flyash and calcined clay pozzolana; or non-pozzolanic (inert) materials, such as limestone, conglomerates, dolomitic limestone, dolomite, granulated slag and waste materials like carbonated sludge, mine tailings, etc, and gysum and an air-entraining plasticizer in suitable proportions so that the resulting product conforms to the requirements laid down in the standard. 2.2 Portland Cement Clinker Portland cement clinker used, which shall be such that ordinary Portland cement made from it shall comply in all respects with the chemical requirements of IS 269 : 1989* and the purchaser shall have the right, if he so desires to obtain sample of clinker used in the manufacture for the purpose of checking its conformity to IS 269 : 1989*. 3 PHYSICAL REQUIREMENTS 3.1 Masonry cement, when tested in accordance with the methods of test specified in IS 4031 : 1988, shall conform to the physical requirements given in Table 1.
+*Ordinary Portland cement, 33 Grade -- Specification (fourth revision). Methods of physical tests for hydraulic cement (first revision) (in different parts).
+
+1 fo"k; {ks = k 1-1 bl ekud esa mu lHkh lkekU; iz;kstuksa osQ fy, fpukbZ lhesaV dh vis{kk,¡ fu£n"V dh xbZ gSa tgk¡ fpukbZ&elkys dh vko';drk gksrh gSA 2 ifjHkkf"kd 'kCnkoyh 2-0 bl ekud osQ iz;kstu osQ fy, fuEufyf[kr ifjHkk"kk,¡ ykxw gksaxhA 2-1 fpukbZ lhesaV  iksVZySaM lhesaV fDaydj rFkk ikstksyuh; lkexzh tSls ÝykbZ ,s'k] dSYluhÑr e`nk] ikstksykuk ;k xSj&ikstksyu;h (vfØ;) lkexzh tSls pwuk iRFkj] dksaxyksejsV iRFkj] MksyksekbV] nkusnkj èkkrqey vkSj vif'k"V inkFkZ tSls dkcksZfuÑr iad] [kkukssa ls fudyh feV~Vh vkfn vkSj ftIle rFkk ok;qxzkgh lq?kV~; inkFkZ (IykLVhlkbtj) mfpr vuqikr esa feykdj izkIr ,slk ifj.kkeh mRikn ekud esa fu£n"V vis{kkvksa osQ vuq:i gksA 2-2 iksVZySaM lhesaV fDaydj  iz;qDr iksVZySaM lhesaV fDaydj tks ,slk gks fd lk/kkj.k iksVZySaM lhesaV blls cuh gks tks vkbZ,l 269 : 1989* dh jklk;fud vis{kkvksa lfgr lHkh igyqvksa ds vuq:i gks rFkk Øsrk vxj vkbZ,l 269 : 1989* dh vuq:irk dh tk¡p djus ds mís'; ds fy;s fuekZ.k esa iz;qDr fDyadj ds uewus dks izkIr djus dh bPNk djrk gS rks blds ikl vfèkdkj gksA 3 HkkS f rd vis { kk,¡ 3-1 vkbZ,l 4031 : 1988 esa mfYyf[kr ijh{k.k i¼fr;ksa osQ vuqlkj ijh{k.k djus ij fpukbZ lheasV rkfydk 1 esa nh xbZ HkkSfrd vis{kkvksa osQ vuqlkj gksA
+*lkèkkj.k iksVZySaM lhesaV] 33 xzsM  fof'kf"V (pkSFkk iqujh{k.k)A tyh; lhesaV osQ HkkSfrd ijh{k.k dh fofèk;k¡ (igyk iqujh{k.k) (fofHkUu
+
+Hkkxkas esa)A
+
+1
+
+vkbZ,l@IS 3466 : 1988
+3.1.1 If cement exhibiting false set, the ratio of final penetration measured after 5 minutes of completion of mixing period to the initial penetration measured exactly after 20 seconds of completion of mixing period, expressed as percent, shall be less than 50. In the event of cement exhibiting flase set, the initial and final setting time of cement when tested by the method described in IS 4031 : 1988* after breaking the false set, shall conform to the requirements given in Table 1. 3.1.2 In the event of cements failing to comply with any one or both the requirements of soundness specified in Table 1, further tests in respect of each failure shall be made as described in IS 4031 : 1988* from another portion of the same sample after aeration. The aeration shall be done by spreading out the sample to a depth of 75 mm at a relative humidity of 50 to 80 percent for a total period
+*Methods of physical tests for hydraulic cement (first revision) (in different parts).
+
+3-1-1 ;fn lhesaV dk teko (lsfVax) vkHkklh gks] rks lhesaV fefJr djus dh vofèk iw.kZ gksus osQ Bhd 20 ls- osQ ckn ekis x, izkjfEHkd vUrosZ'ku (iSuhVsª'ku) vkSj fefJr djus dh vofèk iw.kZ gksus osQ 5 fefuV ckn ekis x, vafre vUrosZ'ku dk vuqikr 50 izfr'kr ls de gksA lhesaV osQ vkHkklh teko (lsfVax) osQ ekeys eas] vkHkklh :i ls tesa lhesaV dks rksM+us osQ ckn vkbZ,l 4031 : 1988* esa fu£n"V i¼fr osQ vuqlkj ijh{k.k djus ij lhesaV teus dk izkjfEHkd vkSj iw.kZ le; rkfydk 1 esa fufnZ"V vis{kk osQ vuq:i gksA 3-1-2 lhesaV osQ rkfydk 1 esa mfYyf[kr lkmaMuSl dh fdlh ,d ;k nksuksa vis{kkvksa osQ vuq:irk u Bgjus dh fLFkfr esa] okru osQ ckn mlh uewus osQ nwljs Hkkx ls vkbZ,l 4031 : 1988* esa fu£n"V osQ vuqlkj izR;sd vliQy ijh{k.k osQ fy, nksckjk ijh{k.k fd;k tk,A lhesaV dk okru uewus dks 7 fnu rd 50
+*tyh;
+
+lhesaV osQ HkkSfrd ijh{k.k dh fofèk;k¡ (igyk iqujh{k.k)* (fofHkUu Hkkxkas esa)A
+
+Table 1 Physical Requirements (Clauses 3.1, 3.1.1 and 3.1.2)
+SL NO. CHARACTERISTIC REQUIREMENT i) Fineness: Residue on 45-micron IS Sieve, Max, percent (by wet sieving) 15 ii) Setting Time (by Vicat Apparatus): a) Initial, Min 90 min b) Final, Max 24 h iii) Soundness: a) Le-Chatelier expansion, Max 10 mm b) Autoclave expansion, Max 1 percent iv) Comressive Strength: Average compressive strength of not less than 3 mortar cubes of 50 mm size, composed of 1 part masonry cement and 3 parts standard sand* by volume, Min: 7 days 2.5 MPa 28 days 5 MPa v) Air Content: Air content of mortar composed of 1 part masonry cement and 3 parts standard sand* by 6 percent volume, Min vi) Water Retention: Flow after suction of mortar composed of 1 part masonry cement and 3 parts standard sand* 60 percent of by volume, Min original flow
+*Standard sand shall conform to IS 650 : 1966 `Specification for standard sand for testing of cement (first revision)'.
+
+rkfydk 1 HkkSfrd vis{kk,¡ ([kaM 3-1] 3-1-1 vkSj 3-1-2)
+Ø-la i) ii)
+
+vfHky{k.k lw{erk% 45&ekbØksu dh vkbZ,l Nyuh] vfèkdre] izfr'kr (xhyk Nkuus ij) teko dk le; (okbdsV midj.k }kjk)% d) izkjfEHkd] U;wure [k) vafre] vfèkdre lkmUMuSl% d) yk&'kkrkfy, izlkj] vfèkdre [k) vkWVksDyso izlkj] vfèkdre laihM; lkeF;Z% vk;rukuqlkj 1 Hkkx fpukbZ lhesaV vkSj 3 Hkkx ekud jsr* ls cus elkys osQ 50 feehlkbt osQ 3 ?kuksa dh vkSlr laihM; lkeF;Z] U;wure% 7 fnu 28 fnu ok;q va'k% vk;rukuqlkj 1 Hkkx fpukbZ lhesaV vkSj 3 Hkkx ekud jsr* ls cus elkys esa ok;q va'k] U;wure ty èkkj.k% vk;rukuqlkj 1 Hkkx fpukbZ lhesaV vkSj 3 Hkkx ekud jsr* ls cus elkys dk pw"k.k osQ ckn izokg] U;wure 15
+
+vis { kk,¡
+
+90 feuV 24 ?kaVs 10 feeh1 izfr'kr
+
+iii)
+
+iv)
+
+v) vi)
+
+2-5 eSxkikLd 5 eSxkikLd 6 izfr'kr ewy izokg dk 60 izfr'kr
+
+*vkbZ,l 650 : 1966 ^lhesaV
+
+ijh{k.k osQ fy, ekud jsr dh fof'kf"V (igyk iqujh{k.k)* osQ vuq:i ekud jsrA 2
+
+vkbZ,l@IS 3466 : 1988
+of 7 days. The expansion of cements so aerated shall not be more than 5 mm and 0.6 percent, when tested by LeChatelier method and autoclave test respectively. 4 STAINING 4.1 This requirement shall apply only when a purchaser specifically states that cement shall be non-staining to limestone. Non-staining cement shall contain not more than 0.03 percent of water soluble alkali when determined in accordance with the method given in IS 4032 : 1985*.
+NOTE -- The amount and nature of the staining material in limestones seems to vary with the stone. The alkali in any cement may, therefore, induce markedly different staining on different stones, even though it may have come apparently from the same source. The amount of water soluble alkali permitted by the specification should not cause stain unless stone high in staining material is used, or unless insufficient means have been used to prevent infiltration of water into the masonry.
+
+ls 80 izfr'kr vkisf{kr vknzZrk ij 75 feeh- xgjkbZ rd iQSykdj fd;k tk,A bl izdkj okfrr lheasV dh yk&'kkrkfy, i¼fr vkSj vkWVksDyso ijh{k.k ls Øe'k% tk¡p djus ij lhesaV dk izlkj 5 feeh- vkSj 0-6 izfr'kr ls vfèkd u gksA 4 èkCcs iM+ u k 4-1 ;g vis{kk rHkh ykxw gksxh] tc Øsrk us ;g mYys[k fo'ks"k :i ls fd;k gks fd lheaV s pwuk iRFkj ij èkCcs u MkysA vkbZ,l 4032 : 1985* osQ vuqlkj Kkr djus ij èkCcs u Mkyus okyh lhesV a esa ty foy; {kkj 0-03 izfr'kr ls vfèkd u gksA
+fVIi.kh  pwuk iRFkj esa èkCcs Mkyus okyh lkexzh dh ek=kk rFkk izÑfr gj iRFkj esa vyx&vyx izrhr gksrh gSA pkgs lheasV ,d gh Ïksr lkexzh ls cuk;k x;k gS] rc Hkh lhesaV esa mifLFkr lkj vyx&vyx iRFkjkas ij vyx&vyx izdkj ls èkCcs Mkyrk gSA fof'kf"V esa vuqer ty foys; {kkj dh ek=kk èkCcs u Mkys] tc rd fd èkCcs Mkyus okys inkFkZ dh vfèkd ek=kk u gks ;k fpukbZ esa ty dk izos'k jksdus osQ fy, vi;kZIr mik; fd, x, gksaA
+
+5 STORAGE 5.1 The cement shall be stored in such a manner as to permit easy access for proper inspection and identification, and in a suitable weather-tight building to protect the cement from dampness and to minimize warehouse deterioration. 6 MANUFACTURER'S CERTIFICATE 6.1 The manufacturer shall satisfy himself that the cement conforms to the requirements of this standard, and if requested, shall furnish a certificate to this effect to the purchaser or his representative. 7 BASIS OF PURCHASE 7.1 The purchaser shall specify whether non-staining masonry cement as specified in 4 is desired. When this is not specified, the requirements for ordinary masonry cement shall govern. 8 DELIVERY 8.1 The cement shall be packed in bags (jute sacking bag conforming to IS 2580 : 1982), double hessian bituminized (CRI type), multiply paper conforming to IS 11761 : 1986, polyethylene lined (CRI type) jute, light weight jute conforming to IS 12154 : 1987§, woven HDPE conforming to IS 11652 : 1986||, woven
+*Method of chemical analysis of hydraulic cement (first revision). Specification for jute sacking bags for packing cement (second revision). Specification for multiwall paper sacks for cement, valved-sewngussetted type. §Specification for light weight jute bags for packing cement. ||Specification for high density polyethylene (HDPE) woven sacks for packing cement.
+
+5 Hka M kj.k 5-1 lhesV a dk HkaMkj.k bl rjhosQ ls fd;k tk, fd mi;qDr fujh{k.k vkSj igpku osQ fy, vklkuh ls igqp ¡ k tk losQ vkSj bls mi;qDr ekSle izfrjksèkh bekjr esa j[kk tk, ftlls lhesV a dk ueh ls cpko gks lds vkSj HkaMkjx`g esa j[kus esa U;wure [kjkch gksA 6 mRiknd dk iz e k.k i=k 6-1 mRiknd bl ckr dh larqf"V dj ys fd lhesaV bl ekud dh vis{kkvksa osQ vuq:i gS vkSj blosQ fy, vuqjksèk fd, tkus ij mRiknd Øsrk vFkok mlosQ izfrfufèk dks bl ckr dk izek.k i=k iznku djsA 7 Ø; dk vkèkkj 7-1 ;fn Øsrk [kaM 4 osQ vuqlkj èkCcs u Mkyus okyk lhesaV [kjhnuk pkgs] rks mls bldk mYys[k djuk gksxkA ;fn bldk mYys[k ugha fd;k x;k gS rks lkèkkj.k fpukbZ lhesaV dh vis{kk,¡ ykxw gksaxhA 8 lq i q n Z x h 8-1 lhesaV dks cksfj;ksa vkbZ,l 2580 % 1982 osQ vuq#i iVlu osQ] nksgjs gSfl;u foVqeuhÑr (lhvkjvkbZ izdkj dh)] vkbZ,l 11761 % 1986 osQ vuq#i cgqijrh dkxt dh] ikWfy,fFkyhu vLrj yxh (lhvkjvkbZ izdkj dh) iVlu dh] vkbZ,l 12154 % 1987§ osQ vuq#i iVlu dh gYosQ Hkkj okyh] vkbZ,l 11652 % 1986|| osQ vuq#i ,pMhihbZ ls cquh]
+*tyh,
+
+lhesaV osQ jklk;fud fo'ys"k.k dh i¼fr (igyk iqujh{k.k)A lhesaV dh iSfdax gsrq iVlu dh lSfdax (nwljk iqujh{k.k)A lhesaV osQ fy, cgqijrh dkxt dh cksfj;kas] okYoMfl;quxlSfVM Vkbi dh fof'kf"VA §lhesaV iSfdax gsrq gYosQ Hkkj osQ iVlu dh cksfj;ksa dh fof'kf"VA ||lhesaV iSfdax gsrq mPp ?kuRo ikyh,fFkyhu (,pMhihbZ) dh cquh cksfj;ksa dh fof'kf"VA 3
+
+vkbZ,l@IS 3466 : 1988
+polyproplyene conforming to IS 11653 : 1986*, jute synthetic union conforming to IS 12174 : 1987 or any other approved composite bags bearing the manufacturer's name or his registered trade-mark, if any. The words `masonry cement' and the number of bags (net mass) to the tonne or the nominal net mass (see 8.2) of the cement shall be legibly and indelibly marked on each bag. Bags shall be in good condition at the time of inspection.
+NOTE -- The bags shall conform to relevant Indian Standards except dimenions.
+
+vkbZ,l 11653 : 1986* osQ vuq:i ikWyhizksihyhu ls cquh] vkbZ,l 12174 % 1987 laf'y"V ;wfu;u dh ;k vU; vuqeksfnr lafeJ (dEiksftV) esa iSd fd;k tk, ftuij mRiknd dk uke vkSj mldk VªsM ekdkZ] ;fn dksbZ gks rks] vafdr gks vkSj izR;sd cksjh ij ^lkèkkj.k fpukbZ lhesaV* fy[kk gksA gj cksjh ij (fuoy nzO;eku) ,d Vu esa cksfj;ksa dh la[;k dk ;k lhesaV dk fuoy nzO;eku (ns[ksa [kaM 8-2 8-2) Li"V vkSj vfeV v{kjksa eas vafdr gksA fujh{k.k osQ le; lhesaV dh cksfj;k¡ vPNh fLFkfr esa gksaA
+fVIi.kh  cksfj;k¡ vk;keksa dks NksM+dj lacafèkr Hkkjrh; ekudksa osQ vuq:i gksaA
+
+8.1.1 Similar information shall be provided in the delivery advice accompanying the shipment of packed or bulk cement (see 8.3). 8.1.2 The bags or packages may also be marked with the Standard Mark.
+NOTE -- The use of the Standard Mark is governed by the provisions of the Bureau of Indian Standards Act, 1986 and the Rules and Regulations made thereunder. The Standard Mark on products covered by an Indian Standard conveys the assurance that they have been produced to comply with the requirements of that standard under a well-defined system of inspection, testing and quality control which is devised and supervised by BIS and operated by the producer. Standard marked products are also continuously checked by BIS for conformity to that standard as a further safeguard. Details of conditions under which a licence for the use of the Standard Mark may be granted to manufacturers or producers may be obtained from the Bureau of Indian Standards.
+
+8-1-1 ;gh lwpuk iSdstcan vFkok [kqys lhesaV osQ ynku osQ 8-3)A lkFk vkiw£r lwpuk i=k esa nh tk, (ns[ksa [kaM 8-3 8-1-2 cksfj;ksa ;k iSosQtksa ij ekud eqgj Hkh vafdr dh tk ldrh gSA
+fVIi.kh  ekud eqgj dk mi;ksx Hkkjrh; ekud C;wjks vfèkfu;e 1986 osQ izkoèkkuksa vkSj mlosQ vèkhu cus fu;ekas vkSj fofu;eksa osQ vuqlkj gksrk gSA fdlh Hkkjrh; ekud lacafèkr mRikn ij eqgj dk yxk gksuk bl ckr dk vk Üoklu gS fd ml oLrq osQ cukus esa ml ekud esa nh xbZ vis{kkvksa dk ikyu fd;k x;k gS vkSj mRiknu osQ nkSjku mudk fujh{k.k] ijh{k.k vkSj fu;a=k.k ml lqfuf'pr iz.kkyh osQ vuqlkj gqvk gS] ftldk fuèkkZj.k vkSj i;Zos{k.k rks Hkkjrh; ekud C;wjks }kjk gksrk gS ijUrq fØ;kUo;u mRiknd }kjkA bl iz.kkyh esa cpko dh ,d vkSj ckr ;g gS fd ftu mRiknksa ij ;g ekud eqgj vafdr dh tkrh gS] Hkkjrh; ekud C;wjks mu mRiknksa dh yxkrkj tk¡p&iM+rky djosQ ;g ekywe djrk jgrk gS fd og mRikn lac¼ ekud osQ vuq:i gSa ;k ughaA fofuekZrkvksa rFkk laLdÙkkZvksa dks ftu 'krks± osQ vèkhu ekud eqgj yxkus osQ fy, ykblsal fn;k tkrk gS] mldk fooj.k Hkkjrh; ekud C;wjks ls fey ldrk gSA
+
+8.1.3 In order to distinguish the masonry cement from the ordinary Portland cement, a distinctive bright coloured mark along with the words `Masonry Cement' shall be marked outside the bag. 8.2 The net mass of cement per bag shall be 50 kg (see Appendix A). 8.2.1 The net mass of cement per bag may also be 25 kg subject to tolerances as given in 8.2.1.1 and packed in suitable bags as agreed to between the purchaser and the manufacturer. 8.2.1.1 The number of bags in a sample taken for weighment showing a minus error greater than 2 percent of the specified net mass shall be not more than 5 percent of the bags in the sample. Also the minus error in none of such bags in the sample shall exceed 4 percent of the specified net mass of cement in the bag. However, net mass of cement in a sample shall be equal to or more than 25 kg.
+*Specification for polypropylene (PP) woven socks for packing cement. Specification for jute synthetic union bags for packing cement.
+
+8-1-3 lkèkkj.k iksVZySaM lhesaV ls fpukbZ lhesaV dk vUrj djus osQ fy, cksjh ij ckgj dh vksj ^fpukbZ lhesaV* 'kCn osQ lkFk pedhys jax okyk ,d foHksnd fu'kku Hkh yxk;k tk,A 8-2 gj cksjh esa lhesaV dh fuoy ek=kk 50 fdxzk- gks (ns[ksa vuqcaèk d)A 8-2-1 izR;sd cksjh eas lhesaV dk fuoy nzO;eku 25 fdxzk- gks ldrk gS c'krsZ [kaM 8-2-1-1 esa nh xbZ NwVsa ykxw gksa vkSj Øsrk vkiw£rdÙkkZ osQ chp le>kSrs osQ vuqlkj iSd fd;k tk,A 8-2-1-1 rksyus osQ fy, fy;s x, uewus eas ls yh xbZ ,slh cksfj;ksa dh la[;k] ftudh ½.kkRed =kqfV fu£n"V fuoy nzO;eku osQ 2 çfr'kr ls vfèkd gks] uewus esa cksfj;ksa dh la[;k osQ 5 izfr'kr ls vfèkd u gks vkSj uewus esa ,slh fdlh Hkh cksjh dh ½.kkRed =kqfV cksjh esa lhesaV osQ fu£n"V fuoy nzO;eku osQ 4 izfr'kr ls vfèkd u gksA ijUrq uewus esa lhesaV dk vkSlr nzO;eku 25 fdxzk- osQ cjkcj ;k vfèkd gksA
+*lhesaV lhesaV
+
+iSfdax gsrq ikWyhizksihyhu (ihih) dh cquh cksfj;ksa dh fof'kf"VA iSfdax gsrq iVlu laf'y"V ;wfu;u cksfj;ksa dh fof'kf"VA
+
+4
+
+vkbZ,l@IS 3466 : 1988
+8.3 Supplies of cement in bulk may be made by arrangement between the purchaser and the supplier (manufacturer or stockist).
+NOTE -- A single bag or container containing 1 000 kg or more net mass of cement shall be considered as bulk supply of cement. Supplies of cement may also be made in intermediate containers, for example, drums of 200 kg, by agreement between the purchaser and the manufacturer.
+
+8-3 Øsrk vkSj vkiw£rdÙkkZ (fofuekZrk vkSj Fkksd foØsrk) osQ chp vkilh le>kSrk djosQ cYd lhesV a dh vkiw£r dh tk ldrh gSA
+fVIi.kh  lhesaV dh ,d cksjh ;k èkkjd ftlesa lhesaV dk fuoy nzO;eku 1 000 fdxzk- ;k blls vfèkd gks] lhesaV dh cYd vkiw£r ekuk tk,xkA Øsrk vkSj vkiw£rdÙkkZ osQ chp lgefr osQ vuqlkj lhesaV dh vkiw£r eè;orhZ èkkjdksa] mnkgj.kkFkZ] 200 fdxzk- osQ Mªeksa esa Hkh dh tk ldrh gSA
+
+8.4 The words `Not for structural concrete, flooring and foundation' shall be marked on each bag or package. 9 SAMPLING 9.1 Samples for Testing and by Whom to be Taken -- A sample or samples for testing may be taken by the purchaser or his representative, or by any person appointed to superintend the work for the purpose of which the cement is required or by the latter's representative. The samples shall be taken within three weeks of delivery and the tests shall be made within four weeks of delivery. 9.1.1 When it is not possible to test the samples within four weeks of delivery, the samples shall be packed and stored in air-tight containers till such time as they are tested. 9.2 In addition to the requirements of 9.1, the methods and procedure of sampling shall be in accordance with IS 3535 : 1986*. 9.3 Facilities for Sampling and Identifying -- The manufacturer or supplier shall afford every facility, and shall provide all labour and materials for taking and packing the samples for testing the cement and for subsequent identification of the cement sampled. 10 TESTS 10.1 The sample or samples of cement for tests shall be taken as described in 9 and shall be tested in the manner described in the relevant clauses. 10.2 Temperature of Testing -- The temperature range within which physical tests may be carried out should, as far as possible, be 27 ± 2°C. 10.3 Non-compliance with Tests -- Any cement which does not comply with any of the tests specified above, or which has not been stored in the manner provided under 5 may be rejected as not complying with this standard. 10.4 Independent Testing 10.4.1 If the purchaser or his representative requires independent tests, the samples shall be taken before or
+*Method of sampling hydraulic cement (first revision).
+
+8-4 çR;sd cksjh ;k iSdst ij ^lajpuk daØhV] iQ'kZcanh vkSj uhao osQ fy;s ugha* 'kCn fy[ks gksaA 9 uew u s ys u k 9-1 ijh{k.k osQ fy, uewus vkSj uewus fdlosQ }kjk fy, tkus gSa  ijh{k.k dk uewuk ;k uewus Øsrk vFkok mlosQ izfrfufèk }kjk ;k ftl dk;Z osQ fy, lhesaV [kjhnk tk jgk gS mldk i;Zos{k.k djus osQ fy, fu;qDr vFkok mlosQ izfrfufèk }kjk fy, tk ldrs gSaA uewus lhesaV vkiw£r osQ rhu lIrkg osQ vanj ys fy, tk,¡ vkSj mudk ijh{k.k pkj lIrkg osQ vanj dj fy;k tk,A 9-1-1 ;fn vkiw£r djus osQ pkj lIrkg osQ vanj uewuksa dk ijh{k.k djuk laHko u gks rks uewuksa dks iSd dj fy;k tk, vkSj ok;qjksèkh èkkjdksa esa ml le; rd osQ fy, j[k fn;k tk,] tc rd fd mudk ijh{k.k ugha fd;k tkrk gSA 9-2 [kaM 9-1 esa mfYyf[kr vis{kkvksa osQ vykok uewus ysus dh i¼fr vkSj izfØ;k vkbZ,l 3535 : 1986* osQ vuqlkj gksA 9-3 uewus ysus vkSj vfHkfuèkkZj.k (igpku) djus dh lq f oèkk,¡  fofuekZrk ;k vkiw£rdÙkkZ ijh{k.k osQ fy, lkjh lkexzh vkSj iSd djus osQ fy, etnwj vkfn rFkk ckn esa uewus fy, x, lhesaV osQ vfHkfuèkkZj.k (igpku) djus dh lqfoèkk iznku djsA 10 ijh{k.k 10-1 lhesaV dk uewuk ;k uewus [kaM 9 eas mfYyf[kr osQ vuqlkj fy, tk,¡ vkSj rRlacaèkh [kaMksa esa mfYyf[kr i¼fr osQ vuqlkj mudk ijh{k.k fd;k tk,A 10-2 ijh{k.k osQ fy, rki  HkkSfrd ijh{k.k ;FkklaHko 27± 2°lsa- jast esa gh fd, tkus pkfg,A 10-3 ijh{k.k osQ izfr vuq:i u gksuk  ;fn lhesaV mQij mfYyf[kr ijh{k.kksa esa [kjk u mrjs rFkk [kaM 5 esa mfYyf[kr osQ vuqlkj HkaMkj.k u djus ij] mls bl ekud osQ vuq:i u gksus osQ dkj.k vLohdkj dj fn;k tk,A 10-4 LorU=k ijh{k.k djkuk 10-4-1 ;fn Øsrk ;k mldk izfrfufèk LorU=k ijh{k.k djkuk
+*tyh,
+
+lhesaV osQ uewus ysus dh fofèk (igyk iqujh{k.k)A
+
+5
+
+vkbZ,l@IS 3466 : 1988
+immediately after delivery at the option of the purchaser or his representative, and the tests shall be carried out in accordance with this standard on the written instruction of the pruchaser or his representative. 10.4.2 After a representative sample has been drawn, tests on the sample shall be carried out as expeditiously as possible.
+
+pkgs] rks Øsrk ;k mlosQ izfrfufèk bPNkuqlkj lhesaV dh vkiw£r ls igys ;k mlosQ rqjar ckn uewus fy, tk,¡ vkSj Øsrk ;k mlosQ izfrfufèk }kjk fyf[kr vuqns'k fn, tkus ij bl ekud osQ vuqlkj ijh{k.k fd, tk,¡A 10-4-2 lhesaV osQ izfrn'khZ uewuk ysus osQ ckn] uewus dk ;Fkk'kh?kz ijh{k.k fd;k tk,A
+
+vuqcaèk d ([kaM 0-4 vkSj 8-2)
+cksfj;ksa esa iSd lhesaV osQ nzO;eku osQ fy, NwV vis{kk,¡ APPENDIX A (Clauses 0.4 and 8.2)
+TOLERANCE REQUIREMENTS FOR THE MASS OF CEMENT PACKED IN BAGS A-1 The net mass of cement packed in bags at the plant in a sample shall be equal to or more than 50 kg. The number of bags in a sample shall be as given below: Batch Size 100 151 281 501 1 201 3 201 to 150 to 280 to 500 to 1 200 to 3 200 and over Sample Size 20 32 50 80 125 200
+
+d -1 la;a=k esa uewus dh cksfj;ksa esa Hkjh xbZ lhesaV dh fuoy ek=kk 50 fdxzk- ;k mlls vfèkd gksA ,d uewus esa cksfj;ksa dh la[;k fuEufyf[kr gks%
+
+[ksi dk lkbt 100 ls 150 151 ls 280 281 ls 500 501 ls 1 200 1 201 ls 3 200 3 201 ls vkSj vfèkd
+
+uewus dk lkbt 20 32 50 80 125 200
+
+The bags in a sample shall be selected at radnom (see IS 4905 : 1968*). A-1.1 The number of bags in a sample showing a minus error greater than 2 percent of the specified net mass (50 kg) shall be not more than 5 percent of the bags in the sample and the minus error in none of such bags in the sample shall exceed 4 percent of the specified net mass of the bag.
+NOTE -- The matter given in A-1 and A-1.1 are extracts based on the Standards of Weights and Measures ( Packaged Comodities), Rules, 1977 to which reference shall be made for full details. Any modification made in these Rules and other related Acts and Rules would apply automatically.
+
+uewus esa cksfj;ksa dks ;kn`fPNd :i ls pquk tk, (ns[kas vkbZ,l 4905 : 1968*)A d-1-1 ,d uewus esa ,slh cksfj;ksa dh la[;k] ftudh ½.kkRed =kqfV fu£n"V fuoy nzO;eku (50 fdxzk-) osQ 2 izfr'kr ls vfèkd gks] uewus esa cksfj;ksa dh la[;k osQ 5 izfr'kr ls vfèkd u gks vkSj uewus esa ,slh fdlh Hkh cksjh dh ½.kkRed =kqfV cksfj;ksa esa lhesV a osQ fu£n"V fuoy nzO;eku osQ 4 izfr'kr ls vfèkd u gksA
+fVIi.kh  [kaM d -1 vkSj d -1-1 ckV vkSj eki ekud (iSdstcan oLrq,¡)] fu;ekoyh] 1977 ij vkèkkfjr lkj :i gS vkSj iw.kZ fooj.k osQ fy, ml fu;e dk lanHkZ fn;k tk,A bl fu;e vkSj vU; lac¼ vfèkfu;eksa vkSj fu;eksa esa dksbZ Hkh ifjorZu gksus ij os Lor% ykxw ekus tk,¡A
+
+A-1.2 In case of wagon/truck load up to 25 tonnes, the overall tolerance on net mass of cement shall be 0 to + 0.5 percent.
+*Method for random sampling.
+
+d -1-2 ;fn ekyxkM+h osQ fMCcs@Vªd esa lhesaV dk nzO;eku 25 Vu rd gks] rks lhesaV osQ fuoy nzO;eku ij lexz NwV 0 ls +0-5 izfr'kr gksxhA
+*;kn`fPNd
+
+uewus ysus dh i¼frA
+
+fookn dh fLFkfr esa bl ekud dk vaxzsT+kh ikB gh ekU; gksxkA
+In case of dispute English version of this standard shall be authentic. 6
+
+(nwljs doj ls tkjh) iSnk gks tkrs gSaA lhesaV vkSj pwuk feykus dh vko';drk dks lekIr djus vkSj FkksM+h ek=kk esa fcuk cq>k pwuk mifLFkr gksus osQ dkj.k izlkj ls gksus okyh dfBukbZ;ksa dks de djus osQ fy, fon'kksa esa fpukbZ lhesaV dkiQh yksdfiz; gSA vr% vius ns'k esa Hkh bls yksdfiz; cukuk pkfg,A fpukbZ lhesaV osQ iz;ksx ls u osQoy fpukbZ elkys dh xq.krk esa lqèkkj gksxk] vfirq ns'k esa miyCèk Ïksrksa osQ csgrj mi;ksx }kjk lhesaV dk mRiknu c<+kus dh vko';drk dks iwjk fd;k tk losQxkA ijUrq fpukbZ lhesaV lajpuk daØhV] iQ'kZ cukus rFkk uhao osQ dk;Z vkSj izcfyr daØhV dks iwoZ izfrcfyr dk;Z osQ fy, iz;ksx u fd;k tk,A 0-3 ;g ekud 1966 esa igyh ckj Hkou fuekZ.k m|ksx dh rkRdkfyd vko';drkvksa dks iwjk djus osQ fy, vkikr ekud osQ :i esa tkjh fd;k x;k Fkk] rRi'pkr 1967 esa bldk iqujh{k.k fd;k x;kA ekud osQ orZeku laLdj.k esa dqN NksVs eksVs la'kksèkuksa osQ vykok ok;q va'k rFkk ty jksd loQus lacaèkh vis{kkvksa osQ eku de fd, x, gSaA yk&'kkrkfy, rFkk vkWVksDyso lkmUMuSl ijh{k.k esa iquiZjh{k.k dh vuqefr nh xbZ gS rFkk lhesaV osQ vkHkklh teko osQ [kaM dks 'kkfey fd;k x;k gSA 0-4 cksfj;ksa esa iSd lhesaV osQ nzO;eku vkSj cksfj;ksa esa iSd lhesaV osQ nzO;eku esa NwV vis{kk,¡ ckV ,oa eki (iSdtcan oLrq,¡)] ekud fu;ekoyh] 1977 vkSj d -1-2 (ns[ksa vuqcaèk d) osQ rRlacaèkh izkoèkkuksa osQ vuqlkj gksaA lhesaV osQ nzO;eku esa NwV osQ lanHkZ bu fu;eksa esa dksbZ ifjorZu Lor% gh bl ekud ij ykxw gksxkA 0-5 ;g fuf'pr djus osQ fy, fd bl ekud esa fdlh vis{kk fo'ks"k dk ikyu fd;k x;k gS ;k ugha] rks ijh{k.k ;k fo'ys"k.k osQ ifj.kke dks n'kkZus okys voyksdu ;k x.kuk }kjk izkIr vafre eku dks vkbZ,l 2 : 1960* osQ vuqlkj iw.kk±fdr dj fn;k tk,A iw.kk±fdr eku esa j[ks x, lkFkZd LFkkuksa dh la[;k mruh gh gks ftruh bl ekud esa fu£n"V eku dh gSA
+*
+
+la[;kRed ekuksa osQ iw.kk±du lacaèkh fu;e (iqufjf{kr)A
+
+(Continued from second cover) lime-cement mortars can be made to possess the desired properties of a good masonry mortar but the preparation of lime-cement mortars is time consuming and also unslaked lime and magnesia, when present in such mortars, can cause delayed expansion and consequently defects in the masonry and plaster work. In order to avoid the necessity for mixing cement and lime, and in order to minimize the risk of trouble from expansion due to the presence of small quantities of unslaked lime, the use of masonry cement is quite popular in a number of countries abroad and its use should be encouraged in this country also. The use of masonry cement will not only improve the quality of masonry mortars but will also meet the emergent need to increase the production of cement by better utilization of invaluable resources in the country. Masonry cement is, however, not intended for use in structural concrete, for flooring and foundation work or for reinforced and prestressed concrete works. 0.3 This standard was first issued as an emergency standard in 1966 to meet the immediate needs of the building industry and subsequently revised in 1967. In the present revision, requirements regarding air content and water retention have been lowered, retest has been allowed in case of Le-Chatelier and autoclave soundness test, and a clause on false set of cement has been incorporated in addition to some other minor modifications. 0.4 Mass of cement packet in bags and the tolerance requirements for the mass of cement packed in bags shall be in accordance with the relevant provisions of the Standards of Weights and Measures (Packaged Commodities) Rules, 1977 and A-1.2 (see Appendix A). Any modification in these rules in respect of tolerance on mass of cement would apply automatically to this standard. 0.5 For the purpose of deciding whether a particular requirement of this standard is complied with, the final value, observed or calculated, expressing the result of a test or analysis, shall be rounded off in accordance with IS 2 : 1960*. The number of significant places retained in the rounded off value should be the same as that of the specified value in this standard. _________________
+* Rules for rounding off numerical values (revised).
+
+Bureau of Indian Standards BIS is a statutory institution established under the Bureau of Indian Standards Act, 1986 to promote harmonious development of the activities of standardization, marking and quality certification of goods and attending to connected matters in the country. Copyright BIS has the copyright of all its publications. No part of these publications may be reproduced in any form without the prior permission in writing of BIS. This does not preclude the free use, in the course of implementing the standard, of necessary details, such as symbols and sizes, type or grade designations. Enquiries relating to copyright be addressed to the Director (Publications), BIS. Review of Indian Standards Amendments are issued to standards as the need arises on the basis of comments. Standards are also reviewed periodically; a standard along with amendments is reaffirmed when such review indicates that no changes are needed; if the review indicates that changes are needed, it is taken up for revision. Users of Indian Standards should ascertain that they are in possession of the latest amendments or edition by referring to the latest issue of `BIS Catalogue' and `Standards : Monthly Additions'. This Indian Standard has been developed from Doc No.: CED 2.
+
+Amendments Issued Since Publication Amend No. Date of Issue Text Affected
+
+BUREAU OF INDIAN STANDARDS Headquarters: Manak Bhavan, 9 Bahadur Shah Zafar Marg, New Delhi 110002 Telephones : 2323 0131, 2323 3375, 2323 9402 Website: www.bis.org.in Regional Offices: Central Eastern : Manak Bhavan, 9 Bahadur Shah Zafar Marg NEW DELHI 110002 : 1/14 C.I.T. Scheme VII M, V. I. P. Road, Kankurgachi KOLKATA 700054 Telephones
+
+{ { {
+
+{
+
+2323 7617 2323 3841
+
+2337 8499, 2337 8561 2337 8626, 2337 9120
+
+Northern : SCO 335-336, Sector 34-A, CHANDIGARH 160022 Southern : C.I.T. Campus, IV Cross Road, CHENNAI 600113 Western Branches: : Manakalaya, E9 MIDC, Marol, Andheri (East) MUMBAI 400093
+
+{
+
+60 3843 60 9285
+
+2254 1216, 2254 1442 2254 2519, 2254 2315 2832 9295, 2832 7858 2832 7891, 2832 7892
+
+AHMEDABAD. BANGALORE. BHOPAL. BHUBANESHWAR. COIMBATORE. DEHRADUN. FARIDABAD. GHAZIABAD. GUWAHATI. HYDERABAD. JAIPUR. KANPUR. LUCKNOW. NAGPUR. PARWANOO. PATNA. PUNE. RAJKOT. THIRUVANANTHAPURAM. VISAKHAPATNAM.
+Laser Typeset by Sunshine Graphics
+
+
