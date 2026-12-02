@@ -1,0 +1,291 @@
+vkbZ,l@IS 2925 : 1984
+¼iquiqZ"V@Reaffirmed 1995) ¼f}Hkk"kh@Bilingual½
+
+Hkkjrh; ekud
+
+vkS|ksfxd lqj{kk gsyesV dh fof'kf"V
+¼ nwljk iqujh{k.k ½
+la'kks/ku la0
+1
+
+ls
+
+4
+
+lekfo"V
+
+Indian Standard SPECIFICATION FOR INDUSTRIAL SAFETY HELMETS ( Second Revision )
+Incorporating Amendments No. 1 to 4
+
+;wMhlh@UDC 614.891.1: 658.382.3
+
+©
+
+Hkk ek C;wjks 2011
+
+Hkkjrh; ekud C;w j ks
+ekud Hkou] 9 cgknq j 'kkg t+ Q j ekxZ ubZ fnYyh 110002
+© BIS 2011
+
+BUREAU OF INDIAN STANDARDS
+MANAK BHAVAN, 9 BAHADUR SHAH ZAFAR MARG NEW DELHI 110002
+
+tuojh@January 2011
+
+ewY; oxZ@Price Group 4
+
+vfXu 'keu fo"k; lfefr] chMhlh 22
+
+izkDdFku
+bl Hkkjrh; ekud (nwljk iqujh{k.k) ds elkSns dks vfXu 'keu fo"k; lfefr }kjk vafre :i fn, tkus vkSj flfoy bathfu;jh foHkkx ifj"kn }kjk vuqeksfnr fd, tkus ds ckn Hkkjrh; ekud laLFkk (HkkekC;wjks) }kjk 31 ebZ 1984 dks xzg.k fd;k x;kA gsyesV cgqr ls m|ksxksa ;Fkk [kuu] lqjax fuekZ.k] mR[kuu] iksr fuekZ.k] fuekZ.k ifj;kstukvksa vkSj lkekU;r% ,sls gh O;olk;ksa esa oLrq,¡ fxjus ls yxus okyh pksVksa dks jksdus ds fy, dkexkjksa ds fy, futh lqj{kk dh ,d vR;Ur egRoiw.kZ oLrq gSA fxjrh gqbZ oLrqvksa ls flj ij yxus okyh pksV xEHkhj vkSj dHkh&dHkh ?kkrd gksrh gSA ;g ekud cgqr ls m|ksxksa esa fxjus okyh oLrqvksa vkSj vU; lkekU; [krjksa ls i;kZIr lqj{kk iznku djus esa l{ke vkS|ksfxd lqj{kk gsyesVksa ds fy, rS;kj fd;k x;k gSA ;g ekud igys 1964 esa çdkf'kr fd;k x;k Fkk vkSj 1975 esa bldk iqujh{k.k fd;k x;kA ;g nwljk iqujh{k.k vc rd tkjh fd, x, lHkh la'kksèkuksa dks 'kkfey djus osQ vfrfjDr ØSMy ls ,adfjax IokbaVksa dh la[;k vkB ls U;wure pkj djus osQ fy, fd;k x;k gS] rkfd uohure fMtkbu Hkh 'kkfey fd, tk losaQ vkSj gok fudkyus osQ Nsnksa dk izkkoèkku Hkh fd;k tk ldsA ;g ekud cukrs le; fo"k; lfefr us lqj{kk gsyesVksa ds fMtkbu esa vuko';d izfrcaèk yxkus ls cpus ij fo'ks"k è;ku fn;k gSA ;fn jlk;u] rsy vkfn fo'ks"k [krjs gksus dh laHkkouk gks rks ,sls [krjksa ls cpko osQ fy, ekud dh vis{kkvksa esa fo'ks"k vis{kk,¡ tksM+h tk,¡A (rhljs doj ij tkjh)
+
+Fire Fighting Sectional Committee, BDC 22
+
+FOREWORD This Indian Standard (Second Revision) was adopted by the Indian Standards Institution (BIS) on 31 May 1984, after the draft finalized by the Fire Fighting Sectional Committee had been approved by the Civil Engineering Division Council. Helmet is one of the most important items of personal protective equipment used by workers for protection against head injuries which may be caused by falling objects in many industires, for example, mining, tunnelling, quarrying, ship building, construction projects and similar occupations. Head injuries caused by falling objects are usually serious and sometimes fatal. This standard has been prepared for industrial safety helmets capable of providing adequate protection from falling objects and other hazards commonly met with in many industries. This standard was first published in 1964 and revised in 1975. This second revision has been prepared so as to include all the amendments issued so far besides relaxing number of achoring points of cradle from eight to minimum four so that latest designs could also be covered in the revised version besides including the provision of ventilation holes. In formulating this standard, the Sectional Committee has taken special care to avoid unnecessary restriction in the design of safety helmets. If any special hazards, such as chemicals, oils, are likely to be encountered, the requirements of standard should be supplemented by special requirements to afford protection against such hazards. (Continued on third cover)
+
+vkbZ,l@IS 2925 : 1984
+
+Hkkjrh; ekud
+
+vkS|ksfxd lqj{kk gsyesV dh fof'kf"V
+¼ nwljk iqujh{k.k ½
+Indian Standard SPECIFICATION FOR INDUSTRIAL SAFETY HELMETS ( Second Revision )
+
+1 SCOPE 1.1 This standard lays down the requirements regarding material, construction, workmanship and finish and performance requirements of helmets intended to provide protection against falling objects and other hazards which may be encountered in mining, tunnelling, quarrying, ship building, construction projects and similar other industrial occupations. 2 TERMINOLOGY 2.0 For the purpose of this standrad, the following definitions shall apply. 2.1 Brim -- The rim surrounding the shell. 2.2 Chinstrap -- An adjustable strap that fits under the chin to secure the helmet on the head. 2.3 Harness -- The complete assembly by means of which the helmet is maintained in position on the head, which includes headband, cradle, etc. 2.3.1 Headband -- Part of harness surrounding the head. The plane of lower margin of headband shall correspond to reference line of the headform and the headband may or may not be continuous when Naper strap is provided (see IS 7692 : 1975 `Specification for wooden headform for testing of helmets'). 2.3.2 Anti-concussion Tapes -- Supporting straps which form the cardle. 2.3.3 Cradle -- The fixed or adustable assembly comprising of anti-concussion tapes and nape strap where provided. 2.3.4 Nape Strap -- An adjustable (with respect to the shell) strap that fits behind the head to secure the helmet and may be integral part of the headband. 1
+
+1 fo"k; {ks = k 1-1 bl ekud esa [kuu] lqjax fuekZ.k] mR[kuu] iksr fuekZ.k] fuekZ.k ifj;kstukvksa vkSj ,sls gh vU; vkS|ksfxd O;olk; osQ nkSjku fxjus okyh oLrqvksa vkSj vU; [krjksa ls laj{k.k osQ fy, gsyesVksa dh lkexzh] fuekZ.k] dkjhxjh] fiQfu'k vkSj dk;Zdkfjrk lacaèkh vis{kk,¡ fuèkkZfjr dh xbZ gSaA 2 ifjHkkf"kd 'kCnkoyh 2-0 bl ekud osQ iz;kstu osQ fy, fuEufyf[kr ifjHkk"kk,¡ ykxw gksaxhA 2-1 fdukjk  [kksy osQ pkjksa vksj cuk fjeA 2-2 BksMh iQhrk  ,d lek;kstuh iQhrk tks gsyesV dks flj ij dl dj ckaèks j[kus osQ fy, BksMh osQ uhps fiQV gks tkrk gSA 2-3 gkusZl  og iw.kZ leqPp;] ftldh lgk;rk osQ fy, gsyesV dks flj ij lgh fLFkfr esa j[kk tkrk gS] ftlesa gSMcSaM] ØSMy bR;kfn 'kkfey gSaA 2-3-1 gSMcSaM  flj oQks pkjksa vksj ls ?ksjs gq, gkusZl dk HkkxA gSMcSaM osQ fupys ek£tu dk Iysu gSMiQkseZ dh fjçsQal ykbu (ns[ksa vkbZ,l 7692 % 1975 ^gSyesV ijh{k.k osQ fy, ydM+h ds gSMiQkeZ dh fof'kf"V*) osQ laxr gks vkSj usiLVSªi gksus ij gSMcSaM lrr Hkh gks ldrk gS vFkok ugha HkhA 2-3-2 la?kV~Vu&jksèkh iQhrs  ØSMy osQ fuekZ.kh iQhrksa dks lgkjk nsus okysA 2-3-3 ØSMy  la?kV~Vu jksèkh iQhrksa vkSj] tgk¡ fn;k x;k gks] uSiLVªsi dk fLFkj vFkok lek;kstuh; leqPp;A 2-3-4 uSiLVªSi  [kksy osQ ifjizs{; esa lek;kstuh; iQhrk] tks gsyesV dks dldj ckaèks j[kus osQ fy, flj osQ ihNs fiQV gksrk gS vkSj gSMcSaM dk vfHkUu vax gks ldrk gSA
+
+vkbZ,l@IS 2925 : 1984
+2.4 Peak -- The extension of the shell above the eyes. 2.5 Shell -- The hard smoothly finished material that provides the general outer form of the helmet. 2.6 Ventilation Holes -- Holes provided in the shell to permit circulation of air inside the helmet. 3 MATERIAL 3.1 Shell -- The shell of the helmet shall be of nonmetallic materials conforming to test requirements given in 8. 3.2 Harness -- The criteria for the selection of material for the headband, anti-concussion tape, etc, is that these shall be sweat-resistant, non-irritant and shall not cause skin disease. 3.3 Metal Parts -- The metal parts used in helmets shall be either inherently corrosion resistant or of such metal which have been treated for these properties. Such parts shall show no sign of corrosion when subjected to test, as specified in Appendix A.
+NOTE -- Helmets required for use in underground mines shall have no metal parts made from aluminium or magnesium or their alloys.
+
+2-4 ihd  [kksy dk vk¡[kksa osQ mQij c<+k gqvk fgLlkA 2-5 [kksy  lgh izdkj dBksjrk ls fiQfu'k dh xbZ lkexzh tks lkekU; :i ls gsyesV dh ckgjh vkÑfr gksrh gSA 2-6 laokru fNnz  gsyesV osQ vanj gok osQ vkokxeu osQ fy, [kksy esa cus fNnzA 3 lkexz h 3-1 [kksy  gsyesV dk [kksy vèkkRoh; lkexzh dk gks vkSj [k.M 8 dh ijh{k.k vis{kk osQ vuq:i gksA 3-2 gkusZl  gSMcSaM] la?kV~Vu&jksèkh iQhrk bR;kfn dh lkexzh osQ p;u osQ eki naM] ftuosQ vuqlkj ;s ilhuk izfrjksèkh] xSj [kqtyhdkjh gks vkSj buls dksbZ Ropk jksx u gksA 3-3 èkkrq osQ Hkkx  gsyesV esa iz;qDr èkkrq Hkkx ;k rks LokHkkfod :i ls la{kkj.k jksèkh gksa vFkok ,slh èkkrq osQ gksa ftudk bu xq.k èkeks± osQ fy, mipkj dj fn;k x;k gksA vuqcaèk oQ esa fu£n"V ijh{k.k djus ij ,sls Hkkxksa esa la{kkj.k ifjyf{kr u gksA
+fVIi.kh  Hkwfexr [kkuksa eas iz;qDr gsyesVksa esa ,Y;qfefu;e vFkok eSxuhf';e vFkok mudh feJèkkrqvksa ls cus Hkkx u gksaA
+
+4 SIZES 4.1 Helmets shall be in sizes 520, 530, 540, 550, 560, 570, 580, 590 and 600 mm. These sizes may be generated out of one or more shells or one or more headbands. The size adjustment range shall be clearly marked on the helmet. 4.1.1 A tolerance of ±10 mm on the size of the headband shall be permitted.
+NOTE -- The size of the headband shall be measured with either a fixed ring gauge or an expanding gauge which shall be made of metal or by an appropriate headform.
+
+4 lkbt 4-1 gsyesV 520] 530] 540] 550] 560] 570] 580] 590 vkSj 600 fefe- lkbt osQ gksa] os lkbt ,d ;k vfèkd [kksyksa vFkok gSMcSaMksa osQ cuk, tk ldrs gSaA gsyesV ij mlosQ lkbt lek;kstu dh jast Li"V :i ls fy[kh gksA 4-1-1 gSMcSaM osQ lkbt ij ±10 feeh- NwV vuqer gSA
+fVIi.kh  gSMcSaM dk lkbt ;k rks fLFkj fjax xst ls vFkok èkkrq ls cus] iSQyko okys xst ls vFkok mi;qDr gSMiQkseZ ls ekik tk,A
+
+5 CONSTRUCTION 5.1 The shell shall be dome-shaped. There shall not be any metallic component passing through the shell. It shall be provided with a brim with or without a peak. The brim and peak (where provided) shall be integral part of the shell and these shall have no sharp edges. The brim shall be continuous around the dome. The dimensions of brim and the peak (were provided) shall be in accordance with Fig. 1. The position of ventilation holes shall be such that the central axis of the holes is almost horizontal when the helmet is in normal wearing position. The diameter of any hole shall not exceed 6 mm nor the edges of adjacent holes closer than 15 mm. The minimum number of holes on each of the two sides shall be not less than 3 and total aggregate area of holes shall not less than 180 mm2 and not exceed 300 mm2. 2
+
+5 fuekZ . k 5-1 [kksy xqEcn dh vkÑfr dk gksA [kksy osQ vanj ls dksbZ èkkfRod Hkkx u xqtjsA ;g fdukjh (fcze) ;qDr gks vkSj ihd lfgr vFkok jfgr gks ldrk gSA fcze vkSj ihd (tgk¡ izkoèkku gks) [kksy osQ vfHkUu vax gksa vkSj buesa dksbZ rh{.k fdukjs u gksa] fcze xqEcn osQ pkjksa vkSj lrr gks] fcze vkSj ihd (tgk¡ izkoèkku gksa) vkÑfr 1 osQ vuqlkj gksaA gok fudyus osQ Nsnksa dh fLFkfr ,slh gks fd tc gsyesV iz;ksx esa gks rks Nsnksa dk osQUnzh; v{k yxHkx {kSfrt gks] fdlh Hkh Nsn dk O;kl 6 fefy- ls vfèkd u gksA u gh ikl okys Nsnksa osQ fdukjs 15 feeh- ls de utnhd gksa] nksuksa vksj Nsnksa dh U;wure la[;k 3 ls de u gksa vkSj Nsnksa dk lexz {ks=k 180 feeh-2 ls de rFkk 300 feeh-2 ls vfèkd u gksA
+
+vkbZ,l@IS 2925 : 1984
+NOTE -- However the condition of usage preclude the position of ventilation holes, the same may not be provided.
+
+fVIi.kh  ;fn iz;ksx dh voLFkk osQ dkj.k gok fudyus osQ Nsnksa dh fLFkfr laHko u gks rks os u fn, tk,¡A
+
+5.2 Harness 5.2.1 Headband -- The headband shall be not less than 30 mm in width, and so designed that adustment to any size specified in 4.1 may be readily made. It shall be securely attached to the helmet shell and crown straps. 5.2.1.1 In order to provide ventilation the minimum distance of headband from the shell achieved by spacers or otherwise shall be 5 mm except at the point of general adjustment of headband. 5.2.2 Cradle -- The headband shall be fitted with anticoncussion tapes secured at least at 4 anchoring points and forming a cradle. The width of the straps shall be not less than 19 mm. The straps shall ensure a clearance of at least 30 mm between the top of the wearer's head and the inside of the top of the helmet crown at the smallest size adjustment of the headband and a wearing height (depth of fit) of not less than 80 mm, at the maximum size adjustment of the headband then tested in accordance with the methods given in Appendix B. 5.3 Chin Strap or Nape Strap -- The helmet shall be provided either with the chin strap or nape strap. 5.3.1 Chin Strap -- It shall be attached to the shell, be at least 19 mm wide, permanently fitted with a fastening device to adjust and maintain tension, and conform to the requirements given in Appendix C. 5.3.2 Nape Strap -- It shall be either an integral part of as an attachment to the headband, be adjustable and have a minimum depth of 115 mm when measured as in 5.3.2.1. 5.3.2.1 With the helmet fitted on a headform (see IS 7692 : 1975 `Specification for wooden headform for testing of helmets') and loaded with a mass of 10 kg, the distance between the top of the headform and the bottom edge of the nape strap shall be not less than 115 mm measured at the center rear of the headform. 5.4 Lamp Bracket (Where Required) -- This shall be made of plastic or suitable material and fixed to the shell and shall satisfy the following performance requirements: The helmet with the peak cut off is mounted on a wooden headform and held in position. A cap lamp hook (detached from the head piece of cap lamp) is fitted ino the lamp bracket. A mass of 2.25 kg is suspended by a suitably strong cord of 100 cm from the outer rim of the cap lamp hook so that the cord coincides with the vertical axix of the 3
+
+5-2 gkus Z l 5-2-1 gSMcSaM  gSMcSaM dh pkSM+kbZ 30 feeh- ls de u gks vkSj mudk fMt+kbu bl izdkj fd;k tk, fd os 4-1 esa fu£n"V fdlh Hkh lkbt esa vklkuh ls lek;kstfr gks ldsA ;g gsyesV osQ [kksy vkSj Økmu iQhrksa ls etcwrh ls tqM+k gksA 5-2-1-1 laokru dk izkoèkku djus osQ fy, Lisljksa vFkok vU; ;qfDr;ksa ls j[kh xbZ [kksy ls gSMcSaM dh nwjh U;wure 5 feeh- gksA ;g ckr gSMcSaM osQ lkekU; lek;kstu IokabV ij ykxw ugha gksxhA 5-2-2 ØSMy  gSMcSaM esa la?kV~Vu jksèkh iQhrs yxs gksa] tks de ls de 4 txgksa ls caèks gksa rFkk bl izdkj ,d ØSMy dk :i ysaA iQhrksa dh pkSM+kbZ 19 feeh- ls de u gksA iQhrs bl izdkj yxs gksa fd vuqcaèk [k esa nh xbZ i¼fr;k¡ osQ vuqlkj ijh{k.k djus ij gSMcSaM osQ U;wure lkbt lek;kstu ij iz;ksDrk osQ flj rFkk gSyesV Økmu osQ fupys Hkkx osQ chp de ls de 30 feeh- dh nwjh jgs rFkk gSMcSaM osQ vfèkdre lkbt lek;kstu ij de ls de 80 feeh- iguko m¡QpkbZ (fiQV dh xgjkbZ) gksA 5-3 BksMh iQhrk vFkok uSi LVSªi  gsyesV osQ lkFk BksMh iQhrk vFkok usiLVSªi yxk gksA 5-3-1 BksMh iQhrk  ;g [kksy ls tqM+k gks] de ls de 19 fefe- pkSM+k gks] Vsa'ku ,MtsLV djus vkSj cuk, j[kus osQ fy, dlus dh ;qfDr lfgr gks vkSj vuqcaèk x esa nh xbZ vis{kk osQ vuq:i gksA 5-3-2 uSi LVªSi  ;g gSMcSaM dk ;k rks vfHkUu vax gks vFkok mldk ,d la;kstu gks] lek;kstuh; gks vkSj 5-3-2-1 osQ vuqlkj ekius ij de ls de 115 fefe- xgjk gksA 5-3-2-1 gsyesV gSMiQkseZ (ns[ksa vkbZ,l 7692 % 1975 ^gsyesVksa osQ ijh{k.k osQ fy, ydM+h osQ gSMiQkseZ dh fof'kf"V*) ij yxk gksus vkSj ml ij 10 fdxzk- nzO;eku gksus ij gSMiQkseZ osQ mQijh Hkkx vkSj uSi LVSi ª osQ fupys fdukjs osQ eè; nwjh gSMiQkseZ osQ fiNys Hkkx osQ eè; esa ekius ij 115 feeh- ls de u gksA 5-4 ySEi cSzosQV (tgk¡ visf{kr gks)  ;g IykfLVd vFkok fdlh mi;qDr lkexzh dh gks vkSj [kksy ls tqM+h gks rFkk fuEufyf[kr dk;Zdkfjrk vis{kkvksa esa [kjh mrjs% gsyesV dk ihd dkVdj fLFkfr esa j[ks gq, ydM+h osQ gSMiQkseZ ij yxk;k tkrk gSA ,d dSi ySEi gqd (dSi ySEi osQ gSMihl ls vyx fd;k x;k gks) ySEi cSf z dV esa fiQV fd;k tkrk gSA dSi ySEi gqd osQ ckgjh fje ls mi;qDr :i ls etcwr 100 lse a h- ls yEch Mksjh ls 2-25 fdxzknzO;eku bl izdkj fuyfEcr fd;k tkrk gS fd Mksjh
+
+vkbZ,l@IS 2925 : 1984
+
+pksVh ¼uksd½ ;fn yxkbZ xbZ gks
+Peak if provided
+
+6
+
+feeh- U;wure
+6 mm Min
+
+50
+
+feeh- vfèkdre
+
+50 mm Max
+
+vkÑfr 1 fdukjs vkSj pksVh ds vk;ke F IG. 1 D IMENSIONS OF BRIM AND PEAK
+mass. The mass is then raised through the same axix through 80 cm and let fall freely. Two trials being made in each case. The bracket shall remain intact. 5.5 Cable Clip (Where Required) -- This shall be made of plastic or suitable material and fixed to the shell and shall satisfy the following requirements: A helmet with the brim cut off paritally at the back is mounted on the woollen headform and held in position. A mass of 2.25 kg is suspended by a suitably strong cord of length 50 cm from the cable clip, keeping the point of suspension closest to the shell. The mass is raised and let fall freely through the height of 30 cm; two trials being made in each case. The cable clip shall remain intact. 6 WORKMANSHIP AND FINISH
+
+nzO;eku osQ mQèoZt v{k ij vk tk,A blosQ ckn nzO;eku mlh v{k ls 80 lse a h- mBkdj mls eqDr :i ls fxjus fn;k tkrk gSA izR;sd ekeys esa nks Vªk;y fd, tkrs gSA a cSd z V s dks dksbZ uqdlku u gksA 5-5 dscy fDyi (tgk¡ visf{kr gks)  ;g IykfLVd vFkok fdlh mi;qDr lkexzh ls cuh gks vkSj [kksy ls tqM+h gks rFkk fuEufyf[kr vis{kk,¡ iwjh djs% gsyesV dk fcze fiNyh vksj ls vkaf'kd :i ls dkV dj mls ydM+h ds gSMiQkseZ ij yxk;k tkrk gS vkSj fLFkfr esa j[kk tkrk gSA 50 lsaeh- yEch mi;qDr rFkk etcwr Mksjh ls 2-25 fdyksxzke osQcy fDyi esa yVdk;k tkrk gSA ,slk djrs le; fuyacu dk IokbaV [kksy osQ fudVre j[kk tkrk gSA nzO;eku dks mQij mBkdj 30 lsaeh- dh mQ¡pkbZ ls eqDr :i ls fxjus fn;k tkrk gSA izR;sd ckj 2 Vªk;y fd, tkrs gSaA dscy fDyi dks dksbZ {kfr u igq¡psA 6 dkjhxjh vkS j fiQfu'k
+
+6.1 The surface of the helmet shall be finished smooth, free from burrs; sharp edges shall be removed to ensure proper surface contact of all fittings. All metal parts including rivets shall be smooth and free from sharp or rough edges or projections.
+
+6-1 gsyesV dh lrg dh fiQfuf'kax likV gks] bl ij [kqjnjs fdukjs u gksa_ lHkh fiQfVaxksa dk bldh lrg ls mi;qDr laidZ lqfuf'pr djus osQ fy, rh[ks fdukjs lekIr dj fn, tk,¡A fjfoV lfgr èkkrq osQ lHkh Hkkx likV gksa vkSj rh[ks vFkok [kqjnqjs fdukjksa vFkok ckgj fudys gq, Hkkxksa ls eqDr gksaA
+
+4
+
+vkbZ,l@IS 2925 : 1984
+7 MASS 7.1 The mass of a complete helmet without attachments and with or without peak (where not provided) may not exceed 400 g. If the mass exceeds 400 g, this mass determined to the nearest 35 g shall be shown on a label attached to the helmet. 8 PERFORMANCE REQUIREMENTS 8.1 Shock Absorption Resistance -- Helmets shall be tested for shock absorption by the method described in Appendix D within one minute after subjecting them to the conditions specified in (a), (b) and (c) below: a) A temperature of 50 ± 5°C for 4 hours in an oven, b) A temperature of ­10 ± 2°C for 4 hours in a refrigerator, and c) Water flowing over the whole outer surface of the shell at room temperature for 4 hours at a rate of 1 1/min. No single helmet shall, however, be subjected to more than one of these conditions. The shell shall not show any penetration and/or cracks (separation of material) and harness shall not show any damage deteriorating its function. The force transmitted from the headform to the base shall not be higher than 5 kN (510 kgf). 8.2 Penetration Resistance -- Helmet shall be tested for penetration resistance in accordance with the method specified in Appendix E within one minute after subjecting it to one of the conditions given in 8.1 which has given worst result in shock absorption. These shall neither break nor be forced through sufficiently to touch the headform; no integral part shall fail or stretch permitting the helmet to be forced down over the headform. The static measurement of the depth of a penetration or dent including the thickness of the material of the shell shall not exceed 10 mm. 8.3 Flammability Resistance -- Helmet shell shall be tested for flammability resistance in acordance with the method specified in Appendix F. The material of the shell shall not burn with emission of flame after a period of 5 seconds following removal of flame. 8.4 Electrical Resistance -- Helmet shell be tested for electrical resistnace in accordance with the method specified in Appendx G, and shall not show a leakage current in excess of 3 mA. 8.5 Water Absorption -- Helmet shell shall be tested for water absorption in accordance with the method specified in Appendix H, and shall not absorb water more than 5 percent of its mass. 8.6 Heat Resistance -- Helmet shell shall be tested 5
+
+7 nz O ;eku 7-1 la;kstuksa osQ fcuk vkSj ihd lfgr vFkok jfgr (tgk¡ u gks) iw.kZ gsyesV dk nzO;eku 400 xzke ls vfèkd u gksA ;fn nzO;eku 400 xzke ls vfèkd gks rks bls fudVre 35 xzke rd Kkr djosQ gsyesV osQ lkFk yxs yscy ij n'kkZ;k tk,A 8 dk;Z d kfjrk vis { kk,¡ 8-1 iz?kkr vo'kks"k.k izfrjksfèkrk  gsyesVksa dk uhps (d)] ([k) vkSj (x) eas n'kkZbZ xbZ voLFkkvksa ls xqtkjus osQ ,d feuV osQ vanj vuqcaèk ?k esa o£.kr i¼fr ls iz?kkr vo'kks"k.k ijh{k.k fd;k tk,% d) vksou esa 4 ?kaVksa rd 50 ± 5°lsa- rkieku] [k) jsfçQtjsVj esa 4 ?kaVksa rd ­10 ± 2°lsa- rkieku] vkSj x) [kksy osQ lEiw.kZ ckgjh Hkkx ij d{k rkieku ij 4 ?kaVs rd 1 fyVj izfr feuV dh nj ls ikuh dk izokgA rFkkfi fdlh gsyesV dks buesa ls ,d ls vfèkd voLFkk ls u xqtkjk tk,A [kksy esa Hksnu vkSj@vFkok njkj (lkexzh dk pVdu) u fn[ksA gkusZl esa ,slh dksbZ {kfr u fn[kkbZ ns tks bldh dk;Zdkfjrk dks izHkkfor dj nsA gSMiQkseZ ls vkèkkj rd lapkfjr cy 5 kN (510 kgf) ls vfèkd u gksA 8-2 Hks n u iz f rjks f èkrk  gsyesV dk 8-1 esa nh xbZ ml voLFkk osQ ,d feuV osQ vanj vuqcaèk M+ esa fu£n"V i¼fr osQ vuqlkj izfrjksfèkrk ijh{k.k fd;k tk,] ftlesa iz?kkr vo'kks"k.k dk lcls [kjkc ifj.kke vk;k gksA ;g u rks VwVs vkSj u gh blesa ,sls Nsn gksa fd gSMiQkseZ ls lEidZ gks tk,A bldk dksbZ vfHkUu Hkkx bruk vliQy u jgs vFkok u iSQys fd gsyesV dks gSMiQkseZ ij tcZnLrh iguuk iM+sA fdlh Hksnu vFkok xM~~<+s dh xgjkbZ] ftlesa [kksy dh lkexzh dh eksVkbZ Hkh 'kkfey gks] dk fLFkj ekiu 10 feeh- ls vfèkd u gksA 8-3 Toyu'khyrk izfrjksfèkrk  gsyesVksa dk vuqcaèk p esa fu£n"V i¼fr osQ vuqlkj Toyu'khyrk izfrjksèk ijh{k.k fd;k tk,A [kksy dh lkexzh ykS dks nwj djus osQ 5 lsdaMksa osQ ckn ykS osQ lkFk u tysA 8-4 fo|qrh; izfrjksfèkrk  gsyesV osQ [kksy dk vuqcaèk N esa fu£n"V i¼fr osQ vuqlkj fo|qr izfrjksèk ijh{k.k fd;k tk,A og 3 mA ls vfèkd yhdst djsaV u n'kkZ,A 8-5 ty vo'kks"k.k  gsyesV osQ [kksy dk vuqcaèk t esa fufnZ"V i¼fr osQ vuqlkj ty vo'kks"k.k ijh{k.k fd;k tk, vkSj og vius nzO;eku osQ 5 izfr'kr ls vfèkd ikuh vo'kksf"kr u djsA 8-6 rki izfrjksfèkrk  gsyesV osQ [kksy dk vuqcaèk HkQ esa
+
+vkbZ,l@IS 2925 : 1984
+for heat resistance in accordance with method specified in Appendix J, and the shell shall not separate, distort or soften. 9 SAMPLING AND CRITERIA FOR CONFORMITY 9.1 The method of sampling and criteria for conformity shall be as specified in IS 9695 : 1980 `Methods for sampling of helmets'. 10 MARKING 10.1 Each helmet (shell and harness) shall be legibly and indelibly marked with the following information: a) Manufacturer's name or trade-mark, and b) Range/Size of helmet. 10.1.1 BIS Certification Marking The helmets may also be marked with the ISI Certification Mark. 10.1.2 The use of the Standard Mark is governed by the provisions of Bureau of Indian Standards Act, 1986 and the Rules and Regulations made thereunder. The details of conditions under which the licence for the use of Standard Mark may be granted to manufacturers or producers may be obtained from the Bureau of Indian Standards. 11 INSTRUCTIONS 11.1 Each helmet shall be clearly and indelibly marked as follows either on helmet shell or on a label seurely affixed or securely attached: a) For adequate protection this helmet shall fit or be adjustable closely to the required size,
+
+fu£n"V i¼fr osQ vuqlkj rki izfrjksèk ijh{k.k fd;k tk, vkSj og vyx u gks] fo:fir u gks] vFkok uje u iM+sA 9 uew u s ys u k vkS j vuq : irk os Q ekina M 9-1 uewus yssus dh i¼fr vkSj vuq:irk osQ ekinaM vkbZ,l 9695 % 1980 ^gSyesVksa osQ uewus ysus dh i¼fr;k¡* osQ vuqlkj gksaA 10 fpãk¡ d u 10-1 izR;sd gsyesV ([kksy vkSj gkusZl) ij fuEufyf[kr lwpuk Li"V vkSj vfeV :i ls fy[kh tk,% d) fuekZrk dk uke vkSj VªsM&ekdZ] vkSj [k) gsyesV dk jsat@lkbtA 10-1-1 Hkk- ek- C;wjks izek.ku eksgjkadu gsyesVksa ij vkbZ,lvkbZ izek.ku eqgj Hkh yxkbZ tk ldrh gSA 10-1-2 ekud eqgj dk mi;ksx Hkkjrh; ekud C;wjks vfèkfu;e] 1986 vkSj mlosQ vèkhu cus fu;eksa vkSj fofu;eksa osQ izkoèkkuksa vuqlkj gksA fuekZrkvksa vkSj laLdÙkkZvksa dks ftu 'krks± osQ vèkhu ekud eqgj yxkus osQ fy, ykblsal fn;k tkrk gS mldk fooj.k Hkkjrh; ekud C;wjks ls izkIr fd;k tk ldrk gSA 11 funs Z ' k 11-1 izR;sd gsyesV ij fuEufyf[kr lwpuk ;k rks mlosQ [kksy ij vFkok mlosQ lkFk vPNh rjg fiQV fd, x, ;k yxk, x, yscy ij Li"V o vfeV :i ls vafdr gks% d) i;kZIr cpko osQ fy, ;g gsyesV visf{kr lkbt ij fiQV gksxk vFkok lek;kstuh; gksxk] [k) ;g gsyesV blosQ la?kVd Hkkxksa dh vkaf'kd {kfr }kjk dqN mQtkZ vo'kksf"kr djus osQ fy, cuk;k x;k gSA ,slh {kfr vklkuh ls n`';eku u Hkh gks] xaHkhj iz?kkr ls xqtjs gsyesV dks cny fn;k tk,] vkSj x) bl gsyesV dh iw.kZ n{krk cuk, j[kus osQ fy, bldh vFkok blosQ la?kVd Hkkxksa dh lajpuk esa dksbZ ifjorZu u fd;k tk,A
+
+b) This helmet is made to absorb some of the energy of a blow by partial destruction of its component parts and even though damage may not be readily apparent any helmet subject to severe impact should be replaced, and c) To maintain full efficiency of this helmet there shall be no alteration to the structure of the helmet or its component parts.
+
+6
+
+vkbZ,l@IS 2925 : 1984
+
+vuq c a è k d ([kaM 3-3)
+èkkrq osQ Hkkxksa dh la{kkj.k izfrjksfèkrk ijh{k.k dh i¼fr
+APPENDIX A (Clause 3.3)
+METHOD OF TESTING CORROSION RESISTANCE OF METAL PARTS A-1 SAMPLES A-1.1 The samples shall be selected as in 9.1. A-2 PROCEDURE A-2.1 Spray the specimens with a solution of 5 parts of sodium chloride to 0.5 parts of distilled water (by mass) at room termperature (25° to 35°C) for a continuous period of 24 hours. Then wash the parts in clean running water, and dry. Inspect for signs of corrsion.
+
+d -1 uew u s d -1-1 uewuksa dk p;u 9-1 osQ vuqlkj fd;k tk,A d -2 çfØ;k d -2-1 uewuksa dks d{k rkieku (25° ls 35°lsa-) ij yxkrkj 24 ?kaVksa rd 0-5 Hkkx vklqr ty esa 5 Hkkx lksfM;e DyksjkbM (nzO;eku osQ vuqlkj) ls Lizs djsA a blosQ ckn blosQ Hkkxksa dks cgrs gq, lkiQ ikuh ls èkks,¡ vkSj lq[kk,¡A la{kkj.k osQ laoQ s r ns[ksA a
+
+vuq c a è k [k ([kaM 5-2-2)
+flj vkSj iguko m¡QpkbZ (fiQV dh xgjkbZ) osQ mQij fDy;jsal tk¡pus dh i¼fr
+APPENDIX B (Clause 5.2.2)
+METHOD OF CHECKING CLEARANCE ABOVE THE HEAD AND THE WEARING HEIGHT (DEPTH OF FIT) B-1 SAMPLES B-1.1 The samples shall be selected as in 9.1. B-2 CLEARNACE ABOVE THE HEAD B-2.1 In the case of helmet which has reinforcing ribs, measure the depth of rib and correct the measured clearance accordingly. Mount the helmet on a headform ( see IS 7692 : 1975 `Specification for wooden headform for testing of helmets') corresponding to the size of headband marked on the helmet, in a position similar to that which it would occupy on a man's head. Apply a load of 10 kg, to the top of the helmet (this can be conveniently applied by using a 10 kg bag of sand). Measure the clearance by means of a rod of diameter not more than 10 mm inserted through the hole drilled in the vertical axis of the headform. B-3 WEARING HEIGHT (DEPTH OF FIT) B-3.1 Mount the helmet on headform corresponding to the size of headband marked on the helmet and apply a pressure of 10 kg as in B-2.1. Mark on the headform the position of the lower edge of the headband. Remove the helmet and measure the vertical distance between the top of the headform and the mark showing the position concupied by the headband. 7
+
+[k-uew u s [ k -1-1 uewus 9-1 ds vuqlkj pqus tk,¡A [ k-2 flj ds Åij fDy;js a l [k -2-1 ftl gsyesV esa izcyu /kfj;k¡ gksa] mldh /kfj;ksa dh xgjkbZ ekisa vkSj ekih xbZ fDy;jsal dks rnuqlkj Bhd djsaA gsyesV dks mlds Åij fpfÉr gSMcSaM ds lkbt ds lanHkZ gSMiQkeZ (ns[ksa vkbZ,l 7692 % 1975 ^gsyesVksa osQ ijh{k.k osQ fy, ydM+h osQ gSMiQkeZ dh fof'kf"V*) ml fLFkfr esa j[ksa] ftl fLFkfr esa ;g flj ij jgrk gSA gsyesV ij 10 fdxzk- dk Hkkj j[ksa (blds fy, jsr dk 10 fdxzkdk cksjk j[kk tk ldrk gS)A gSMiQkseZ ds ÅèotZ v{k esa Nsn djds 10 feeh- ls vufèkd O;kl okyh NM+ Mkydj fDy;jsal ekih tk ldrh gSA [ k-3 iguko Å¡ p kbZ (fiQV dh xgjkbZ ) [k -3-1 gsyesV dks gSMcSaM ij fpfÉr gSMcSaM ds lkbt ds laxr gSMiQkeZ ij j[ksaA [k -2-1 vuqlkj 10 fdxzk- otu j[ksa] gSMcSaM ds fupys fdukjs dh fLFkfr gsyesV ij ekdZ djsaA gsyesV dks gVk,¡ vkSj gSMiQkseZ ds Åijh Hkkx rFkk gSMcSaM dh fLFkfr n'kkZus okys fpÉ ds eè; ÅèoZ nwjh ekisaA
+
+vkbZ,l@IS 2925 : 1984
+
+vuq c a è k x ([kaM 5-3-1)
+BksMh iQhrs dh lkeF;Z dk ijh{k.k
+APPENDIX C (Clause 5.3.1)
+TEST FOR STRENGTH OF CHIN STRAP C-1 SAMPLES C-1.1 The samples for testing shall be selected as given in 9.1. C-2 PROCEDURE C-2.1 The helmet is placed on the appropriate headform (see IS 7692 : 1975 `Specification for wooden headform for testing of helmets') with the chin strap fastened as in normal position. C-2.2 A load of 10 kgf will be applied to the chin strap through S hook. After 5 minutes the chin strap shall not break. C-2.3 The S hook to be used in this set up shall be approximately 100 mm overall height, 50 mm overall width and will be made from 10 or 12 mm steel rod.
+
+x -1 uew u s x -1-1 ijh{k.k osQ fy, uewuksa dk p;u 9-1 osQ vuqlkj fd;k tk,A x -2 iz f Ø;k x -2-1 gsyesV dk mi;qDr gSMiQkseZ (ns[ksa vkbZ,l 7692 % 1975 ^gsyesVksa osQ ijh{k.k osQ fy, ydM+h osQ gSMiQkeZ dh fof'kf"V*) lkekU; fLFkfr dh Hkk¡fr BksMh iQhrk dldj j[kk tkrk gSA x -2-2 BksMh iQhrs ij S gqd ls 10 kgf dk Hkkj yVdk;k tk,A 5 feuVksa osQ ckn ;g BksMh iQhrk VwVs uA x -2-3 bl dk;Z osQ fy, iz;qDr S gqd dqy yxHkx 100 feeh- mQ¡pk] 50 feeh- pkSM+k gks vkSj 10 vFkok 12 feehbLikr lfj;s ls cuk gksA
+
+vuq c a è k ?k ([kaM 8-1)
+ç?kkr vo'kks"k.k ijh{k.k
+APPENDIX D (Clause 8.1)
+SHOCK ABSORPTION TEST D-1 SAMPLES D-1.1 The samples shall be selected as given in 9.1. D-2 APPARATUS D-2.1 Wooden Headform -- A wooden headform (see IS 7692 : 1975 `Specification for wooden headform for testing of helmets') shall be used. D-2.2 A Gauge and Recording Apparatus for Measuring Force -- The gauge and the associated recording apparatus shall have proper time constant to be able to measure the impact loading up to 40 kN (4 080 kgf) independent of time of application of the force and a slow application of the load required for its calibration. The gauge shall have a minimum stiffness of 500 kN/mm (51 tf/mm). The headform shall be 8
+
+? k-1 uew u s ? k-1-1 uewuksa dk p;u 9-1 osQ vuqlkj fd;k tk,A ? k-2 midj.k ? k-2-1 ydM+ h dk gS M iQks e Z  ydM+h osQ gSMiQkseZ (ns[ksa vkbZ,l 7692 % 1975 ^gsyesVksa osQ ijh{k.k osQ fy, ydM+h osQ gSMiQkseZ dh fof'kf"V*) dk iz;ksx fd;k tk,A ?k-2-2 ekiu cy osQ fy, xst vkSj fjdkWMZ djus dk midj.k  xst vkSj lac¼ fjdkW²Mx midj.k mi;qDr VkbedaLVsaV osQ gksa] ftlls os cy iz;ksx osQ le; Lora=k jgdj 40 kN (4 080 kgf) balisDV yksfMax vkSj mlosQ va'kkadu osQ fy, visf{kr Hkkj osQ ean vuqiz;ksx dh baisDV yksfMax dks eki ldsA xst dh U;wure vuE;rk 500 kN/mm (51 tf/ mm) gksA gsMiQkseZ dks xst ij bl izdkj yxk;k tk, fd
+
+vkbZ,l@IS 2925 : 1984
+mounted on the gauge so that its vertical axis through the crown coincides with the vertical axis of the gauge. D-2.3 Accuracy -- The overall accuracy of the recording apparatus shall be 10 percent. D-2.4 Block -- Concrete or similar monolithic block to support the gauge and headform having the minimum dimensions: height 1 m, length 1 m, width 0.6 m and mass 1 t. The block shall be bedded on dry sand on a solid floor. D-2.5 Striker -- A striker in a the form of a rectangular block of wood weighing 3 kg and having a horizontal striking face 180 mm × 180 mm. The striker shall slide freely and without oscillation down two vertical guide wires so positioned that the centre of gravity of the striker lies on the vertical axis of the gauge and both lie in the plane of the guide wires. D-3 METHOD D-3.1 The helmet with apex cushioning material, if any, removed shall be mounted on the headform, of appropriate size. The striker shall be raised to a clear height of 1.5 m ± 5 mm above the point of contact with the helmet and allowed to fall freely. A photegraphic or other high speed record of the force transmitted during impact shall be made.
+
+Økmu ls xqtjrk gqvk bldk mQèokZèkj v{k xst osQ mQèokZèkj v{k ls esy [kk,¡A ?k-2-3 lVhdrk  fjdkWMZ djus okys midj.k dh lexz lVhdrk 10 izfr'kr gksA ?k-2-4 CykWd  xst rFkk gSMiQkseZ dks lgkjk nsus osQ fy, daØhV dk vFkok iRFkj osQ ,d VqdM+s dk CykWd] ftlosQ U;wure vk;ke bl izdkj gksa% mQ¡pkbZ 1 ehVj yEckbZ 1 ehVj, pkSMkbZ 0-6 ehVj vkSj nzO;eku 1 Vu CykWd dks Bksl iQ'kZ esa lq[ks jsr ls laLrfjr fd;k tk,A ?k-2-5 LVªkbdj  ydM+h osQ vk;rkdkj CykWd dk LVªkbdj] ftldk Hkkj 3 fdxzk- gks vkSj ftldk LVªkbd djus dk {kSfrt ry 180 × 180 fefe- gksA LVªkbdj nks mQèokZèkj xkbM rkjksa ls eqDr :i ls vkSj fcuk fdlh nksyu osQ fiQlysA xkbM rkjksa dh fLFkfr bl izdkj gks fd LVªkbdj dk xq:Ùo dsUnz xst osQ mQèokZèkj v{k ij gks vkSj nksuksa xkbM rkjksa osQ Iysu esa gksA ? k-3 fofèk ?k-3-1 gsyesV dh dq'kfuax lkexzh] ;fn dksbZ gks gVkdj mi;qDr lkbt osQ gSMiQkseZ ij yxk;k tk,A LVªkbdj dks gsyesV osQ lEidZ LFkku ls 1-5 eh- ± 5 feeh- mQij Li"V mQ¡pkbZ rd ys tkdj eqDr :i ls NksM+ fn;k tk,A bl iz?kkr osQ nkSjku mRl£tr cy dk iQksVksxzkiQh vFkok fdlh vU; izdkj ls gkbZ LihM fjdkWMZ j[kk tk,A
+
+vuqcaèk Ä ([kaM 8-2)
+Hksnu izfrjksèk ijh{k.k dh i¼fr
+APPENDIX E (Clause 8.2)
+METHOD OF TESTING PENETRATION RESISTANCE E-1 SAMPLE E-1.1 The sample for testing shall be selected as given in 9.1 and shall be tested in one of the conditions given in 8.1 which has given worst result (see 8.2) . E-2 PROCEDURE E-2.1 Mount helmet on any headform ( see IS 7692 : 1975 `Specification for wooden headform for testing of helmets'). Drop freely a plumb bob of 500 g mass with a conical steel having an included angle of 36° and a spherical point radius of not more than 0.5 mm from a clear height of 3.0 m with the pointed end downwards on to the top of the crown of the helmet. Examine the helmet for piercing or denting, failure of any integral parts, etc. 9
+
+Ä -1 uew u s Ä -1-1 ijh{k.k osQ fy, uewus dk p;u 9-1 osQ vuqlkj fd;k tk, vkSj mldk 8-1 dh ml voLFkk esa ijh{k.k fd;k tk, ftlesa lcls [kjkc ifj.kke vk, gksa (ns[ksa 8-2 8-2)A Ä -2 iz f Ø;k Ä -2-1 gsyesV dks fdlh Hkh gSMiQkseZ (ns[ksa vkbZ,l 7692 % 1975 ^gsyesVksa osQ ijh{k.k osQ fy, ydM+h osQ gSMiQkseZ dh fof'kf"V*) ij yxk,¡A 500 xzke nzO;eku okys lkgqy dks eqDr :i ls fxjk,¡A lkgqy dk 'kadq okyk bLikr fcanq 36º var£o"V dks.k okyk gks vkSj mlosQ xksykdkj fcanq dk vèkZO;kl 0-5 feeh- ls vfèkd u gksA lkgqy 3-0 ehVj dh Li"V mQ¡pkbZ ls IokbaV okys fljs dks fupyh vksj djosQ gsyesV osQ Økmu osQ mQij fxjk;k tk,A gsyesV esa Nsn gksus vFkok xM~<k i<+u] s mlosQ fdUgha varjax Hkkxkas osQ isQy gksus bR;kfn dh tk¡p dh tk,A
+
+vkbZ,l@IS 2925 : 1984
+
+vuqcaèk p ([kaM 8-3)
+Toyu'khyrk izfrjksèk ijh{k.k dh i¼fr
+APPENDIX F (Clause 8.3)
+METHOD OF TESTING FLAMMABILITY RESISTANCE F-1 SAMPLE F-1.1 The samples for testing shall be selected as given in 9.1. F-2 BURNER F-2.1 Burner shall be operated with the valve so as to get a flame height of 150 mm. Satisfactory operation of burner shall be checked by inserting in the flame, the bare copper wire of 0.71 mm diameter having a free length of not less than 100 mm in position normally occupied by low edge of the test piece, that is, 50 mm above the burner and reaching farther edge of the flame. The wire should not take more than 6 seconds to melt. F-3 PROCEDURE F-3.1 With the helmet upside down, and the burner angled at 45° to the vertical, the end of the flame shall be applied to the outside of the shell at any suitable point between 50 and 100 mm from the crown for a period of 10 seconds. The plane tangential to the test point shall be horizontal. F-3.2 The shell shall be examined for flamming 5 seconds removal of the flame.
+
+p -1 uew u s p -1-1 ijh{k.k osQ fy, uewuksa dk p;u 9-1 osQ vuqlkj fd;k tk,A p -2 cuZ j p -2-1 cuZj dks okYo osQ lkFk izpkfyr fd;k tk,] rkfd 150 feeh- mQ¡ph ykS izkIr dh tk losQA cuZj osQ larks"ktud izpkyu dh tk¡p ykS esa 0-71 feeh- O;kl dk rkEcs dk uaxk rkj Mkydj dh tk,A bl rkj dh eqDr yEckbZ 100 feeh- ls de u gksA rkj dks ml fLFkfr esa j[kk tk, ftl fLFkfr esa vke rkSj ij ijh{k.k uewuksa dk fupyk fdukjk jgrk gS vFkkZr cuZj ls 50 feeh- mQij vkSj ykS osQ nwjLFk fdukjs rdA rkj dks fi?kyus esa 6 lsdaM ls vfèkd le; u yxsA p -3 çfØ;k p -3-1 gsyesV dk mQijh Hkkx uhps dh vksj oQjosQ vkSj cuZj dks mQèoZ fLFkfr ls 45º ij >qdkdj ykS osQ vkf[kjh fgLls dks lsy osQ ckgjh Hkkx ij Økmu ls 50 ls 100 feeh- osQ chp fdlh Hkh LFkku ij 10 lsdaMksa rd yxk;k tk,A ijh{k.k fcanq dk Li'kZ ry {kSfrt gksA p -3-2 [kksy dh] ykS ls gVkus osQ 5 lsdaM ckn rd] tyus dh tk¡p dh tk,A
+
+vuqcaèk N ([kaM 8-4)
+fo|qrh; izfrjksèk ijh{k.k dh i¼fr
+APPENDIX G (Clause 8.4)
+METHOD OF TESTING ELECTRICAL RESISTANCE G-1 SAMPLES G-1.1 The samples for testing shall be selected as given in 9.1. G-2 PROCEDURE G-2.1 Invert the helmet and place it on a frame in a suitable container. With a solution of 6 g/l of sodium chloride in water, in the container and the helmet to within 12 mm of the junction of the brim and the dome, or, if the helmet is provided with holes to a depth of 12 mm below the holes. 10
+
+N -1 uew u s N -1-1 ijh{k.k osQ fy, uewuksa dk p;u 9-1 osQ vuqlkj fd;k tk,A N -2 iz f Ø;k N -2-1 gsyesV dks mYVk djosQ fdlh mi;qDr èkkjd esa çsQe ij j[ksaA èkkjd vkSj gsyesV dks ikuh esa lksfM;e DyksjkbM dh 6 g/1 ek=kk okyk ?kksy fdukjs vkSj Mkse osQ taD'ku osQ 12 feeh- rd vFkok ;fn gsyesV esa Nsn gksa rks mu osQ
+
+vkbZ,l@IS 2925 : 1984
+Allow the helmet to remain in the solution for a period of 18 to 24 hours and maintain the temperature of 25° to 35°C during this period. Then apply an alternating voltage of 2 000 V (rev/s) at 50 Hz and of approximately sine wave form, for one minute between electrodes placed in the solution inside and outside the helmet respectively. If no electrical breakdown occurs, disconnect the high voltage supply and connect a milliammeter in the circuit on each side of the electrode. Raise the test voltage slowly observing the ammeter reading, until the applied voltage is 2 000 V. An automatic tripping device may be used in the circuit in addition to the milliammeter.
+
+12 feeh- uhps rd MkysaA gsyesV dks bl ?kksy esa 18 ls 24 ?kaVksa rd jgus nsa vkSj bl nkSjku 25° ls 35°ls- rd dk rkieku cuk, j[ksaA mlosQ ckn gsyesV osQ vUnj o ckgj ?kksy esa j[kh bysDVªksMksa osQ chp 1 feuV rd 50 Hz dh 2 000 V (pDdj izfr lsdaM) vkSj yxHkx lkbuoso iQkseZ dh izR;korhZ oksYVrk xqtkjsaA ;fn fctyh u oQVs rks mPPk oksYVrk lIykbZ dks dkV nsa vkSj bysDVªksM osQ nksuksa vksj l£dV esa ,d fefy,ehVj tksM+ nsaA ijh{k.k oksYVrk dks èkhjs&èkhjs c<+k,¡ vkSj og 2 000 V gks tkus rd ,ehVj dh jhfMax ns[krs jgsaA l£dV esa fefy,ehVj osQ vfrfjDr fctyh dVus dh Lopkfyr ;qfDr dk iz;ksx fd;k tk ldrk gSA
+
+vuqcaèk t ([kaM 8-5)
+ty vo'kks"k.k ijh{k.k dh i¼fr
+APPENDIX H (Clause 8.5)
+METHOD OF TESTING WATER ABSORPTION H-1 SAMPLES H-1.1 The samples which have been used for shock absorption in condition 8.1(b) shall be used for carrying out this test (see 9.1). H-2 METHOD H-2.1 Weigh the sample (full shell). Immerse for 24 hours in water, at a temperature of 25° to 35°C. Remove from water, dry the surfaces by wiping them, and weigh them again. Report the average gain in mass as a percentage.
+
+t -1 uew u s t -1-1 ijh{k.k osQ fy, mu uewuksa dk iz;ksx fd;k tk, ftu 1([k) dh voLFkk esa iz?kkr vo'kks"k.k osQ fy, dk iz;ksx 88-1 fd;k x;k gks (ns[ksa 9-1 9-1)A t -2 iz f Ø;k t -2-1 otu ,oa uewuk (iwjk [kksy) ysaA 25° lss 35°lsarkieku osQ ikuh esa 24 ?kaVksa rd Mqcks,¡A ikuh ls fudkysa] lrgksa dks ikSaN dj lkiQ dj ysa vkSj nqckjk rksysaA nzO;eku esa vkSlr c<+ksrjh dks izfr'kr osQ :i esa crk,¡A
+
+vuqcaèk HkQ ([kaM 8-6)
+mQ"ek izfrjksèk ijh{k.k dh i¼fr
+APPENDIX J (Clause 8.6)
+METHOD OF TESTING HEAT RESISTANCE J-1 SAMPLES J-1.1 The samples for testing shall be selected as given in 9.1. J-2 PROCEDURE J-2.1 Place the shell for 15 minutes in an oven maintained at a temperature of 93 ± 5°C. The shell shall be shielded from direct radiation during the test. Remove the shell from the oven and examine for separation, distortion or softening. 11
+
+HkQ-1 uew u s HkQ -1-1 ijh{k.k osQ fy, uewuksa dk p;u 9-1 osQ vuqlkj fd;k tk,A HkQ-2 çfØ;k HkQ&2-1 [kksy dks vksou esa 93 ± 5°lsa- rkieku ij 15 feuVksa rd j[ksaA ijh{k.k osQ nkSjku [kksy dks izR;{k :i ls rki yxus ls cpk,¡A vksou ls [kksy fudky ysa vkSj blosQ vyx gksus] foÑr gksus vFkok uje iM+us dh tk¡p djsaA
+
+vkbZ,l@IS 2925 : 1984
+
+vuqcaèk ×k (izkDdFku)
+rduhdh lfefr dk xBu
+vfXu 'keu fo"k; lfefr] chMhlh 22
+vè;{k Jh th- ch- esuu lSDVj 12] 1242] vkj- ds- iqje ubZ fnYyh 110022 izfrfuèkku n bafLVV~;w'kWu vkWiQ iQk;j bathfu;lZ (bafM;k)] ubZ fnYyh
+LVhy vFkkWfjVh vkWiQ bafM;k (cksdkjks LVhy IykaV)] cksdkjks LVhy flVh E;wfufliy dkWiksZjs'ku vkWiQ fnYyh] fnYyh if'pe caxky] vfXu 'keu lsok] if'pe caxky ljdkj] dydÙkk jsy ea=kky; j{kk ea=kky; (MhthvkbZ) HkkHkk ,Vksfed fjlpZ lsaVj] cEcbZ gkse (iqfyl) fMikVZesaV] vkaèkz izns'k ljdkj] gSnjkckn gkse fMikVZesaV (vfXu 'keu lsok,¡)] rfeyukMq ljdkj] enzkl x`g ea=kky; dsUnzh; Hkou vuqla/ku laLFkku (lh,lvkbZvkj)] #M+dh LVhyst baMLVªht fyfeVsM (fefuesDl fMfotu)] cEcbZ t;Jh VsDlVkbYl ,aM baMLVªht] fj'kjk vkW;y ,aM usP;qjy xSl deh'ku] nsgjknwu iQk;j ,aM lsÝVh ,Iykbafll dks] dydÙkk ,ou l£olsls (ih ,.M ,) izkbosV fy-] cEcbZ LVhy vFkkWfjVh vkWiQ bafM;k (jkmjosQyk] LVhy IykaV)] jkmjosQyk E;qfufliy dkWiksZjs'ku vkWiQ xzsVj cEcbZ (cEcbZ iQk;j fczxsM)] cEcbZ lsaVªy baMfLVª;y lhD;ksjsVh iQkslZ (x`g ea=kky;)] ubZ fnYyh iw£r ,oa fuiVku egkfuns'kd] ubZ fnYyh dwojth nso'kh ,aM oQa- izk-] fy-] cEcbZ flaFksfVDl ,aM dsfedYt fy-] cjsyh >sfuFk iQk;j l£olsl] cEcbZ U;w,t baMLVªht] lqjsUnzuxj (xqtjkr) j{kk ea=kky; (vkj ,aM Mh) L;ksjsDl izkWMD'ku ,.M lsYl izk- fy-] dydÙkk rduhdh fodkl egkfuns'kky;] ubZ fnYyh
+
+lnL; Jh ,- ,u- vkgyqokfy;k Jh ch- vkj- esgrk (fodYih) Jh ,l- vkj- caly phiQ iQk;j vkWfiQlj Jh vkj- osQ- Hkkj}kt (fodYih) Jh osQ- osQ- nkl xqIrk mi&egkfujh{kd (vkjih,lbZ) lgk;d lqj{kk vfèkdkjh (vfXu)] uknZu jsyos (fodYih) Jh oh- ih- nhoku ys-&duZ oh- vkj- ckukgkVh (fodYih) Jh vkj- vkj- /kscys funs'kd (vfXu 'keu lsok,¡) mi funs'kd (vfXu 'keu lsok,¡) (fodYih) egkfuns'kd mi funs'kd (fodYih) vfXu 'keu lykgdkj Jh ,- osQ- xqIrk Jh ts- ,l- te'ksnth Jh lh- ?kujkt (fodYih) Jh ih- [kUuk Jh oh- oh- fdEerdj Jh ,l- ,u- dqaMq izcaèk funs'kd VsDuhdy ,DthD;wfVo (fodYih) Jh ,e- eq[kthZ Jh lh- Mh- 'kekZ (fodYih) Jh oh- ch- fude Jh ih- ,u- ikapky Jh Mh- ,u- iafMr Jh ih- ,p- lsBuk Jh ,u- Vh- iatkokuh (fodYih) Jh Mh- osQ- ljdkj Jh pUnzdkar ,e- 'kkg Jh ,e- ,p- 'kkg (fodYih) Jh ts- oh- 'kkg Jh ch- ts- 'kkg (fodYih) Jh ,e- ch- flag Jh osQ- jkepUnzu (fodYih) Jh rfjr lwj Jh lq'khy dqekj
+
+12
+
+vkbZ,l@IS 2925 : 1984
+izfrfuèkku VSjhiQ lykgdkj lfefr] cEcbZ
+ukxj foekuu egkfuns'kky;] ubZ fnYyh vjcu MsoyiesaV] ifCyd gsYFk gkmflax fMikVZesaV] egkjk"Vªk ljdkj egkfuns'kd] chvkbZ,l (insu lnL;)
+
+lnL; Jh ts- ,u- odhy Jh osQ- jfo (fodYih) Jh ,l- osadkLokeh Jh ch- oh- okxys Jh oh- ,p- endfjdj (fodYih) Jh th- jkeu] funs'kd (flfoy baftfu;jh)
+
+lfpo Jh osQ- ,e- ekFkqj ofj"B mi funs'kd (flfoy baftfu;jh)] (Hkk ek C;wjks)
+
+gsyesV milfefr] chMhlh 22 % 5
+C;wjks vkWiQ iqfyl fjlpZ ,aM MsoyiesaV] ubZ fnYyh x`g ea=kky; n ekbal l£ol dkWjiksZjs'ku] vklulksy [kku lqj{kk egkfuns'kky;] èkuckn U;w LVhy cMZ baMLVªht] ubZ fnYyh xstsV~l bafM;k] iQjhnkckn futh gSfl;r ls (lsDVj 12] 1242 vkj- osQ- iqje] ubZ fnYyh) osQUnzh; [kuu vuqlaèkku LVs'ku (lh,lvkbZvkj)] èkuckn n vkWVkseksfVo fjlpZ ,lksfl,'ku vkWiQ bafM;k] iq.ks dksudksMZ vjkbZ izkboV fyfeVsM] enzkl LVhy vFkkWfjVh vkWiQ bafM;k fy-] ubZ fnYyh j{kk ea=kky; (vkj ,aM Mh) flaFksfVDl ,.M dsfedyT+k fy-] cjsyh Jh ,l- osQ- vjksM+k vfXu lykgdkj Jh ih- ih- tSu Jh ,- ih- vxzoky (fodYih) [kku lqj{kk la;qDr funs'kd Jh jes'k diwj Jh v'kksd diwj (fodYih) Jh vkj- ch- [kqjkuk Jh ,e- ch- [kqjkuk (fodYih) Jh th- ch- esuu* Jh ;w- ,l- fuxe Jh ,l- jktw Jh vkj- jkekÑ".ku Jh ch- jktxksiky (fodYih) Jh f'ko dqekj Jh ,e- ch- flag Jh osQ- jkepUnzu (fodYih) Jh Mh- ljdkj
+
+*bl
+
+ekud dks vafre :i fn, tkus okyh cSBd osQ la;kstd osQ :i esa dk;Z fd;kA
+
+izfrfyI;fèkdkj 2011 Hkkjrh; ekud C;wjks ;g izdk'ku Hkkjrh; izfrfyI;fèkdkj vfèkfu;e (1957 dk 14) osQ varxZr lajf{kr gS vkSj izdk'kd dh fyf[kr vuqefr osQ fcuk bldk fdlh Hkh :i eas iw.kZ ;k vkaf'kd izdk'ku mDr vfèkfu;e osQ vèkhu izfrfyI;fèkdkj dk mYya?ku ekuk tk,xkA
+
+©
+
+fookn dh fLFkfr esa bl ekud dk vaxzsT+kh ikB gh ekU; gksxkA
+In case of dispute English version of this standard shall be authentic. 13
+
+vkbZ,l@IS 2925 : 1984
+
+APPENDIX K (Foreword)
+COMPOSITION OF THE TECHNICAL COMMITTEE Fire Fighting Sectional Committee, BDC 22
+Chairman SHRI G. B. MENON Sector 12, 1242, R.K. Puram New Delhi 110022 Members The Institution of Fire Engineers (India), New Delhi Steel Authority of India (Bokaro Steel Plant), Bokaro Steel City Muncipal Corporation of Delhi, Delhi West Bengal Fire Services, Government of West Bengal, Calcutta Ministry of Railways Representing SHRI A. N. AHLUWALIA SHRI B. R. MEHTA (Alternate) SHRI S. R. BANSAL CHIEF FIRE OFFICER SHRI R. K. BHARDWAJ (Alternate) SHRI K. K. DAS G UPTA DEPUTY INSPECTOR GENERAL (RPSE) ASSISTANT SECURITY O FFICER (FIRE), NORTHERN RAILWAY (Alternate) SHRI V. P. DEWAN LT-COL V. R. BANAHATI (Alternate) SHRI R.R. DHOBLEY DIRECTOR (FIRE SERVICES) DEPUTY DIRECTOR (FIRE SERVICES) (Alternate) DIRECTOR GENERAL DEPUTY DIRECTOR (Alternate) FIRE ADVISER SHRI A. K. GUPTA SHRI J. S. JAMSHEDJI SHRI C. GHANARAJ ( Alternate) SHRI P. KHANNA SHRI V. V. KIMMATAKAR SHRI S. N. KUNDU MANAGING D IRECTOR TECHNICAL EXECUTIVE (Alternate) SHRI M. MUKHERJI SHRI C. D. SHARMA (Alternate) SHRI V. B. NIKAM SHRI P. N. PANCHAL SHRI D. N. PANDIT SHRI P. H. SETHNA SHRI N. T. PANJWANI (Alternate) SHRI D. K. SIRKAR SHRI CHANDRAKANT M. SHAH SHRI M. H. SHAH (Alternate) SHRI J. V. SHAH SHRI B. J. SHAH (Alternate) SHRI M. B. SINGH SHRI K. RAMACHANDRAN (Alternate) SHRI TARIT SUR SHRI SUSHIL KUMAR
+
+Ministry of Defence (DGI) Bhabha Atomic Research Centre, Bombay Home (Police) Department, Government of Andhra Pradesh, Hyderabad Home Department (Fire Service), Government of Tamil Nadu, Madras Ministry of Home Affairs Central Building Research Institute (CSIR), Roorkee Steelage Industries Limited (Minimax Division), Bombay Jayashree Textiles and Industries, Rishra Oil and Natural Gas Commission, Dehra Dun Fire and Safety Appliances Co, Calcutta Avon Services (P & A) Private Ltd, Bombay Steel Authority of India (Rourkela Steel Plant), Rourkela Municipal Corporation of Greater Bomaby (Bombay Fire Brigade), Bombay Central Industrial Secutiry Force (Ministry of Home Affairs), New Delhi Directorate General of Supplies and Disposals, New Delhi Kooverji Devshi and Co Pvt Ltd, Bombay Synthetics and Chemicals Ltd, Bareily Zenith Fire Services, Bombay Newage Industries, Surendranagar (Gujarat) Ministry of Defence (R & D) Surex Production and Sales Pvt Ltd, Calcutta Directorate General of Technical Development, New Delhi
+
+14
+
+vkbZ,l@IS 2925 : 1984
+Members Traiff Advisory Committee, Bombay Directorate General of Civil Aviation, New Delhi Urban Development, Public Health, Housing Department, Goverrnent of Maharashtra Director General, BIS (Ex-offcio Member) Representing SHRI J. N. VAKIL SHRI K. R AVI (Alternate) SHRI S. VENKASWAMY SHRI B. V. WAGLE SHRI V. H. MADKARIKAR (Alternate) SHRI G. RAMAN , Director (Civ Engg) Secretary SHRI K. M. MATHUR Senior Deputy Director (Civ Engg), BIS
+
+Helmets Subcommittee, BDC 22 : 5
+Bureau of Police Research and Development, New Delhi Ministry of Home Affairs The Mines Service Corporation, Asansol Directorate General of Mines Safety, Dhanbad New Steel Bird Industries, New Delhi Gadgets India, Faridabad In personal capacity (Sector 12, 1242 R.K. Puram, New Delhi) Cenral Mining Research Station (CSIR), Dhanbad The Automotive Research Association of India, Pune Concord Arai Private Limited, Madras Steel Authority of India Limited, New Delhi Ministry of Defence (R & D) Synthetics and Chemicals Ltd, Bareilly SHRI S. K. ARORA FIRE ADVISER SHRI P. P. JAIN SHRI A. P. AGARWAL (Alternate) JOINT D IRECTOR OF MINES SAFETY SHRI RAMESH KAPOOR SHRI ASHOK KAPOOR (Alternate) SHRI R. B. KHURANA SHRI M. B. KHURANA (Alternate) SHRI G. B. MENON* SHRI U. S. NIGAM SHRI S. RAJU SHRI R. RAMAKRISHNAN SHRI B. RAJAGOPAL (Alternate) SHRI SHIV K UMAR SHRI M. B. SINGH SHRI K. RAMACHANDRAN (Alternate) SHRI D. SIRKAR
+
+*Acted as convener in the meeting in which this standard is finalized.
+
+© Copyright 2011 Bureau of Indian Standards
+This publication is protected under the Indian Copyright Act (XIV of 1957) and reproduction in whole or in part by any means except with written permission of the publisher shall be deemed to be an infringement of copyright under the said Act.
+
+fookn dh fLFkfr esa bl ekud dk vaxzsT+kh ikB gh ekU; gksxkA
+In case of dispute English version of this standard shall be authentic. 15
+
+(nwljs doj ls tkjh) bl ekud osQ fuèkkZj.k osQ fy, mÙkjnk;h lfefr dk xBu vuqcaèk ×k esa fn;k x;k gSA ;g ekud rS;kj djrs le; ekudksa esa varjkZ"Vªh; leUo; vkSj fofHkUu ns'kksa esa izpfyr jhfr;ksa dks fo'ks"k izkFkfedrk nsus osQ vfrfjDr ns'k esa bl {ks=k esa izpfyr jhfr;ksa ls tksM+us ij fo'ks"k è;ku fn;k x;k gSA bl ekud esa nh xbZ dk;Zdkfjrk lacaèkh vis{kk,¡ vkbZ,lvks 3873 esa nh xbZ vis{kkvksa osQ led{k gSaA ;g fuf'pr djus osQ fy, fd bl ekud esa fdlh vis{kk fo'ks"k dk ikyu fd;k x;k gS ;k ugha] ijh{k.k ;k fo'ys"k.k osQ ifj.kke dks n'kkZus okys voyksdu ;k x.kuk }kjk izkIr vafre eku dks vkbZ,l 2 % 1960 ^la[;kRed ekuksa osQ iw.kk±du lacaèkh * osQ vuqlkj iw.kk±fdr dj fn;k tk,A iw.kk±fdr eku esa j[ks x, lkFkZd LFkkuksa dh la[;k mruh gh gks] ftruh fu;e (iqujhf{kr) bl ekud esa fu£n"V eku dh gSA
+
+(Continued from second cover) The composition of the Committee responsible for the formulation of this standard is given in Annex K. In the formulation of this standard, due weightage has been given to international co-ordination among the standards and practices prevailing in different countries in addition to relating it to the practices in the field in this country. The performance requirements given in this standard are technically equivalent to those given in ISO 3873. For the purpose of deciding whether a particular requirement of this standard is complied with, the final value, observed or calculated, expressing the result of a test or analysis, shall be rounded off in accordance with IS 2 : 1960 `Rules for rounding off numerical values (revised)'. This number of significant places retained in the rounded off value should be the same as that of the specified value in this standard.
+
+Bureau of Indian Standards BIS is a statutory institution established under the Bureau of Indian Standards Act, 1986 to promote harmonious development of the activities of standardization, marking and quality certification of goods and attending to connected matters in the country. Copyright BIS has the copyright of all its publications. No part of these publications may be reproduced in any form without the prior permission in writing of BIS. This does not preclude the free use, in the course of implementing the standard, of necessary details, such as symbols and sizes, type or grade designations. Enquiries relating to copyright be addressed to the Director (Publications), BIS. Review of Indian Standards Amendments are issued to standards as the need arises on the basis of comments. Standards are also reviewed periodically; a standard along with amendments is reaffirmed when such review indicates that no changes are needed; if the review indicates that changes are needed, it is taken up for revision. Users of Indian Standards should ascertain that they are in possession of the latest amendments or edition by referring to the latest issue of `BIS Catalogue' and `Standards : Monthly Additions'. This Indian Standard has been developed from Doc No.: BDC 22.
+
+Amendments Issued Since Publication Amend No. Date of Issue Text Affected
+
+BUREAU OF INDIAN STANDARDS Headquarters: Manak Bhavan, 9 Bahadur Shah Zafar Marg, New Delhi 110002 Telephones : 2323 0131, 2323 3375, 2323 9402 Website: www.bis.org.in Regional Offices: Central Eastern : Manak Bhavan, 9 Bahadur Shah Zafar Marg NEW DELHI 110002 : 1/14 C.I.T. Scheme VII M, V. I. P. Road, Kankurgachi KOLKATA 700054 Telephones
+
+{ { {
+
+{
+
+2323 7617 2323 3841
+
+2337 8499, 2337 8561 2337 8626, 2337 9120
+
+Northern : SCO 335-336, Sector 34-A, CHANDIGARH 160022 Southern : C.I.T. Campus, IV Cross Road, CHENNAI 600113 Western Branches: : Manakalaya, E9 MIDC, Marol, Andheri (East) MUMBAI 400093
+
+{
+
+60 3843 60 9285
+
+2254 1216, 2254 1442 2254 2519, 2254 2315 2832 9295, 2832 7858 2832 7891, 2832 7892
+
+AHMEDABAD. BANGALORE. BHOPAL. BHUBANESHWAR. COIMBATORE. DEHRADUN. FARIDABAD. GHAZIABAD. GUWAHATI. HYDERABAD. JAIPUR. KANPUR. LUCKNOW. NAGPUR. PARWANOO. PATNA. PUNE. RAJKOT. THIRUVANANTHAPURAM. VISAKHAPATNAM.
+Laser Typeset by Sunshine Graphics
+
+
