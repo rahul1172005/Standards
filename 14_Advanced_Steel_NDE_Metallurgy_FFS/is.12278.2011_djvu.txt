@@ -1,0 +1,252 @@
+**************** 
+
+
+
+-k t^^ 
+
+
+
+
+Disclosure to Promote the Right To Information 
+
+Whereas the Parliament of India has set out to provide a practical regime of right to 
+information for citizens to secure access to information under the control of public authorities, 
+in order to promote transparency and accountability in the working of every public authority, 
+and whereas the attached publication of the Bureau of Indian Standards is of particular interest 
+to the public, particularly disadvantaged communities and those engaged in the pursuit of 
+education and knowledge, the attached public safety standard is made available to promote the 
+timely dissemination of this information in an accurate manner to the public. 
+
+
+
+
+Mazdoor Kisan Shakti Sangathan 
+"The Right to Information, The Right to Live'' 
+
+
+
+^^^Eii^^^^^ti^^i iil%k^K>S :^^S^T<^ 
+
+
+
+IS 12278 (2011) : Metallic Materials - Tube 
+Test [MTD 3: Mechanical Testing of Metals] 
+
+
+
+
+Jawaharlal Nehru 
+'Step Out From the Old to the New" 
+
+
+
+Ring Tensile 
+
+
+
+aj^&vi iJii^s:y>K^ isb^^ni^seg 
+
+
+
+:<>5&i| mT'5K^5?::5:^>^i»l 
+
+
+
+K^^^iXSVCd^ 
+
+
+
+Satyanarayan Gangarara Pitroda 
+Invent a New India Using Knowledge 
+
+
+
+Bhartrhari — Nitisatakam 
+''Knowledge is such a treasure which cannot be stolen" 
+
+
+
+
+^'^^^r 
+
+
+
+k 
+
+
+
+
+BLANK PAGE 
+
+
+
+^*-^^^ 
+
+
+
+
+
+PROTECTED BY COPYRIGHT 
+
+
+
+UDC 669-462'2 : 620M72 
+
+
+
+IS: 12278- 1988 
+
+
+
+Indian Standard 
+
+
+
+( Reaffirmed 2003 ) 
+
+
+
+METHOD FOR 
+RING TENSILE TEST ON METALLIC TUBES 
+
+1 . Scope — This standard specifies the method for a ring tensile test of metallic tubes to reveal 
+surface and internal defects by subjecting the test piece to strain until fracture occurs. This test is 
+also used to assess ductility of the tubes. 
+
+1 A The ring tensile test is applicable to tubes with outside diameter exceeding 1 50 mm and wall 
+thickness not greater than 40 mm. The inside diameter must be greater than 1 00 mm. 
+
+2. Principle of Test — The test consists of subjecting a ring cut from the tube to strain in the 
+circumferential direction until fracture occurs. 
+
+3. Testing Equipment — The testing equipment shall consist basically of two circular pins of 
+equal diameter with parallel axis which shall be movable in relation to each other while still 
+remaining parallel. The diameter of the pins shall be the minimum permissible but from strength 
+considerations it should be at least three times the wall thickness of the tube to be tested provided 
+the inside diameter of the tube allows ( see Fig. 1 ). 
+
+
+
+^ 
+
+
+
+KJ 
+
+
+
+rU 
+
+
+
+JSSi 
+
+
+
+ZZi 
+
+LU 
+
+
+
+o 
+
+2 
+
+
+
+M:^ 
+
+
+
+sss 
+
+
+
+I5nnm- 
+FlG. 1 TEST ARRANGEMENT 
+
+
+
+? 
+
+
+
+4. Test Piece 
+
+4.1 The test piece shall be a ring, cut from the tube with end faces perpendicular to the axis. 
+
+4.2 The length of the test piece ( width of the ring ) shall be approximately 15 mm. If the thick- 
+ness exceeds 15 mm, the length of the test piece may be equal to the thickness. 
+
+4.3 The end of the test piece shall be free from burrs. The edges may be rounded by filing. 
+
+5. Procedure 
+
+5.1 In general, the test shall be carried out at ambient temperature within the limit of 10 to 35X. 
+Tests carried out under controlled conditions shall be made at a temperature of 23 ± 5**C. 
+
+5.2 Place the ring cut from the tube over the pins and subject it to strain until fracture by moving 
+the pins away from each other at a rate not exceeding 5 mm/s, 
+
+5.3 Interpretation of the ring tensile test shall be carried out according to the requirements of the 
+relevant standards. When these requirements are not specified, absence of cracks visible without 
+the use of magnifying aids shall be considered as evidence that the test piece has passed the test. 
+
+
+
+Adopted 25 February 1988 
+
+
+
+©July 1988. Bis 
+
+
+
+Gr1 
+
+
+
+BUREAU OF INDIAN STANDARDS 
+
+MANAK BHAVAN, 9 BAHADUR SHAH ZAFAR MARG 
+
+NEW DELHI 110002 
+
+
+
+IS: 12278- 1988 
+
+6, Calculation — The ductility of the tube may be calculated as follows; 
+
+Ductility percent - '^L + nd^-^D ^ ^^^ 
+
+where 
+
+L « distance after expansion between the centre of the pins, in mm; 
+d " diameter of the pins, in mm; and 
+D = inside diameter of the tube, in mm. 
+
+7. Test Report — The test report shall include at least the following information; 
+
+a) Reference to this standard, 
+
+b) Identification of the test piece, 
+
+c) Dimensions of the test piece, and 
+dj Result of the test. 
+
+
+
+EXPLANATORY NOTE 
+
+In the preparation of this standard, assistance has been derived from ISO 8496-1986 'Metallic 
+materials — Tube — Ring tensile test', issued by the International Organization for Standardi- 
+zation { ISO ). 
+
+
+
+Printed at Prrntograph, New Delhi, India 
+
+
+
